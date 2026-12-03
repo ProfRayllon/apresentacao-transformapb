@@ -70,10 +70,7 @@
   /* Slide 2 · Gerência */
   .s-gerente{background:var(--navy)}
   .s-gerente .foto{left:0;top:0;width:640px;height:860px}
-  .s-gerente .foto .fundo{position:absolute;inset:0;filter:blur(18px) brightness(.97);transform:scale(1.2)}
-  .sl.s-gerente.on .foto .fundo{transform:scale(1.2);transition:none}
-  .s-gerente .foto .frente{position:absolute;left:50%;bottom:0;width:auto;height:88%;object-fit:contain;transform:translateX(-50%) scale(1.08);transform-origin:50% 100%;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 12%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 12%);mask-composite:intersect}
-  .sl.s-gerente.on .foto .frente{transform:translateX(-50%)}
+  .s-gerente .foto img{object-position:50% 30%}
   .placa{position:absolute;left:36px;width:568px;bottom:36px;z-index:2;padding:26px 30px;border-radius:32px;background:rgba(15,34,127,.9);border:3px solid #fff;box-shadow:0 18px 40px rgba(5,10,50,.35);backdrop-filter:blur(8px);text-align:center;color:#fff}
   .placa .serif{font-size:42px;line-height:1.1}
   .placa p{margin:8px 0 0;font:400 17px/1.4 'Archivo',sans-serif;opacity:.85}
@@ -208,7 +205,7 @@
   <!-- Slide 2 · Gerência -->
   <section class="sl s-gerente" aria-label="Mensagem da gerência">
     <div class="cartao">
-      <div class="foto"><img class="fundo" src="assets/gefdp/gerente.jpg" alt=""><img class="frente" src="assets/gefdp/gerente.jpg" alt="Tatiany Andrade"></div>
+      <div class="foto"><img src="assets/gefdp/gerente.jpg" alt="Tatiany Andrade"></div>
       <div class="placa e" style="--d:.9"><div class="serif">Tatiany Andrade</div><p>Gerente Executiva de Formação e Desenvolvimento<br>dos Profissionais da Educação</p></div>
       <div class="texto">
         <p class="frase serif e" style="--d:.45">A formação e o <em>desenvolvimento dos profissionais da educação</em> são um compromisso com a transformação da escola pública.</p>
