@@ -29,12 +29,14 @@
   .capa{position:absolute;left:118px;right:118px;top:84px;height:800px;border-radius:72px;background:linear-gradient(160deg,#5200C8 0,#4500B8 100%);box-shadow:0 50px 110px rgba(30,0,90,.55)}
   .formas{position:absolute;left:0;right:0;top:92px;display:flex;justify-content:center;gap:14px}
   .formas svg{height:62px;width:auto;display:block}
-  .lema{position:absolute;left:50%;top:300px;width:600px;margin:0;transform:translateX(-50%)}
+  .lema{position:absolute;left:50%;top:240px;width:840px;margin:0;transform:translateX(-50%)}
   .lema img{width:100%;display:block}
-  .iniciar{position:absolute;left:50%;top:560px;transform:translateX(-50%);display:flex;align-items:center;gap:18px;height:72px;padding:0 14px 0 38px;border:0;border-radius:999px;background:var(--creme);color:var(--roxo);font:800 22px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .35s}
-  .iniciar .seta{width:48px;height:48px;border-radius:50%;background:var(--roxo);display:flex;align-items:center;justify-content:center}
-  .iniciar:hover,.iniciar:focus-visible{transform:translateX(-50%) translateY(-6px);box-shadow:0 22px 44px rgba(20,0,70,.45)}
-  .iniciar:focus-visible{outline:4px solid var(--rosa);outline-offset:6px}
+  /* Seta discreta para iniciar a apresentação */
+  .iniciar{position:absolute;left:50%;top:612px;width:68px;height:68px;margin-left:-34px;border-radius:50%;border:2px solid rgba(252,234,226,.45);display:flex;align-items:center;justify-content:center;color:var(--creme);opacity:.75;text-decoration:none;transition:opacity .3s,background .3s,color .3s,border-color .3s,transform .35s cubic-bezier(.3,1.5,.5,1)}
+  .iniciar svg{animation:empurra 2.4s ease-in-out infinite}
+  .iniciar:hover,.iniciar:focus-visible{opacity:1;background:var(--creme);border-color:var(--creme);color:var(--roxo);transform:scale(1.1)}
+  .iniciar:focus-visible{outline:3px solid var(--rosa);outline-offset:6px}
+  @keyframes empurra{0%,60%,100%{transform:none}30%{transform:translateX(5px)}}
   .assina{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);height:46px;display:block;opacity:.9}
 
   /* Faixa discreta com as logos dos programas, passando em loop */
@@ -98,7 +100,7 @@
   <section class="capa a" aria-label="GEFDP · Formar para transformar">
     <div class="formas" id="formas" aria-hidden="true"></div>
     <h1 class="lema"><img src="assets/identidade/formar-creme.svg" alt="Formar para transformar"></h1>
-    <a class="iniciar" id="iniciar" href="Portifolio/Portf%C3%B3lio%20GEFDP%20%E2%80%93%20Formar%20para%20transformar.html">Iniciar apresentação <span class="seta"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FCEAE2" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="iniciar" id="iniciar" href="Portifolio/Portf%C3%B3lio%20GEFDP%20%E2%80%93%20Formar%20para%20transformar.html" aria-label="Iniciar apresentação" title="Iniciar apresentação"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <img class="assina" src="assets/identidade/gefdp-logo-creme.png" alt="GEFDP · Gerência Executiva de Formação e Desenvolvimento dos Profissionais da Educação">
   </section>
 
@@ -181,7 +183,6 @@
     var fim = function () {
       if (!intro.isConnected || intro.classList.contains('sai')) return;
       intro.classList.add('sai'); stage.classList.remove('na-entrada');
-      iniciar.focus({ preventScroll: true });
       setTimeout(function () { intro.remove(); }, 950);
     };
     setTimeout(function () { intro.classList.add('parado'); }, 5400);
@@ -203,6 +204,7 @@
   // Controle remoto / teclado: ↓ desce para a faixa de programas, ← → percorrem, ↑ volta ao botão, OK/Enter escolhe.
   addEventListener('keydown', function (e) {
     var a = document.activeElement, i = progs.indexOf(a), n = null;
+    if (e.key === 'Enter' && (a === document.body || !a)) { e.preventDefault(); location.href = iniciar.href; return; }
     if (e.key === 'ArrowDown') n = i < 0 ? progs[0] : null;
     else if (e.key === 'ArrowUp') n = iniciar;
     else if (e.key === 'ArrowRight') n = i < 0 ? (a === iniciar ? progs[0] : iniciar) : progs[Math.min(progs.length - 1, i + 1)];
@@ -210,7 +212,6 @@
     if (!n) return;
     e.preventDefault(); n.focus({ preventScroll: true });
   });
-  if (!document.getElementById('intro')) iniciar.focus({ preventScroll: true });
 </script>
 </body>
 </html>
