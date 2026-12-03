@@ -1,0 +1,6 @@
+# Dados sigilosos e arquivos brutos: nunca vão para o GitHub
+antesqueaconteca/
+base_transforma/
+Portifolio/
+programas/**/materiais/
+*.HEIC
