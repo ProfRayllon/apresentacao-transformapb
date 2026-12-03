@@ -70,7 +70,10 @@
   /* Slide 2 · Gerência */
   .s-gerente{background:var(--navy)}
   .s-gerente .foto{left:0;top:0;width:640px;height:860px}
-  .s-gerente .foto img{object-position:50% 32%}
+  .s-gerente .foto .fundo{position:absolute;inset:0;filter:blur(18px) brightness(.97);transform:scale(1.2)}
+  .sl.s-gerente.on .foto .fundo{transform:scale(1.2);transition:none}
+  .s-gerente .foto .frente{position:absolute;left:50%;bottom:0;width:auto;height:88%;object-fit:contain;transform:translateX(-50%) scale(1.08);transform-origin:50% 100%;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 12%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 12%);mask-composite:intersect}
+  .sl.s-gerente.on .foto .frente{transform:translateX(-50%)}
   .placa{position:absolute;left:36px;width:568px;bottom:36px;z-index:2;padding:26px 30px;border-radius:32px;background:rgba(15,34,127,.9);border:3px solid #fff;box-shadow:0 18px 40px rgba(5,10,50,.35);backdrop-filter:blur(8px);text-align:center;color:#fff}
   .placa .serif{font-size:42px;line-height:1.1}
   .placa p{margin:8px 0 0;font:400 17px/1.4 'Archivo',sans-serif;opacity:.85}
@@ -88,19 +91,10 @@
 
   /* Slide 3 · Equipe */
   .s-equipe{background:var(--navy)}
-  .s-equipe .foto{left:400px;top:0;right:0;bottom:0;clip-path:inset(0 100% 0 0)}
+  .s-equipe .foto{left:330px;top:0;right:0;bottom:0;clip-path:inset(0 100% 0 0)}
   .s-equipe.on .foto{clip-path:inset(0)}
   .s-equipe .foto img{object-position:50% 45%}
-  .s-equipe .lado{position:absolute;left:0;top:0;bottom:0;width:440px;border-radius:0 64px 64px 0;background:#0B1A6B;box-shadow:24px 0 60px rgba(5,10,50,.45);z-index:2}
-  .s-equipe .formas3{position:absolute;left:0;right:40px;top:84px;display:flex;justify-content:center;gap:12px}
-  .s-equipe .formas3 svg{height:44px;width:auto}
-  .silabas{position:absolute;left:70px;top:270px;margin:0;font-size:124px;line-height:.9;color:var(--creme)}
-  .silabas span{display:block}
-  .silabas span:nth-child(1){margin-left:40px}.silabas span:nth-child(3){margin-left:120px}
-  .onda{position:absolute;left:96px;top:250px;width:250px;height:400px;overflow:visible}
-  .onda path{fill:none;stroke:var(--lavanda);stroke-width:30;stroke-linecap:round;stroke-dasharray:1100;stroke-dashoffset:1100;opacity:.9}
-  .sl.on .onda path{stroke-dashoffset:0;transition:stroke-dashoffset 2.2s cubic-bezier(.65,0,.35,1) .6s}
-  .s-equipe .lado .rod{position:absolute;left:70px;bottom:64px;height:42px;opacity:.85}
+  .s-equipe .lado{position:absolute;left:0;top:0;bottom:0;width:380px;border-radius:64px;border:3px solid #fff;background:#0E217F url(assets/gefdp/equipe-card.png) center/cover no-repeat;box-shadow:24px 0 60px rgba(5,10,50,.45);z-index:2}
 
   /* Slide 4 · Missão */
   .s-missao{background:var(--lavanda)}
@@ -214,7 +208,7 @@
   <!-- Slide 2 · Gerência -->
   <section class="sl s-gerente" aria-label="Mensagem da gerência">
     <div class="cartao">
-      <div class="foto"><img src="assets/gefdp/gerente.jpg" alt="Tatiany Andrade"></div>
+      <div class="foto"><img class="fundo" src="assets/gefdp/gerente.jpg" alt=""><img class="frente" src="assets/gefdp/gerente.jpg" alt="Tatiany Andrade"></div>
       <div class="placa e" style="--d:.9"><div class="serif">Tatiany Andrade</div><p>Gerente Executiva de Formação e Desenvolvimento<br>dos Profissionais da Educação</p></div>
       <div class="texto">
         <p class="frase serif e" style="--d:.45">A formação e o <em>desenvolvimento dos profissionais da educação</em> são um compromisso com a transformação da escola pública.</p>
@@ -229,12 +223,7 @@
   <section class="sl s-equipe" aria-label="Equipe">
     <div class="cartao">
       <div class="foto"><img src="assets/gefdp/equipe.jpg" alt="Equipe da GEFDP"></div>
-      <div class="lado">
-        <div class="formas3 e" style="--d:.2" data-formas="capelo balao faixas"></div>
-        <svg class="onda" viewBox="0 0 300 420" aria-hidden="true"><path d="M215 20 C 70 20, 60 140, 135 190 S 235 330, 60 385"/></svg>
-        <h2 class="silabas serif"><span class="e" style="--d:.45">e</span><span class="e" style="--d:.6">qui</span><span class="e" style="--d:.75">pe</span></h2>
-        <img class="rod e" style="--d:1" src="assets/identidade/gefdp-logo-creme.png" alt="GEFDP">
-      </div>
+      <div class="lado e" style="--d:.15" role="img" aria-label="Equipe · GEFDP"></div>
     </div>
   </section>
 
