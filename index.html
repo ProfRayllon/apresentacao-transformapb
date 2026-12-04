@@ -574,54 +574,47 @@
 
   /* P7 e P8 · resultados e investimento: quadros por modalidade (2025 consolidado, 2026 parcial) */
   /* Prêmios · Resultados 2025 */
-  .rs-n{position:absolute;left:100px;top:250px;width:860px}
-  .rs-rot{font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6B76A3;margin-bottom:18px}
-  .rs-g{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-  .rs-t{height:210px;box-sizing:border-box;padding:30px 32px;border-radius:32px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.09);border-left:10px solid var(--c);display:flex;flex-direction:column;justify-content:center}
-  .rs-t b{display:block;font:900 78px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.02em;color:var(--c)}
-  .rs-t span{display:block;margin-top:12px;font:500 19px/1.35 'Archivo',sans-serif;color:var(--dn)}
-  .rs-t strong{font-weight:800}
-  .rs-din{background:var(--dn);border-left-color:var(--dy)}
-  .rs-din b{color:#fff;font-size:66px}.rs-din b i{font-style:normal;color:var(--dy)}
-  .rs-din b small{display:block;font:700 18px 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pc);margin-bottom:8px}
-  .rs-din span{color:rgba(255,255,255,.85)}
-  .rs-m{position:absolute;left:1010px;top:284px;width:500px;height:440px;box-sizing:border-box;padding:34px 38px;border-radius:36px;background:var(--mb);box-shadow:0 24px 50px rgba(11,30,140,.3);color:#fff}
-  .rs-m-t{display:flex;align-items:center;justify-content:space-between;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.18)}
-  .rs-m-t img{height:70px;display:block}
-  .rs-m-t span{padding:8px 16px;border-radius:99px;background:var(--mg);font:900 14px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mb)}
-  .rs-m ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
-  .rs-m li{display:flex;align-items:center;gap:20px}
-  .rs-m li b{flex:none;width:86px;font:900 52px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--mg)}
-  .rs-m li b.gre{font-size:28px;letter-spacing:.04em}
-  .rs-m strong{display:block;font:800 21px/1.2 'Archivo',sans-serif}
-  .rs-m li span{display:block;margin-top:3px;font:500 17px/1.3 'Archivo',sans-serif;color:rgba(255,255,255,.75)}
-  .rs-largo{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:flex-start;gap:30px}
-  .rs-largo span{margin-top:0;max-width:440px;font-size:22px}
-  /* Prêmios · Inscrições 2025 × 2026 */
-  .ins-hero{position:absolute;left:100px;top:330px;width:560px}
-  .ins-hero small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6B76A3}
-  .ins-hero b{display:block;margin-top:10px;font:900 170px/.95 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--dn);font-variant-numeric:tabular-nums}
-  .ins-pill{display:inline-block;margin-top:18px;padding:10px 22px;border-radius:99px;background:var(--dy);font:900 34px 'Archivo',sans-serif;color:var(--dn)}
-  .ins-hero p{margin:26px 0 0;font:500 22px/1.45 'Archivo',sans-serif;color:var(--dn)}
-  .ins-hero strong{font-weight:800}
-  .ins-c{position:absolute;left:760px;right:150px;top:262px;display:grid;gap:14px}
-  .ins-l{padding:18px 28px 20px;border-radius:30px;background:#fff;box-shadow:0 16px 36px rgba(22,58,107,.08)}
-  .ins-l.tot{background:var(--dn)}
-  .ins-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-  .ins-h b{font:800 22px 'Archivo',sans-serif;color:var(--dn)}
-  .ins-h span{padding:6px 14px;border-radius:99px;background:var(--c);font:900 17px 'Archivo',sans-serif;color:#fff}
-  .ins-l.tot .ins-h b{color:#fff}.ins-l.tot .ins-h span{background:var(--dy);color:var(--dn)}
-  .ins-b{position:relative;height:34px;margin-top:7px;display:flex;align-items:center}
-  .ins-b i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:10px;background:var(--c);transition:width .3s}
-  .ins-b.a25 i{opacity:.28}
-  .ins-l.tot .ins-b.a25 i{background:#fff;opacity:.25}.ins-l.tot .ins-b.a26 i{background:var(--dy)}
-  .sl.on .ins-b i{width:var(--w);transition:width 1.4s cubic-bezier(.22,1,.36,1) calc(var(--k)*.2s + .9s)}
-  .ins-b em,.ins-b strong{position:relative;z-index:1;font:800 17px 'Archivo',sans-serif;font-style:normal}
-  .ins-b em{width:70px;padding-left:14px;color:var(--dn);opacity:.75}
-  .ins-b strong{font-size:20px;color:var(--dn)}
-  .ins-b.a26 em,.ins-b.a26 strong{color:#fff;opacity:1}
-  .ins-l.tot .ins-b em,.ins-l.tot .ins-b strong{color:#fff}.ins-l.tot .ins-b.a26 em,.ins-l.tot .ins-b.a26 strong{color:var(--dn)}
-  .ins-nota{font:500 15px 'Archivo',sans-serif;color:#8A93B8;padding-left:6px}
+  .rs-ks{position:absolute;left:100px;right:172px;top:250px;display:grid;grid-template-columns:1fr 1fr 1.12fr;gap:24px}
+  .rs-k{height:480px;box-sizing:border-box;padding:32px 34px;border-radius:36px;background:var(--bg);box-shadow:0 24px 50px rgba(22,58,107,.22);color:#fff;display:flex;flex-direction:column}
+  .rs-m-t{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.22)}
+  .rs-m-t img{height:66px;display:block}
+  .rs-m-t span{flex:none;padding:8px 14px;border-radius:99px;background:var(--ac);font:900 13px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--bg)}
+  .rs-big{flex:1;display:flex;flex-direction:column;justify-content:center}
+  .rs-big b{display:block;font:900 124px/.95 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--ac);font-variant-numeric:tabular-nums}
+  .rs-big strong{display:block;margin-top:16px;font:800 28px/1.15 'Archivo',sans-serif}
+  .rs-big span{display:block;margin-top:8px;font:500 18px/1.35 'Archivo',sans-serif;color:rgba(255,255,255,.8)}
+  .rs-k ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+  .rs-k li{display:flex;align-items:center;gap:18px}
+  .rs-k li b{flex:none;width:80px;font:900 50px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--ac)}
+  .rs-k li b.gre{font-size:27px;letter-spacing:.04em}
+  .rs-k li strong{display:block;font:800 21px/1.2 'Archivo',sans-serif}
+  .rs-k li span{display:block;margin-top:3px;font:500 17px/1.3 'Archivo',sans-serif;color:rgba(255,255,255,.75)}
+  .rs-rod{position:absolute;left:100px;right:172px;top:766px;padding:20px 28px;border-radius:24px;background:#fff;border:2px solid rgba(28,155,186,.25);font:500 21px/1.3 'Archivo',sans-serif;color:var(--dn)}
+  .rs-rod strong{font-weight:800;color:#1C9BBA}
+  /* Prêmios · Inscrições 2025 × 2026 (gráficos verticais) */
+  .pr-ins .topo{align-items:flex-start}
+  .ins-tot{text-align:right}
+  .ins-tot small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6B76A3}
+  .ins-tot b{display:block;margin-top:4px;font:900 120px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--dn);font-variant-numeric:tabular-nums}
+  .ins-tot p{margin:8px 0 0;display:flex;align-items:center;justify-content:flex-end;gap:12px;font:600 18px 'Archivo',sans-serif;color:var(--dn)}
+  .ins-pill{padding:6px 16px;border-radius:99px;background:var(--dy);font:900 22px 'Archivo',sans-serif;color:var(--dn)}
+  .ins-leg{position:absolute;left:100px;top:312px;display:flex;gap:26px;font:800 18px 'Archivo',sans-serif;color:var(--dn)}
+  .ins-leg span{display:flex;align-items:center;gap:10px}
+  .ins-leg i{width:22px;height:22px;border-radius:6px}
+  .y2025 i,.ch-b.y2025 i{background:#69C9E0}.y2026 i,.ch-b.y2026 i{background:#634EA0}
+  .ins-chs{position:absolute;left:100px;right:172px;top:360px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .ins-ch{height:410px;box-sizing:border-box;padding:24px 34px 20px;border-radius:32px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.08);display:flex;flex-direction:column}
+  .ins-h{display:flex;justify-content:space-between;align-items:center}
+  .ins-h b{font:800 24px 'Archivo',sans-serif;color:var(--dn)}
+  .ins-h span{padding:6px 14px;border-radius:99px;background:var(--dy);font:900 18px 'Archivo',sans-serif;color:var(--dn)}
+  .ch{flex:1;display:flex;justify-content:center;align-items:flex-end;gap:56px;margin-top:14px;border-bottom:2px solid rgba(22,58,107,.15)}
+  .ch-b{position:relative;width:150px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+  .ch-b i{display:block;width:100%;height:0;border-radius:16px 16px 0 0;transition:height .3s}
+  .sl.on .ch-b i{height:calc(var(--h) * .82);transition:height 1.4s cubic-bezier(.22,1,.36,1) calc(var(--k)*.15s + .9s)}
+  .ch-b b{margin-bottom:10px;font:900 34px 'Archivo',sans-serif;font-stretch:112%;color:var(--dn)}
+  .ch-b em{position:absolute;bottom:-34px;font:800 17px 'Archivo',sans-serif;font-style:normal;color:#6B76A3}
+  .ins-ch{padding-bottom:50px}
+  .ins-nota{position:absolute;left:104px;top:792px;font:500 15px 'Archivo',sans-serif;color:#8A93B8}
   /* Prêmios · Investimento 2025 (tela cheia com o governador) */
   .pr-inv{background:#081230}
   .gov-f{position:absolute;inset:0;overflow:hidden}
@@ -1200,48 +1193,42 @@
   <section class="sl d pr pr-res" data-bloco="premios" aria-label="Resultados de 2025">
     <div class="cartao">
       <div class="topo"><div><div class="d-olho e" style="--d:.3">05 · Resultados</div><h2 class="d-h2 e" style="--d:.4">A edição de 2025 em números</h2></div></div>
-      <div class="rs-n">
-        <div class="rs-rot e" style="--d:.5">Professor Nota 1000 · Escola Nota 1000</div>
-        <div class="rs-g">
-          <div class="rs-t e" style="--d:.6;--c:#634EA0"><b data-v="3307">3.307</b><span><strong>professores</strong> contemplados pelo Professor Nota 1000</span></div>
-          <div class="rs-t e" style="--d:.7;--c:#E5176D"><b data-v="229">229</b><span><strong>escolas</strong> contempladas pelo Escola Nota 1000</span></div>
-          <div class="rs-t rs-largo e" style="--d:.8;--c:#1C9BBA"><b data-v="6598">6.598</b><span><strong>profissionais e colaboradores</strong> beneficiados nas escolas premiadas</span></div>
+      <div class="rs-ks">
+        <div class="rs-k e" style="--d:.55;--bg:#634EA0;--ac:#E3E41A">
+          <div class="rs-m-t"><img src="assets/programas/professor-nota-1000.png" alt="Professor Nota 1000"><span>Edição 2025</span></div>
+          <div class="rs-big"><b data-v="3307">3.307</b><strong>professores contemplados</strong><span>pela prática docente que melhora a aprendizagem</span></div>
+        </div>
+        <div class="rs-k e" style="--d:.65;--bg:#E5176D;--ac:#fff">
+          <div class="rs-m-t"><img src="assets/programas/escola-nota-1000.png" alt="Escola Nota 1000"><span>Edição 2025</span></div>
+          <div class="rs-big"><b data-v="229">229</b><strong>escolas contempladas</strong><span>pelo avanço em aprendizagem, fluxo e gestão</span></div>
+        </div>
+        <div class="rs-k e" style="--d:.75;--bg:#0B1E8C;--ac:#E8B84A">
+          <div class="rs-m-t"><img src="assets/programas/melhores-do-ano.png" alt="Melhores do Ano"><span>Edição 2025</span></div>
+          <ul>
+            <li><b data-v="16">16</b><div><strong>estudantes</strong><span>um notebook para cada</span></div></li>
+            <li><b data-v="16">16</b><div><strong>professores</strong><span>intercâmbio nacional</span></div></li>
+            <li><b data-v="16">16</b><div><strong>escolas</strong><span>R$ 15 mil por escola</span></div></li>
+            <li><b class="gre">GREs</b><div><strong>destaques do ano</strong><span>remuneração adicional às equipes</span></div></li>
+          </ul>
         </div>
       </div>
-      <div class="rs-m e" style="--d:.7">
-        <div class="rs-m-t"><img src="assets/programas/melhores-do-ano.png" alt="Melhores do Ano"><span>Edição 2025</span></div>
-        <ul>
-          <li><b data-v="16">16</b><div><strong>estudantes</strong><span>um notebook para cada</span></div></li>
-          <li><b data-v="16">16</b><div><strong>professores</strong><span>intercâmbio nacional</span></div></li>
-          <li><b data-v="16">16</b><div><strong>escolas</strong><span>R$ 15 mil por escola</span></div></li>
-          <li><b class="gre">GREs</b><div><strong>destaques em resultados ou avanços</strong><span>remuneração adicional para as equipes</span></div></li>
-        </ul>
-      </div>
+      <div class="rs-rod e" style="--d:.95">Nas escolas premiadas pelo Escola Nota 1000, <strong>6.598 profissionais e colaboradores</strong> foram beneficiados.</div>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
 
   <section class="sl d pr pr-ins" data-bloco="premios" aria-label="Inscrições 2025 e 2026">
     <div class="cartao">
-      <div class="topo"><div><div class="d-olho e" style="--d:.3">05 · Resultados · Inscrições</div><h2 class="d-h2 e" style="--d:.4">Mais professores e escolas<br>querendo participar</h2></div></div>
-      <div class="ins-hero e" style="--d:.55">
-        <small>Inscrições em 2026</small>
-        <b data-v="6850">6.850</b>
-        <span class="ins-pill">+21,6%</span>
-        <p><strong>1.215 inscrições a mais</strong> que em 2025, quando foram 5.635, somando o Professor Nota 1000 e o Escola Nota 1000.</p>
+      <div class="topo"><div><div class="d-olho e" style="--d:.3">05 · Resultados · Inscrições</div><h2 class="d-h2 e" style="--d:.4">Mais professores e escolas<br>querendo participar</h2></div>
+        <div class="ins-tot e" style="--d:.55"><small>Total de inscritos em 2026</small><b data-v="6850">6.850</b><p><span class="ins-pill">+21,6%</span><span>1.215 a mais que em 2025 (5.635)</span></p></div></div>
+      <div class="ins-leg e" style="--d:.6"><span class="y2025"><i></i>2025</span><span class="y2026"><i></i>2026</span></div>
+      <div class="ins-chs">
+        <div class="ins-ch e" style="--d:.7"><div class="ins-h"><b>Professor Nota 1000</b><span>+22,4%</span></div>
+          <div class="ch"><div class="ch-b y2025" style="--h:81.7%;--k:0"><b>5.205</b><i></i><em>2025</em></div><div class="ch-b y2026" style="--h:100%;--k:1"><b>6.373</b><i></i><em>2026</em></div></div></div>
+        <div class="ins-ch e" style="--d:.8"><div class="ins-h"><b>Escola Nota 1000</b><span>+10,9%</span></div>
+          <div class="ch"><div class="ch-b y2025" style="--h:90.1%;--k:2"><b>430</b><i></i><em>2025</em></div><div class="ch-b y2026" style="--h:100%;--k:3"><b>477</b><i></i><em>2026</em></div></div></div>
       </div>
-      <div class="ins-c e" style="--d:.7">
-          <div class="ins-l tot" style="--c:#163A6B;--k:0"><div class="ins-h"><b>Total dos dois prêmios</b><span>+21,6%</span></div>
-            <div class="ins-b a25"><i style="--w:82.3%"></i><em>2025</em><strong>5.635</strong></div>
-            <div class="ins-b a26"><i style="--w:100%"></i><em>2026</em><strong>6.850</strong></div></div>
-          <div class="ins-l" style="--c:#634EA0;--k:1"><div class="ins-h"><b>Professor Nota 1000</b><span>+22,4%</span></div>
-            <div class="ins-b a25"><i style="--w:81.7%"></i><em>2025</em><strong>5.205</strong></div>
-            <div class="ins-b a26"><i style="--w:100%"></i><em>2026</em><strong>6.373</strong></div></div>
-          <div class="ins-l" style="--c:#E5176D;--k:2"><div class="ins-h"><b>Escola Nota 1000</b><span>+10,9%</span></div>
-            <div class="ins-b a25"><i style="--w:90.1%"></i><em>2025</em><strong>430</strong></div>
-            <div class="ins-b a26"><i style="--w:100%"></i><em>2026</em><strong>477</strong></div></div>
-        <div class="ins-nota">Cada barra compara a modalidade com ela mesma, de 2025 para 2026.</div>
-      </div>
+      <div class="ins-nota e" style="--d:.9">Cada gráfico tem a sua escala: compara a modalidade com ela mesma, de 2025 para 2026.</div>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
