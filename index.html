@@ -455,45 +455,50 @@
   .pr .topo .d-h2{margin-bottom:0;font-size:58px}
   .pr-tag{display:inline-block;padding:9px 18px;border-radius:99px;background:#fff;border:2px dashed rgba(22,58,107,.3);font:800 15px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dk);margin-bottom:12px}
 
-  /* P2 · objetivo: os anéis do Nota 1000 se desenham, recuam para a direita e o texto entra */
-  .pr-obj .cartao{background:#fff}
-  .aneis{position:absolute;left:0;top:0;width:1608px;height:860px;overflow:visible;pointer-events:none}
+  /* Anéis que se desenham (efeito dos slides do Nota 1000) */
   .aneis circle{fill:none;mix-blend-mode:multiply;stroke-dasharray:1;stroke-dashoffset:1;transform-box:fill-box;transform-origin:center;rotate:-90deg;transition:stroke-dashoffset .3s}
   .sl.on .aneis circle{stroke-dashoffset:0;transition:stroke-dashoffset 1.25s cubic-bezier(.65,0,.35,1) calc(var(--k)*.26s + .3s)}
-  .pr-obj .aneis{transform-origin:804px 430px;transition:transform .4s}
-  .sl.on.pr-obj .aneis{transform:translate(380px,20px) scale(.6);transition:transform 1.3s cubic-bezier(.65,0,.35,1) 2.5s}
+
+  /* P2 · objetivo: texto à esquerda, troféu 2026 à direita e o símbolo do Professor Nota 1000 no canto */
+  .pr-obj .cartao{background:#fff}
   .obj-t{position:absolute;left:100px;top:0;bottom:0;width:690px;display:flex;flex-direction:column;justify-content:center}
   .obj-t .d-h2{font-size:64px;margin-bottom:26px}
   .obj-t .d-txt{font-size:25px}
-  .obj-rot{position:absolute;translate:-50% -50%;text-align:center;font:900 21px/1.1 'Archivo',sans-serif;color:var(--dn);opacity:0;scale:.8;transition:opacity .3s,scale .3s}
-  .obj-rot small{display:block;font:600 15px 'Archivo',sans-serif;color:#4A5687}
-  .sl.on .obj-rot{opacity:1;scale:1;transition:opacity .7s ease calc(var(--k)*.15s + 3.5s),scale .9s cubic-bezier(.34,1.5,.64,1) calc(var(--k)*.15s + 3.5s)}
+  .obj-luz{position:absolute;left:820px;top:170px;width:700px;height:700px;border-radius:50%;background:radial-gradient(closest-side,rgba(229,23,109,.16),rgba(105,201,224,.12) 55%,transparent);opacity:0;transition:opacity .4s}
+  .sl.on .obj-luz{opacity:1;transition:opacity 1.6s ease .6s}
+  .obj-trofeu{position:absolute;left:880px;top:200px;height:640px;width:auto;filter:drop-shadow(0 40px 50px rgba(22,58,107,.28));opacity:0;translate:0 80px;transition:opacity .4s,translate .4s}
+  .sl.on .obj-trofeu{opacity:1;translate:none;transition:opacity 1s ease .5s,translate 1.4s cubic-bezier(.22,1,.36,1) .5s;animation:trFlut 6s ease-in-out 2s infinite}
+  @keyframes trFlut{50%{translate:0 -14px}}
+  .pn-sim{position:absolute;right:104px;top:34px;width:300px;height:146px;overflow:visible}
+  .pn-sim .um-b{fill:#9A86D6;transform-box:fill-box;transform-origin:bottom;scale:1 0;transition:scale .3s}
+  .sl.on .pn-sim .um-b{scale:1;transition:scale .7s cubic-bezier(.65,0,.35,1) .3s}
+  .pn-sim .um-g{fill:none;stroke:#E3E41A;stroke-width:22;stroke-linecap:butt;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .3s}
+  .sl.on .pn-sim .um-g{stroke-dashoffset:0;transition:stroke-dashoffset .7s cubic-bezier(.65,0,.35,1) .9s}
+  .sl.on .pn-sim circle{stroke-dashoffset:0;transition:stroke-dashoffset 1.1s cubic-bezier(.65,0,.35,1) calc(var(--k)*.25s + 1.1s);animation:pnBob 3.2s ease-in-out calc(var(--k)*.4s + 2.8s) infinite}
+  @keyframes pnBob{50%{translate:0 -7px}}
 
-  /* P3 · modalidades: troféu 2026 à esquerda, carrossel de fotos em pé (estilo shorts) à direita */
-  .tr26{position:absolute;left:0;top:0;bottom:0;width:540px;margin:0;overflow:hidden}
-  .tr26 img{width:100%;height:100%;object-fit:cover;object-position:20% 50%;display:block;transform:scale(1.08);transition:transform .4s}
-  .sl.on .tr26 img{transform:none;transition:transform 6s cubic-bezier(.2,.6,.3,1)}
-  .tr26 figcaption{position:absolute;left:32px;right:32px;bottom:32px;padding:20px 24px;border-radius:26px;background:rgba(22,58,107,.84);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;font:900 26px/1.15 'Archivo',sans-serif}
-  .tr26 figcaption small{display:block;margin-bottom:4px;font:900 13px 'Archivo',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mg)}
-  .pr-mod .mod-t{position:absolute;left:610px;right:112px;top:70px}
-  .pr-mod .d-h2{font-size:52px;margin-bottom:0}
-  .shorts{position:absolute;left:560px;right:72px;top:200px;bottom:0;overflow:hidden}
-  .sh{position:absolute;left:50%;top:22px;width:350px;height:622px;margin-left:-175px;border-radius:40px;overflow:hidden;background:#0B1240;border:6px solid #12123a;box-shadow:0 30px 60px rgba(10,6,40,.4);transition:transform .9s cubic-bezier(.65,0,.35,1),opacity .9s,filter .9s}
-  .sh>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-  .sh-g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,transparent 18%,transparent 46%,rgba(8,6,40,.92) 100%)}
-  .sh-bar{position:absolute;left:20px;right:20px;top:18px;height:5px;border-radius:5px;background:rgba(255,255,255,.35);overflow:hidden}
-  .sh-bar i{display:block;height:100%;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
-  .sh.cur .sh-bar i{animation:shBar 3.4s linear both}
-  @keyframes shBar{to{transform:none}}
-  .sh-tag{position:absolute;left:20px;top:40px;padding:8px 15px;border-radius:99px;background:var(--c);font:800 13px 'Archivo',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff}
-  .sh-ic{position:absolute;right:14px;bottom:200px;display:flex;flex-direction:column;gap:20px}
-  .sh-ic svg{width:34px;height:34px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
-  .sh-c{position:absolute;left:22px;right:70px;bottom:26px;color:#fff}
-  .sh-u{display:flex;align-items:center;gap:10px;font:700 16px 'Archivo',sans-serif}
-  .sh-u i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--dk);border:2px solid #fff;display:flex;align-items:center;justify-content:center}
-  .sh-u svg{width:20px;height:20px;fill:#fff}
-  .sh-c b{display:block;margin-top:12px;font:800 25px/1.12 'Archivo',sans-serif;text-wrap:balance}
-  .sh-c span{display:block;margin-top:6px;font:500 15px/1.35 'Archivo',sans-serif;opacity:.85}
+  /* P3 · modalidades: texto e faixas das modalidades à esquerda, carrossel de fotos à direita */
+  .pr-mod .mod-esq{position:absolute;left:100px;top:84px;width:690px}
+  .pr-mod .d-h2{font-size:56px;margin-bottom:18px}
+  .pr-mod .d-txt{font-size:21px}
+  .mfx{margin-top:30px;display:grid;gap:14px}
+  .mfx>div{display:flex;align-items:center;gap:22px;padding:16px 26px;border-radius:24px;background:var(--c);color:#fff;transform-origin:left;opacity:.6;scale:.96;transition:opacity .6s,scale .6s cubic-bezier(.22,1,.36,1),box-shadow .6s}
+  .mfx>div.ve{opacity:1;scale:1;box-shadow:0 16px 34px rgba(22,58,107,.25)}
+  .mfx img{flex:none;width:118px;height:auto;display:block}
+  .mfx b{display:block;font:800 22px 'Archivo',sans-serif}
+  .mfx span{display:block;margin-top:2px;font:500 17px/1.3 'Archivo',sans-serif;opacity:.88}
+  .mfx .mda b{color:var(--mg)}
+  .pcar{position:absolute;left:860px;right:112px;top:40px;bottom:40px;border-radius:40px;overflow:hidden;background:#0B1240;box-shadow:0 24px 50px rgba(22,58,107,.25)}
+  .pcar-t{position:absolute;inset:0;display:flex;transition:transform 1s cubic-bezier(.65,0,.35,1)}
+  .pcar-t figure{flex:none;width:100%;height:100%;margin:0;position:relative}
+  .pcar-t img{width:100%;height:100%;object-fit:cover;display:block}
+  .pcar::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(8,18,60,.75));pointer-events:none}
+  .pcar-c{position:absolute;left:36px;right:36px;bottom:34px;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;color:#fff}
+  .pcar-c b{display:block;font:800 26px/1.2 'Archivo',sans-serif}
+  .pcar-c small{display:inline-block;margin-bottom:10px;padding:7px 14px;border-radius:99px;background:var(--c,#634EA0);font:800 13px 'Archivo',sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:background .6s}
+  .pcar-d{display:flex;gap:8px;padding-bottom:8px}
+  .pcar-d i{width:10px;height:10px;border-radius:99px;background:rgba(255,255,255,.45);transition:width .5s,background .5s}
+  .pcar-d i.ve{width:30px;background:#fff}
 
   /* P4 · critérios: o fluxo do projeto ao prêmio + reconhecimento do Melhores do Ano sobre a foto */
   .pr-crit .esq{position:absolute;left:100px;top:84px;width:780px}
@@ -536,24 +541,22 @@
   .sl.on .verts figure:nth-child(1){transition-delay:.5s}.sl.on .verts figure:nth-child(2){transition-delay:.7s}.sl.on .verts figure:nth-child(3){transition-delay:.9s}
   .verts img{width:100%;height:100%;object-fit:cover;display:block}
 
-  /* P6 · governança: as duas gerências em conversa (estilo WhatsApp) e os anéis do Professor Nota 1000 à direita */
+  /* P6 · governança: as duas gerências com retrato redondo e atribuições, e os anéis do Professor Nota 1000 à direita */
   .pr-gov .topo{right:560px}
-  .zaps{position:absolute;left:100px;top:262px;width:1010px;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:30px}
-  .zap{display:flex;flex-direction:column;border-radius:30px;overflow:hidden;background:#EFEAE2;box-shadow:0 18px 40px rgba(22,58,107,.14)}
-  .zap header{display:flex;align-items:center;gap:14px;padding:16px 20px;background:#008069;color:#fff}
-  .zap header img{flex:none;width:80px;height:80px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.9)}
-  .zap header b{display:block;font:800 23px 'Archivo',sans-serif}
-  .zap header span{display:block;margin-top:2px;font:500 14px/1.25 'Archivo',sans-serif;opacity:.88}
-  .zap-b{flex:1;padding:16px 18px 26px;display:flex;flex-direction:column;align-items:flex-start;gap:9px;background-image:radial-gradient(rgba(0,0,0,.045) 1.5px,transparent 1.6px);background-size:22px 22px}
-  .zap-dia{align-self:center;padding:5px 14px;border-radius:9px;background:#fff;font:700 13px 'Archivo',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#54656F;box-shadow:0 1px 1px rgba(0,0,0,.08)}
-  .msg{position:relative;max-width:92%;margin:0;padding:10px 70px 10px 14px;border-radius:0 14px 14px 14px;background:#fff;font:500 19px/1.35 'Archivo',sans-serif;color:#111B21;box-shadow:0 1px 1px rgba(0,0,0,.1);opacity:0;scale:.85;transform-origin:0 0;transition:opacity .3s,scale .3s}
-  .msg+.msg{border-radius:14px}
-  .msg.eu{align-self:flex-end;background:#D9FDD3;border-radius:14px 0 14px 14px;transform-origin:100% 0}
-  .msg u{display:block;text-decoration:none;font:800 14px 'Archivo',sans-serif;color:var(--c);margin-bottom:2px}
-  .msg time{position:absolute;right:10px;bottom:7px;font:500 12px 'Archivo',sans-serif;color:#667781}
-  .msg.eu time::after{content:' ✓✓';color:#53BDEB;font-weight:800}
-  .sl.on .msg{opacity:1;scale:1;transition:opacity .4s ease calc(var(--k)*.32s + .8s),scale .5s cubic-bezier(.34,1.5,.64,1) calc(var(--k)*.32s + .8s)}
-  .pr-gov .aneis{left:1120px;width:450px;height:860px}
+  .ger-cs{position:absolute;left:100px;top:262px;width:1010px;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:30px}
+  .ger-c{border-radius:36px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.1);padding:30px 30px 32px;border-top:10px solid var(--c)}
+  .ger-top{display:flex;align-items:center;gap:20px}
+  .ger-foto{flex:none;width:128px;height:128px;padding:6px;border-radius:50%;background:conic-gradient(#69C9E0,#E3E41A,#E5176D,#634EA0,#69C9E0)}
+  .ger-foto img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:4px solid #fff;box-sizing:border-box}
+  .ger-top small{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--c);font:900 15px 'Archivo',sans-serif;letter-spacing:.16em;color:#fff}
+  .ger-top h3{margin:10px 0 0;font:800 19px/1.25 'Archivo',sans-serif;color:var(--dn)}
+  .ger-top em{display:block;margin-top:6px;font:600 15px 'Archivo',sans-serif;font-style:normal;color:#6B76A3}
+  .ger-l{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
+  .ger-l li{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:18px;background:var(--dc);font:600 19px/1.3 'Archivo',sans-serif;color:var(--dn);opacity:0;translate:-20px 0;transition:opacity .3s,translate .3s}
+  .sl.on .ger-l li{opacity:1;translate:none;transition:opacity .6s ease calc(var(--k)*.22s + .9s),translate .8s cubic-bezier(.22,1,.36,1) calc(var(--k)*.22s + .9s)}
+  .ger-l i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center}
+  .ger-l svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+  .pr-gov .aneis{position:absolute;top:0;left:1120px;width:450px;height:860px;overflow:visible;pointer-events:none}
   .gov-rot{position:absolute;translate:-50% -50%;text-align:center;font:900 26px/1.05 'Archivo',sans-serif;color:var(--dn);opacity:0;transition:opacity .3s}
   .gov-rot small{display:block;margin-top:4px;font:600 15px/1.25 'Archivo',sans-serif;color:#4A5687}
   .sl.on .gov-rot{opacity:1;transition:opacity .8s ease calc(var(--k)*.3s + 1.6s)}
@@ -581,15 +584,18 @@
   .pr .ast{position:absolute;left:100px;right:172px;bottom:50px;font:500 16px/1.45 'Archivo',sans-serif;color:#4A5687}
   .pr .ast b{color:var(--dn)}
 
-  /* P9 · relevância: feed de fotos */
-  .pr .ig-av{background:var(--dk);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--dy)}
-  .pr .ig-av svg{width:22px;height:22px;fill:#fff}
-  .pr .ig figcaption::before{content:'premiosgefdp '}
+  /* P9 · relevância: painel de fotos das cerimônias */
   .pr .pontos li::before{background:var(--dk)}
   .pr .pontos li{flex-direction:column;align-items:flex-start;gap:4px;font-size:23px}
   .pr .pontos li span{font:400 17px/1.35 'Archivo',sans-serif;opacity:.8}
   .pr .pontos li::before{position:absolute;margin:10px 0 0 -40px}
   .pr .pontos li{position:relative;padding-left:52px}
+  .pmu{position:absolute;left:640px;right:112px;top:40px;bottom:40px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:14px;grid-template-areas:"a a b c" "a a d c" "e f f g" "h f f i"}
+  .pmu figure{position:relative;margin:0;border-radius:22px;overflow:hidden;background:#0B1240;opacity:0;scale:.9;transition:opacity .3s,scale .3s}
+  .sl.on .pmu figure{opacity:1;scale:1;transition:opacity .7s ease calc(var(--k)*.12s + .5s),scale .9s cubic-bezier(.22,1,.36,1) calc(var(--k)*.12s + .5s)}
+  .pmu img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.12);transition:transform .4s}
+  .sl.on .pmu img{transform:none;transition:transform 9s cubic-bezier(.2,.6,.3,1) .5s}
+  .pmu figcaption{position:absolute;left:14px;bottom:14px;padding:7px 14px;border-radius:99px;background:rgba(11,18,64,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font:700 14px 'Archivo',sans-serif;color:#fff}
 
   /* Voo da logo do programa (da faixa ou do slide 5 até a abertura do bloco) */
   .voo{position:absolute;z-index:60;object-fit:contain;pointer-events:none}
@@ -1002,28 +1008,33 @@
 
   <section class="sl d pr pr-obj" data-bloco="premios" aria-label="Objetivo dos programas">
     <div class="cartao">
-      <svg class="aneis" viewBox="0 0 1608 860" aria-hidden="true"><circle pathLength="1" style="--k:0" cx="430" cy="410" r="240" stroke="#69C9E0" stroke-width="62"/><circle pathLength="1" style="--k:1" cx="790" cy="410" r="240" stroke="#E3E41A" stroke-width="62"/><circle pathLength="1" style="--k:2" cx="1150" cy="410" r="240" stroke="#E5176D" stroke-width="62"/><circle pathLength="1" style="--k:3" cx="1380" cy="110" r="110" stroke="#634EA0" stroke-width="30"/><circle pathLength="1" style="--k:4" cx="300" cy="780" r="120" stroke="#EF4B2A" stroke-width="30"/></svg>
-      <div class="obj-rot" style="left:960px;top:438px;--k:0">Professor<small>Nota 1000</small></div>
-      <div class="obj-rot" style="left:1176px;top:438px;--k:1">Escola<small>Nota 1000</small></div>
-      <div class="obj-rot" style="left:1392px;top:438px;--k:2">Melhores<small>do Ano</small></div>
       <div class="obj-t">
-        <div class="d-olho e" style="--d:2.6">Objetivo dos programas</div>
-        <h2 class="d-h2 e" style="--d:2.75">Reconhecer e valorizar quem faz a educação avançar</h2>
-        <p class="d-txt e" style="--d:2.9">Os prêmios reconhecem o <b>compromisso e a excelência</b> de professores e escolas da rede estadual, incentivam <b>práticas pedagógicas bem-sucedidas</b> e dão visibilidade a quem melhora o ensino e a aprendizagem.</p>
+        <div class="d-olho e" style="--d:.3">Objetivo dos programas</div>
+        <h2 class="d-h2 e" style="--d:.45">Reconhecer e valorizar quem faz a educação avançar</h2>
+        <p class="d-txt e" style="--d:.6">Os prêmios reconhecem o <b>compromisso e a excelência</b> de professores e escolas da rede estadual, incentivam <b>práticas pedagógicas bem-sucedidas</b> e dão visibilidade a quem melhora o ensino e a aprendizagem.</p>
       </div>
+      <div class="obj-luz" aria-hidden="true"></div>
+      <img class="obj-trofeu" src="assets/premios/trofeu26.png" alt="Troféu Melhores do Ano 2026">
+      <svg class="pn-sim aneis" viewBox="0 0 300 146" role="img" aria-label="Símbolo do Professor Nota 1000"><path class="um-g" pathLength="1" d="M8 112 C40 110 56 92 60 40"/><rect class="um-b" x="50" y="10" width="20" height="126"/><circle pathLength="1" style="--k:0" cx="120" cy="73" r="52" stroke="#69C9E0" stroke-width="22"/><circle pathLength="1" style="--k:1" cx="180" cy="73" r="52" stroke="#E3E41A" stroke-width="22"/><circle pathLength="1" style="--k:2" cx="240" cy="73" r="52" stroke="#634EA0" stroke-width="22"/></svg>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
 
   <section class="sl d pr pr-mod" data-bloco="premios" aria-label="Modalidades">
     <div class="cartao">
-      <figure class="tr26"><img src="assets/premios/trofeu26.jpg" alt="Troféu Melhores do Ano 2026"><figcaption><small>Troféu 2026</small>Melhores do Ano</figcaption></figure>
-      <div class="mod-t"><div class="d-olho e" style="--d:.3">01 · Modalidades</div><h2 class="d-h2 e" style="--d:.4">Professores, escolas e estudantes no centro</h2></div>
-      <div class="shorts" aria-label="Fotos das premiações por modalidade">
-        <article class="sh" style="--c:#634EA0"><img src="assets/premios/sh-professor.jpg" alt="Professor premiado com o troféu, na plateia" style="object-position:50% 40%"><div class="sh-g"></div><div class="sh-bar"><i></i></div><span class="sh-tag">Professor Nota 1000</span><div class="sh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div><div class="sh-c"><div class="sh-u"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.4A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.4 12H8a4 4 0 0 1-4-4V5h3zM6 7v1a2 2 0 0 0 1.2 1.8C7.1 9.2 7 8.6 7 8V7zm11 0v1c0 .6-.1 1.2-.2 1.8A2 2 0 0 0 18 8V7z"/></svg></i>premiosgefdp</div><b>O professor que transforma a sala de aula</b><span>Projeto pedagógico próprio, com resultado na aprendizagem</span></div></article>
-        <article class="sh" style="--c:#E5176D"><img src="assets/premios/sh-escola.jpg" alt="Gestores da escola recebem o troféu no palco" style="object-position:40% 50%"><div class="sh-g"></div><div class="sh-bar"><i></i></div><span class="sh-tag">Escola Nota 1000</span><div class="sh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div><div class="sh-c"><div class="sh-u"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.4A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.4 12H8a4 4 0 0 1-4-4V5h3zM6 7v1a2 2 0 0 0 1.2 1.8C7.1 9.2 7 8.6 7 8V7zm11 0v1c0 .6-.1 1.2-.2 1.8A2 2 0 0 0 18 8V7z"/></svg></i>premiosgefdp</div><b>A escola que avança junta</b><span>Aprendizagem, fluxo e gestão em cinco dimensões</span></div></article>
-        <article class="sh" style="--c:#C99A2E"><img src="assets/premios/sh-estudante.jpg" alt="Estudante premiado com um notebook" style="object-position:50% 30%"><div class="sh-g"></div><div class="sh-bar"><i></i></div><span class="sh-tag">Melhores do Ano</span><div class="sh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div><div class="sh-c"><div class="sh-u"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.4A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.4 12H8a4 4 0 0 1-4-4V5h3zM6 7v1a2 2 0 0 0 1.2 1.8C7.1 9.2 7 8.6 7 8V7zm11 0v1c0 .6-.1 1.2-.2 1.8A2 2 0 0 0 18 8V7z"/></svg></i>premiosgefdp</div><b>O estudante destaque do ano</b><span>Notebooks e intercâmbio para quem se destaca</span></div></article>
-        <article class="sh" style="--c:#C99A2E"><img src="assets/premios/sh-plateia.jpg" alt="Estudantes na plateia da cerimônia" style="object-position:50% 40%"><div class="sh-g"></div><div class="sh-bar"><i></i></div><span class="sh-tag">Melhores do Ano</span><div class="sh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div><div class="sh-c"><div class="sh-u"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.4A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.4 12H8a4 4 0 0 1-4-4V5h3zM6 7v1a2 2 0 0 0 1.2 1.8C7.1 9.2 7 8.6 7 8V7zm11 0v1c0 .6-.1 1.2-.2 1.8A2 2 0 0 0 18 8V7z"/></svg></i>premiosgefdp</div><b>Uma festa de toda a rede</b><span>Professores, escolas, GREs e estudantes reconhecidos</span></div></article>
+      <div class="mod-esq">
+        <div class="d-olho e" style="--d:.3">01 · Modalidades</div>
+        <h2 class="d-h2 e" style="--d:.4">Professores, escolas e estudantes</h2>
+        <p class="d-txt e" style="--d:.5">A valorização acontece em três frentes: <b>o professor em sala</b>, <b>a escola como um todo</b> e <b>os grandes destaques da rede</b> no ano. Cada edital reconhece um jeito de fazer a educação avançar.</p>
+        <div class="mfx e" style="--d:.65">
+          <div style="--c:#634EA0"><img src="assets/programas/professor-nota-1000.png" alt="Professor Nota 1000"><div><b>Professor Nota 1000</b><span>A prática docente que melhora a aprendizagem</span></div></div>
+          <div style="--c:#E5176D"><img src="assets/programas/escola-nota-1000.png" alt="Escola Nota 1000"><div><b>Escola Nota 1000</b><span>A escola que avança em aprendizagem, fluxo e gestão</span></div></div>
+          <div class="mda" style="--c:#0B1E8C"><img src="assets/programas/melhores-do-ano.png" alt="Melhores do Ano"><div><b>Melhores do Ano</b><span>Professores, escolas, GREs e estudantes destaque</span></div></div>
+        </div>
+      </div>
+      <div class="pcar e" style="--d:.5" aria-label="Fotos das premiações por modalidade">
+        <div class="pcar-t"><figure data-m="0" data-c="#634EA0" data-tag="Professor Nota 1000" data-txt="O professor que transforma a sala de aula"><img src="assets/premios/sh-professor.jpg" alt="Professor premiado com o troféu, na plateia" style="object-position:50% 35%"></figure><figure data-m="1" data-c="#E5176D" data-tag="Escola Nota 1000" data-txt="A escola que avança junta"><img src="assets/premios/sh-escola.jpg" alt="Gestores da escola recebem o troféu no palco" style="object-position:40% 40%"></figure><figure data-m="2" data-c="#0B1E8C" data-tag="Melhores do Ano" data-txt="O estudante destaque do ano"><img src="assets/premios/sh-estudante.jpg" alt="Estudante premiado com um notebook" style="object-position:50% 30%"></figure><figure data-m="2" data-c="#0B1E8C" data-tag="Melhores do Ano" data-txt="Uma festa de toda a rede"><img src="assets/premios/sh-plateia.jpg" alt="Estudantes na plateia da cerimônia" style="object-position:50% 40%"></figure></div>
+        <div class="pcar-c"><div><small></small><b></b></div><div class="pcar-d" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
       </div>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
@@ -1069,7 +1080,7 @@
       </div>
       <div class="verts" aria-hidden="true">
         <figure><img src="assets/premios/v-notebook.jpg" alt="" style="object-position:40% 40%"></figure>
-        <figure><img src="assets/premios/v-leitura.jpg" alt="" style="object-position:50% 50%"></figure>
+        <figure><img src="assets/premios/v-joao.jpg" alt="" style="object-position:22% 50%"></figure>
         <figure><img src="assets/premios/v-premiada.jpg" alt="" style="object-position:50% 40%"></figure>
       </div>
       <div class="lombada pz" aria-hidden="true"></div>
@@ -1079,14 +1090,14 @@
   <section class="sl d pr pr-gov" data-bloco="premios" aria-label="Governança compartilhada">
     <div class="cartao">
       <div class="topo"><div><div class="d-olho e" style="--d:.3">04 · Governança compartilhada</div><h2 class="d-h2 e" style="--d:.4">Duas gerências, um mesmo processo</h2></div></div>
-      <div class="zaps">
-        <article class="zap e" style="--d:.5;--c:#634EA0">
-          <header><img src="assets/premios/av-gefdp.jpg" alt="Tatiany Andrade"><div><b>GEFDP</b><span>Gerência Executiva de Formação e Desenvolvimento dos Profissionais da Educação</span></div></header>
-          <div class="zap-b"><span class="zap-dia">Parte pedagógica</span><p class="msg" style="--k:0"><u>Tatiany Andrade · Gerente Executiva</u>Elabora os editais<time>09:00</time></p><p class="msg" style="--k:1">Conduz a parte pedagógica: guia, temáticas e critérios<time>09:01</time></p><p class="msg" style="--k:2">Alinha os prêmios às políticas da Secretaria<time>09:01</time></p><p class="msg" style="--k:3">Participa da estruturação avaliativa<time>09:02</time></p></div>
+      <div class="ger-cs">
+        <article class="ger-c e" style="--d:.5;--c:#634EA0">
+          <div class="ger-top"><span class="ger-foto"><img src="assets/premios/av-gefdp.jpg" alt="Tatiany Andrade"></span><div><small>GEFDP</small><h3>Gerência Executiva de Formação e Desenvolvimento dos Profissionais da Educação</h3><em>Tatiany Andrade · Gerente Executiva</em></div></div>
+          <ul class="ger-l"><li style="--k:0"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Elabora os editais</li><li style="--k:1"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Conduz a parte pedagógica: guia, temáticas e critérios</li><li style="--k:2"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Alinha os prêmios às políticas da Secretaria</li><li style="--k:3"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Participa da estruturação avaliativa</li></ul>
         </article>
-        <article class="zap e" style="--d:.65;--c:#008069">
-          <header><img src="assets/premios/av-ggeps.jpg" alt="Representante da Gerência de Gestão de Pessoas"><div><b>GGEPS</b><span>Gerência de Gestão de Pessoas</span></div></header>
-          <div class="zap-b"><span class="zap-dia">Sistema e pagamentos</span><p class="msg" style="--k:4"><u>Gestão de Pessoas</u>Gerencia o sistema dos prêmios<time>09:03</time></p><p class="msg" style="--k:5">Organiza as informações de inscrições e envios<time>09:03</time></p><p class="msg" style="--k:6">Conduz a avaliação pelo sistema<time>09:04</time></p><p class="msg" style="--k:7">Operacionaliza os pagamentos<time>09:04</time></p></div>
+        <article class="ger-c e" style="--d:.65;--c:#E5176D">
+          <div class="ger-top"><span class="ger-foto"><img src="assets/premios/av-ggeps.jpg" alt="Representante da Gerência de Gestão de Pessoas"></span><div><small>GGEPS</small><h3>Gerência de Gestão de Pessoas</h3><em>Recursos Humanos da SEE</em></div></div>
+          <ul class="ger-l"><li style="--k:4"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Gerencia o sistema dos prêmios</li><li style="--k:5"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Organiza as informações de inscrições e envios</li><li style="--k:6"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Conduz a avaliação pelo sistema</li><li style="--k:7"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Operacionaliza os pagamentos</li></ul>
         </article>
       </div>
       <svg class="aneis" viewBox="0 0 450 860" aria-hidden="true" style="opacity:.55"><circle pathLength="1" style="--k:0" cx="225" cy="215" r="175" stroke="#69C9E0" stroke-width="50"/><circle pathLength="1" style="--k:1" cx="225" cy="430" r="175" stroke="#E3E41A" stroke-width="50"/><circle pathLength="1" style="--k:2" cx="225" cy="645" r="175" stroke="#634EA0" stroke-width="50"/></svg>
@@ -1153,7 +1164,7 @@
           <li class="e" style="--d:.85">Escolas alinhadas às prioridades<span>Aprendizagem, fluxo, equidade e gestão</span></li>
         </ul>
       </div>
-      <div class="feed" id="pr-feed" aria-label="Fotos das cerimônias de premiação"></div>
+      <div class="pmu" aria-label="Painel de fotos das cerimônias de premiação"><figure style="grid-area:a;--k:0"><img src="assets/premios/f-evento.jpg" alt="" style="object-position:50% 50%"><figcaption>Auditório lotado</figcaption></figure><figure style="grid-area:b;--k:1"><img src="assets/premios/f-cheque.jpg" alt="" style="object-position:50% 50%"><figcaption>Entrega do prêmio</figcaption></figure><figure style="grid-area:c;--k:2"><img src="assets/premios/f-estudantes2.jpg" alt="" style="object-position:50% 40%"></figure><figure style="grid-area:d;--k:3"><img src="assets/premios/f-certificados.jpg" alt="" style="object-position:50% 50%"></figure><figure style="grid-area:e;--k:4"><img src="assets/premios/f-autoridades5.jpg" alt="" style="object-position:35% 40%"></figure><figure style="grid-area:f;--k:5"><img src="assets/premios/f-notebook-trofeu.jpg" alt="" style="object-position:45% 50%"><figcaption>Notebook e troféu</figcaption></figure><figure style="grid-area:g;--k:6"><img src="assets/premios/f-estudantes.jpg" alt="" style="object-position:50% 40%"></figure><figure style="grid-area:h;--k:7"><img src="assets/premios/f-registro2.jpg" alt="" style="object-position:50% 40%"></figure><figure style="grid-area:i;--k:8"><img src="assets/premios/f-autoridades.jpg" alt="" style="object-position:50% 50%"></figure></div>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
@@ -1320,33 +1331,21 @@
     return false;
   }
 
-  // Prêmios · modalidades: carrossel de fotos em pé (estilo shorts); o card do centro fica maior e a barra marca o tempo.
+  // Prêmios · modalidades: carrossel de fotos à direita; a faixa da modalidade da foto acende à esquerda.
   (function () {
-    var box = document.querySelector('.pr-mod'), cs = [].slice.call(box.querySelectorAll('.sh')), n = cs.length, cur = 0, t;
+    var box = document.querySelector('.pr-mod'), tr = box.querySelector('.pcar-t'), fs = [].slice.call(tr.children), n = fs.length,
+      fx = [].slice.call(box.querySelectorAll('.mfx>div')), ds = [].slice.call(box.querySelectorAll('.pcar-d i')),
+      leg = box.querySelector('.pcar-c'), cur = 0, t;
     function pos() {
-      cs.forEach(function (c, j) {
-        var o = j - cur; if (o > n / 2) o -= n; if (o < -n / 2) o += n; var a = Math.abs(o);
-        c.style.transform = 'translateX(' + (o * 300) + 'px) scale(' + (1 - a * .16) + ')';
-        c.style.opacity = a > 1 ? 0 : 1; c.style.zIndex = 10 - a; c.style.filter = a ? 'saturate(.6) brightness(.75)' : 'none';
-        c.classList.remove('cur'); if (!a) { void c.offsetWidth; c.classList.add('cur'); }
-      });
+      var f = fs[cur];
+      tr.style.transform = 'translateX(' + (-cur * 100) + '%)';
+      leg.style.setProperty('--c', f.dataset.c); leg.querySelector('small').textContent = f.dataset.tag; leg.querySelector('b').textContent = f.dataset.txt;
+      fx.forEach(function (x, k) { x.classList.toggle('ve', k === +f.dataset.m); });
+      ds.forEach(function (d, k) { d.classList.toggle('ve', k === cur); });
     }
-    function gira() { clearTimeout(t); t = setTimeout(function () { if (atual !== box) return; cur = (cur + 1) % n; pos(); gira(); }, 3400); }
+    function gira() { clearTimeout(t); t = setTimeout(function () { if (atual !== box) return; cur = (cur + 1) % n; pos(); gira(); }, 3800); }
     pos();
     box.addEventListener('entra', function () { cur = 0; pos(); gira(); });
-  })();
-
-  // Prêmios · relevância: feed de fotos das cerimônias, em três colunas passando (cada coluna repete as fotos para o loop).
-  (function () {
-    var acoes = '<div class="ig-acoes" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div>';
-    var av = '<span class="ig-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.4A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.4 12H8a4 4 0 0 1-4-4V5h3zM6 7v1a2 2 0 0 0 1.2 1.8C7.1 9.2 7 8.6 7 8V7zm11 0v1c0 .6-.1 1.2-.2 1.8A2 2 0 0 0 18 8V7z"/></svg></span>';
-    var cols = [
-      [['f-estudantes', 'Estudantes na plateia', '50% 40%'], ['f-cheque', 'Entrega do prêmio', '50% 50%'], ['f-autoridades5', 'Autoridades na cerimônia', '35% 40%'], ['f-registro2', 'Registro da premiação', '50% 40%']],
-      [['f-notebook-trofeu', 'Notebook e troféu', '45% 50%'], ['f-evento', 'Auditório lotado', '50% 50%'], ['f-certificados', 'Entrega de certificados', '50% 50%'], ['f-estudantes2', 'Orgulho de ser premiado', '50% 40%']],
-      [['f-autoridades', 'Melhores do Ano', '50% 50%'], ['f-estudantes3', 'A rede reunida', '50% 40%'], ['f-autoridades4', 'Reconhecimento público', '30% 40%'], ['f-plateia2', 'Cerimônia de premiação', '60% 50%']]
-    ];
-    var post = function (f) { return '<figure class="ig"><div class="ig-topo">' + av + '<span><b>Prêmios GEFDP</b><small>Professor · Escola · Melhores do Ano</small></span></div><img class="ig-foto" src="assets/premios/' + f[0] + '.jpg" alt="" style="object-position:' + f[2] + '">' + acoes + '<figcaption>' + f[1] + '</figcaption></figure>'; };
-    document.getElementById('pr-feed').innerHTML = cols.map(function (c, k) { var h = c.map(post).join(''); return '<div class="ig-col c' + k + '"><div class="ig-trilho">' + h + h + '</div></div>'; }).join('');
   })();
 
   iniciar.addEventListener('click', function (e) { e.preventDefault(); go(1); });
