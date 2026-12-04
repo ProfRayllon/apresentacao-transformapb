@@ -550,22 +550,23 @@
 
   /* P6 · governança: as duas gerências com retrato redondo e atribuições, e os anéis do Professor Nota 1000 à direita */
   .pr-gov .topo{right:560px}
-  .ger-cs{position:absolute;left:100px;top:262px;width:1010px;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:30px}
-  .ger-c{border-radius:36px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.1);padding:30px 30px 32px}
-  .ger-top{display:flex;align-items:center;gap:20px}
-  .ger-foto{flex:none;width:128px;height:128px;padding:6px;border-radius:50%;background:conic-gradient(#69C9E0,#E3E41A,#E5176D,#634EA0,#69C9E0)}
+  .ger-cs{position:absolute;left:100px;top:262px;width:930px;display:grid;gap:26px}
+  .ger-c{display:grid;grid-template-columns:330px 1fr;align-items:center;gap:34px;border-radius:36px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.1);padding:30px 34px}
+  .ger-top{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding-right:30px;border-right:2px solid var(--dc)}
+  .ger-foto{flex:none;width:112px;height:112px;padding:6px;border-radius:50%;background:conic-gradient(#69C9E0,#E3E41A,#E5176D,#634EA0,#69C9E0)}
   .ger-foto img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:4px solid #fff;box-sizing:border-box}
+  .ger-id{display:flex;align-items:center;gap:18px}
   .ger-top small{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--c);font:900 15px 'Archivo',sans-serif;letter-spacing:.16em;color:#fff}
-  .ger-top h3{margin:10px 0 0;font:800 19px/1.25 'Archivo',sans-serif;color:var(--dn)}
+  .ger-top h3{margin:0;font:800 18px/1.25 'Archivo',sans-serif;color:var(--dn)}
   .ger-top em{display:block;margin-top:6px;font:600 15px 'Archivo',sans-serif;font-style:normal;color:#6B76A3}
-  .ger-l{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
-  .ger-l li{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:18px;background:var(--dc);font:600 19px/1.3 'Archivo',sans-serif;color:var(--dn);opacity:0;translate:-20px 0;transition:opacity .3s,translate .3s}
+  .ger-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .ger-l li{display:flex;align-items:center;gap:14px;min-height:76px;padding:12px 16px;border-radius:18px;background:var(--dc);font:600 18px/1.3 'Archivo',sans-serif;color:var(--dn);opacity:0;translate:-20px 0;transition:opacity .3s,translate .3s}
   .sl.on .ger-l li{opacity:1;translate:none;transition:opacity .6s ease calc(var(--k)*.22s + .9s),translate .8s cubic-bezier(.22,1,.36,1) calc(var(--k)*.22s + .9s)}
   .ger-l i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center}
   .ger-l svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
-  .guia{position:absolute;left:1132px;top:96px;width:430px;margin:0}
-  .guia img{display:block;width:100%;border-radius:14px;box-shadow:0 30px 60px rgba(22,58,107,.28);rotate:2deg}
-  .guia figcaption{margin-top:24px;text-align:center;font:600 14px 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9AA3C4}
+  .guia{position:absolute;left:1135px;top:110px;width:430px;margin:0}
+  .guia img{display:block;width:100%}
+  .guia figcaption{margin-top:14px;text-align:center;font:600 14px 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9AA3C4}
   .pr-gov .aneis{position:absolute;top:0;left:1120px;width:450px;height:860px;overflow:visible;pointer-events:none}
   .gov-rot{position:absolute;translate:-50% -50%;text-align:center;font:900 26px/1.05 'Archivo',sans-serif;color:var(--dn);opacity:0;transition:opacity .3s}
   .gov-rot small{display:block;margin-top:4px;font:600 15px/1.25 'Archivo',sans-serif;color:#4A5687}
@@ -1116,15 +1117,15 @@
       <div class="topo"><div><div class="d-olho e" style="--d:.3">04 · Governança compartilhada</div><h2 class="d-h2 e" style="--d:.4">Duas gerências, um mesmo processo</h2></div></div>
       <div class="ger-cs">
         <article class="ger-c e" style="--d:.5;--c:#634EA0">
-          <div class="ger-top"><span class="ger-foto"><img src="assets/premios/av-gefdp.jpg" alt="Tatiany Andrade"></span><div><small>GEFDP</small><h3>Gerência Executiva de Formação e Desenvolvimento dos Profissionais da Educação</h3><em>Tatiany Andrade · Gerente Executiva</em></div></div>
+          <div class="ger-top"><div class="ger-id"><span class="ger-foto"><img src="assets/premios/av-gefdp.jpg" alt="Tatiany Andrade"></span><small>GEFDP</small></div><div><h3>Gerência Executiva de Formação e Desenvolvimento dos Profissionais da Educação</h3><em>Tatiany Andrade · Gerente Executiva</em></div></div>
           <ul class="ger-l"><li style="--k:0"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Elabora os editais</li><li style="--k:1"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Conduz a parte pedagógica: guia, temáticas e critérios</li><li style="--k:2"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Alinha os prêmios às políticas da Secretaria</li><li style="--k:3"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Participa da estruturação avaliativa</li></ul>
         </article>
         <article class="ger-c e" style="--d:.65;--c:#E5176D">
-          <div class="ger-top"><span class="ger-foto"><img src="assets/premios/av-ggeps.jpg" alt="Representante da Gerência de Gestão de Pessoas"></span><div><small>GGEPS</small><h3>Gerência de Gestão de Pessoas</h3><em>Recursos Humanos da SEE</em></div></div>
+          <div class="ger-top"><div class="ger-id"><span class="ger-foto"><img src="assets/premios/av-ggeps.jpg" alt="Representante da Gerência de Gestão de Pessoas"></span><small>GGEPS</small></div><div><h3>Gerência de Gestão de Pessoas</h3><em>Recursos Humanos da SEE</em></div></div>
           <ul class="ger-l"><li style="--k:4"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Gerencia o sistema dos prêmios</li><li style="--k:5"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Organiza as informações de inscrições e envios</li><li style="--k:6"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Conduz a avaliação pelo sistema</li><li style="--k:7"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Operacionaliza os pagamentos</li></ul>
         </article>
       </div>
-      <figure class="guia e" style="--d:.5"><img src="assets/premios/guia-capa.jpg" alt="Capa do Guia de Orientações dos Prêmios 2026"><figcaption>Guia de Orientações · Prêmios</figcaption></figure>
+      <figure class="guia e" style="--d:.5"><img src="assets/premios/guia-capa.webp" alt="Capa do Guia de Orientações dos Prêmios 2026"><figcaption>Guia de Orientações · Prêmios</figcaption></figure>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
