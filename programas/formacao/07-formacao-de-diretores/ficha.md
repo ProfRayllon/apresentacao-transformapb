@@ -19,10 +19,11 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 5. **Metodologia:** 4 pontos, com fotos em formato de feed passando
 6. **Materiais produzidos** (continua a metodologia): camiseta, ecobag, bloco, garrafa, canetas e crachá (foto a enviar)
 7. **Periodicidade:** calendário do ano; hoje, 1 formação (setembro, em 2025); proposta: início do ano (orientação e planejamento) e final do ano (consolidação e avaliação)
-8. **Governança:** gerências parceiras e força política estadual à esquerda; fotos passando à direita
-9. **Resultados:** 2025 (azul-claro) × 2026 (amarelo sobre azul-marinho), com % de participação em destaque; gráfico por GRE de 2026 embaixo
-10. **Investimentos:** espaço reservado, valores a consolidar
-11. **Perspectivas para 2027**
+8. **Governança** (em dois passos, com →): primeiro as gerências parceiras (retratos em pé), depois a força política estadual (mural de fotos das autoridades)
+9. **Resultados:** foto em pé; 2025 e 2026 lado a lado, cada um só com a participação (%), o número de escolas e a avaliação geral do evento com estrelas; card com 85% e 83% (2026) passando em loop
+10. **Participação por GRE:** 2025 × 2026 por GRE, de ponta a ponta, com a média de cada ano na legenda
+11. **Investimentos:** espaço reservado, valores a consolidar
+12. **Perspectivas para 2027**
 
 ## Dados consolidados
 | | 2025 | 2026 |
@@ -32,6 +33,8 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 | Carga horária | 16 h (02 a 09/09/2025) | — |
 | Avaliação | satisfação geral 8,79 | pedagógica 9,56 · logística 9,48 (média 9,52) |
 | Outros | — | 83% deram nota máxima; 85% dizem ter adquirido novos conhecimentos |
+
+**Participação por GRE em 2025** (presentes / escolas; o painel não traz a 04ª, 11ª e 13ª): 01ª 82/90 · 02ª 57/58 · 03ª 79/82 · 05ª 26/26 · 06ª 39/43 · 07ª 30/30 · 08ª 19/21 · 09ª 33/33 · 10ª 27/28 · 12ª 20/23 · 14ª 29/31 · 15ª 22/22 · 16ª 52/62
 
 **Participação por GRE em 2026:**
 - 100%: 03ª, 13ª, 04ª, 15ª
