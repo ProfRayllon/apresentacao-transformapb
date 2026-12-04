@@ -9,7 +9,7 @@
 | **Responsável na GEFDP** | |
 | **Público** | |
 
-<!-- Depois de marcar o status, use as seções do modelo correspondente em ../../_modelo/ -->
+<!-- Depois de marcar o status, use as seções do modelo correspondente em ../../../_modelo/ -->
 
 ## Em uma frase
 

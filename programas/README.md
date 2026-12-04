@@ -26,8 +26,7 @@ Cada programa tem uma pasta com:
 | # | Programa | Frente | Status | Ficha |
 |---|---|---|---|---|
 | 01 | Transforma Educação PB | Formação | Institucionalizado *(a confirmar)* | em andamento |
-| 02 | Professor Nota 1000 | Formação | | vazia |
-| 03 | Escola Nota 1000 | Formação | | vazia |
+| 02 | **Prêmios**: Professor Nota 1000, Escola Nota 1000 e Melhores do Ano (uma subpasta para cada) | Formação | | vazia |
 | 04 | Jornada Formativa | Formação | | vazia |
 | 05 | Talk & Learn | Formação | | vazia |
 | 06 | Español en Movimiento | Formação | | vazia |
@@ -36,7 +35,6 @@ Cada programa tem uma pasta com:
 | 09 | Estágio Docente | Formação | | vazia |
 | 10 | Conexão Mundo | Formação | | vazia |
 | 11 | Antes que Aconteça | Formação | | vazia |
-| 12 | Melhores do Ano | Formação | | vazia |
 | 01 | Educação Híbrida na Paraíba | Inovação | | vazia |
 | — | IEG | fora das frentes | | vazia |
 
