@@ -15,20 +15,20 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 1. **Abertura:** a logo vem da faixa ou do slide 5 e depois se acomoda ao lado do card "o que é" (texto do portfólio)
 2. **Público-alvo:** diretores das escolas estaduais; público delimitado, com logística mais simples
 3. **Objetivos:** texto corrido com destaques, ao lado de 3 fotos que se alternam devagar, em loop
-4. **Planejamento:** frente pedagógica (palestras, oficinas, participação, materiais) e frente logística (inscrição → credenciamento → formação no polo); mapa da Paraíba com os 3 polos e as sedes das 16 GREs
+4. **Planejamento:** dois cards com itens numerados (pedagógico: palestras, participação dos diretores, materiais pedagógicos; logístico: inscrição, divisão em 3 polos, credenciamento no evento); mapa da Paraíba com os 3 polos e as sedes das 16 GREs
 5. **Metodologia:** 4 pontos, com fotos em formato de feed passando
 6. **Materiais produzidos** (continua a metodologia): camiseta, ecobag, bloco, garrafa, canetas e crachá (foto a enviar)
-7. **Periodicidade:** calendário do ano; hoje, 1 formação (setembro, em 2025); proposta: início do ano (orientação e planejamento) e final do ano (consolidação e avaliação)
-8. **Governança** (em dois passos, com →): primeiro as gerências parceiras (retratos em pé), depois a força política estadual (mural de fotos das autoridades)
+7. **Periodicidade:** calendário do ano com uma formação inicial (início do ano: orientação e planejamento) e uma final (final do ano: consolidação e avaliação)
+8. **Governança** (em dois passos, com →): primeiro as gerências parceiras (retratos em pé), depois a força política estadual (carrossel horizontal de fotos das autoridades)
 9. **Resultados:** foto em pé; 2025 e 2026 lado a lado, cada um só com a participação (%), o número de escolas e a avaliação geral do evento com estrelas; card com 85% e 83% (2026) passando em loop
-10. **Participação por GRE:** 2025 × 2026 por GRE, de ponta a ponta, com a média de cada ano na legenda
+10. **Participação por GRE (2026):** 16 barras, da 1ª à 16ª GRE, com o % de cada uma e a linha da rede (93%)
 11. **Investimentos:** espaço reservado, valores a consolidar
 12. **Perspectivas para 2027**
 
 ## Dados consolidados
 | | 2025 | 2026 |
 |---|---|---|
-| Diretores | 553 credenciados; 94% de participação nas 13 GREs do painel (515 de 549 escolas) | 557 presentes, de 599 escolas (93%) |
+| Diretores | 553 credenciados, de 599 escolas (92%) | 557 presentes, de 599 escolas (93%) |
 | Polos | Sousa, Campina Grande, João Pessoa | Sousa, Campina Grande, João Pessoa |
 | Carga horária | 16 h (02 a 09/09/2025) | — |
 | Avaliação | satisfação geral 8,79 | pedagógica 9,56 · logística 9,48 (média 9,52) |

@@ -392,6 +392,37 @@
   .b.sd em{bottom:10px;opacity:1;font-size:14px;color:rgba(255,255,255,.5)}
   .d-gre .ast{position:absolute;left:100px;bottom:56px;font:500 16px 'Archivo',sans-serif;color:rgba(255,255,255,.6)}
 
+  .cards2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:10px}
+  .cp{padding:28px 26px 30px;border-radius:30px;background:#fff;box-shadow:0 12px 30px rgba(14,33,127,.08)}
+  .cp small{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--dy);font:900 14px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dn)}
+  .itens{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:18px}
+  .itens li{display:flex;align-items:center;gap:16px;font:800 22px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .itens i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--dn);color:var(--dy);display:flex;align-items:center;justify-content:center;font:900 19px 'Archivo',sans-serif;font-style:normal}
+  .momentos2{position:absolute;left:0;right:0;top:90px;bottom:0}
+  .mm{position:absolute;top:0;bottom:0;width:520px;border-radius:36px;overflow:hidden;box-shadow:0 24px 60px rgba(14,33,127,.25)}
+  .mm.a{left:0}.mm.b{right:0}
+  .mm img{width:100%;height:100%;object-fit:cover;display:block}
+  .mm div{position:absolute;left:18px;right:18px;bottom:18px;padding:22px 26px;border-radius:24px;background:rgba(14,33,127,.84);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff}
+  .mm small{display:block;font:800 14px 'Archivo',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--dy)}
+  .mm b{display:block;margin-top:6px;font:900 30px/1.15 'Archivo',sans-serif}
+  .momentos2 .ponte{left:520px;right:520px}
+  .momentos2 .ponte span{position:absolute;left:50%;top:-44px;transform:translateX(-50%);white-space:nowrap;font:800 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dk)}
+  .d-per .cal-meses{left:0}
+  .d-per .cal-meses::after{display:none}
+  .carr{position:absolute;left:820px;right:132px;top:150px;bottom:150px;border-radius:36px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,30,.45);opacity:0;translate:60px 0;transition:opacity .4s,translate .5s}
+  .sl.on.passo2 .carr{opacity:1;translate:none;transition:opacity .7s ease .25s,translate 1s cubic-bezier(.22,1,.36,1) .25s}
+  .carr-t{display:flex;height:100%;animation:dcarr 15s cubic-bezier(.65,0,.35,1) infinite paused}
+  .sl.on.passo2 .carr-t{animation-play-state:running}
+  .carr-t img{flex:none;width:100%;height:100%;object-fit:cover;display:block}
+  @keyframes dcarr{0%,28%{transform:none}33%,61%{transform:translateX(-100%)}66%,94%{transform:translateX(-200%)}100%{transform:translateX(-300%)}}
+  .carr-tag{position:absolute;left:20px;bottom:20px;padding:9px 18px;border-radius:99px;background:rgba(14,33,127,.85);color:#fff;font:800 15px 'Archivo',sans-serif;letter-spacing:.06em}
+  .cmp.so26{top:300px;right:230px;gap:16px}
+  .so26 .grp>b{font-size:17px;white-space:nowrap}
+  .so26 .b em{opacity:1;font-size:19px;color:var(--dn);bottom:calc(var(--v) - 36px);transition:opacity .4s ease calc(var(--k)*55ms + 1.6s)}
+  .sl:not(.on) .so26 .b em{opacity:0;transition:none}
+  .cmp .media{border-top:2px dashed #fff}
+  .cmp .media span{left:100%;right:auto;margin:0 0 0 14px;color:#fff;font-weight:800;white-space:nowrap}
+
   /* D9 · investimentos */
   .d-inv .texto{position:absolute;left:0;right:72px;top:0;bottom:0;padding:96px 100px 0}
   .custos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
@@ -623,17 +654,15 @@
       <div class="esq">
         <div class="d-olho e" style="--d:.3">03 · Planejamento e metodologia</div>
         <h2 class="d-h2 e" style="--d:.4">Planejamento da formação</h2>
-        <div class="frente-p e" style="--d:.55">
-          <small>Pedagógico</small>
-          <p>Programação com palestras, oficinas, participação dos diretores e materiais pedagógicos.</p>
-        </div>
-        <div class="frente-p e" style="--d:.7">
-          <small>Logístico</small>
-          <ol class="fluxo">
-            <li><i>1</i>Inscrição</li>
-            <li><i>2</i>Credenciamento no evento</li>
-            <li><i>3</i>Formação no polo</li>
-          </ol>
+        <div class="cards2">
+          <div class="cp e" style="--d:.55">
+            <small>Pedagógico</small>
+            <ol class="itens"><li><i>1</i>Palestras</li><li><i>2</i>Participação dos diretores</li><li><i>3</i>Materiais pedagógicos</li></ol>
+          </div>
+          <div class="cp e" style="--d:.7">
+            <small>Logístico</small>
+            <ol class="itens"><li><i>1</i>Inscrição</li><li><i>2</i>Divisão em 3 polos</li><li><i>3</i>Credenciamento no evento</li></ol>
+          </div>
         </div>
       </div>
       <div class="mapa e" style="--d:.5">
@@ -681,19 +710,14 @@
     <div class="cartao">
       <div class="topo">
         <div class="d-olho e" style="--d:.3">04 · Periodicidade</div>
-        <h2 class="d-h2 e" style="--d:.4">De um para dois momentos no ano</h2>
+        <h2 class="d-h2 e" style="--d:.4">Início e final do ano</h2>
       </div>
       <div class="cal">
         <div class="cal-meses e" style="--d:.5"><span class="mes" style="--m:0">JAN</span><span class="mes p" style="--m:1">FEV</span><span class="mes" style="--m:2">MAR</span><span class="mes" style="--m:3">ABR</span><span class="mes" style="--m:4">MAI</span><span class="mes" style="--m:5">JUN</span><span class="mes" style="--m:6">JUL</span><span class="mes" style="--m:7">AGO</span><span class="mes" style="--m:8">SET</span><span class="mes" style="--m:9">OUT</span><span class="mes p" style="--m:10">NOV</span><span class="mes" style="--m:11">DEZ</span></div>
-        <div class="faixa-c hoje-f e" style="--d:.7">
-          <span class="rot-f">Hoje</span>
-          <div class="marco cinza" style="--m:8"><b>1 formação anual</b><small>2025 · 02 a 09/09</small></div>
-        </div>
-        <div class="faixa-c prop-f e" style="--d:.95">
-          <span class="rot-f">Proposta</span>
-          <div class="ponte" aria-hidden="true"></div>
-          <div class="marco foto-m" style="--m:1"><img src="assets/diretores/f-painel-v.jpg" alt=""><div><small>Início do ano</small><b>Orientação e planejamento</b></div></div>
-          <div class="marco foto-m" style="--m:10"><img src="assets/diretores/f-formadores-v.jpg" alt=""><div><small>Final do ano</small><b>Consolidação e avaliação</b></div></div>
+        <div class="momentos2 e" style="--d:.8">
+          <div class="ponte" aria-hidden="true"><span>ao longo do ano letivo</span></div>
+          <div class="mm a"><img src="assets/diretores/f-painel-v.jpg" alt=""><div><small>Início do ano · formação inicial</small><b>Orientação e planejamento</b></div></div>
+          <div class="mm b"><img src="assets/diretores/f-formadores-v.jpg" alt=""><div><small>Final do ano · formação final</small><b>Consolidação e avaliação</b></div></div>
         </div>
       </div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
@@ -724,10 +748,9 @@
         <figure><img src="assets/diretores/f-gedra.jpg" alt=""><figcaption>GEDRA</figcaption></figure>
         <figure><img src="assets/diretores/f-protagonismo.jpg" alt="" style="object-position:40% 40%"><figcaption>Protagonismo</figcaption></figure>
       </div>
-      <div class="mural">
-        <figure class="m1"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"></figure>
-        <figure class="m2"><img src="assets/diretores/f-autoridades2.jpg" alt="" style="object-position:50% 35%"></figure>
-        <figure class="m3"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%"></figure>
+      <div class="carr" aria-hidden="true">
+        <div class="carr-t"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"><img src="assets/diretores/f-autoridades2.jpg" alt="" style="object-position:50% 35%"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"></div>
+        <span class="carr-tag">Autoridades estaduais na formação</span>
       </div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
     </div>
@@ -746,8 +769,8 @@
           <span class="marca-ano" aria-hidden="true">2025</span>
           <span class="tag-ano">2025</span>
           <small>Participação</small>
-          <span class="pct">94%<sup>*</sup></span>
-          <span class="pn">515 de 549 escolas</span>
+          <span class="pct">92%</span>
+          <span class="pn">553 de 599 escolas</span>
           <div class="aval"><small>Avaliação geral do evento</small><div><b>8,79</b><span class="estrelas" style="--n:87.9%" aria-hidden="true"><span class="vaz">★★★★★</span><span class="che">★★★★★</span></span></div></div>
         </div>
         <div class="col c26 e" style="--d:.55">
@@ -759,19 +782,17 @@
           <div class="aval"><small>Avaliação geral do evento</small><div><b>9,52</b><span class="estrelas" style="--n:95.2%" aria-hidden="true"><span class="vaz">★★★★★</span><span class="che">★★★★★</span></span></div></div>
         </div>
       </div>
-      <div class="ast">* 2025: nas 13 GREs exibidas no painel</div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
     </div>
   </section>
 
-  <section class="sl d d-gre" data-bloco="diretores" aria-label="Participação por GRE, 2025 e 2026">
+  <section class="sl d d-gre" data-bloco="diretores" aria-label="Participação por GRE em 2026">
     <div class="cartao">
       <div class="topo">
-        <div><div class="d-olho e" style="--d:.3">06 · Resultados</div><h2 class="d-h2 e" style="--d:.4">Participação por GRE</h2></div>
-        <div class="leg e" style="--d:.5"><span class="l25"><i></i>2025 <b>média 94%*</b></span><span class="l26"><i></i>2026 <b>média 93%</b></span></div>
+        <div><div class="d-olho e" style="--d:.3">06 · Resultados</div><h2 class="d-h2 e" style="--d:.4">Participação por GRE · 2026</h2></div>
       </div>
-      <div class="cmp" role="img" aria-label="Participação dos diretores por GRE, em % das escolas: 2025 (13 GREs com dados) e 2026 (16 GREs)"><div class="linha" style="bottom:0%"><span>0%</span></div><div class="linha" style="bottom:50%"><span>50%</span></div><div class="linha" style="bottom:100%"><span>100%</span></div><div class="grp" style="--k:0"><div class="b b25" style="--v:91%" title="01ª GRE · 2025: 91% (82 de 90 escolas)"><i></i><em>91</em></div><div class="b b26" style="--v:87%" title="01ª GRE · 2026: 87%"><i></i><em>87</em></div><b>01ª</b></div><div class="grp" style="--k:1"><div class="b b25" style="--v:98%" title="02ª GRE · 2025: 98% (57 de 58 escolas)"><i></i><em>98</em></div><div class="b b26" style="--v:86%" title="02ª GRE · 2026: 86%"><i></i><em>86</em></div><b>02ª</b></div><div class="grp" style="--k:2"><div class="b b25" style="--v:96%" title="03ª GRE · 2025: 96% (79 de 82 escolas)"><i></i><em>96</em></div><div class="b b26" style="--v:100%" title="03ª GRE · 2026: 100%"><i></i><em>100</em></div><b>03ª</b></div><div class="grp" style="--k:3"><div class="b b25 sd" title="04ª GRE · 2025: sem dados no painel"><em>s/d</em></div><div class="b b26" style="--v:100%" title="04ª GRE · 2026: 100%"><i></i><em>100</em></div><b>04ª</b></div><div class="grp" style="--k:4"><div class="b b25" style="--v:100%" title="05ª GRE · 2025: 100% (26 de 26 escolas)"><i></i><em>100</em></div><div class="b b26" style="--v:85%" title="05ª GRE · 2026: 85%"><i></i><em>85</em></div><b>05ª</b></div><div class="grp" style="--k:5"><div class="b b25" style="--v:91%" title="06ª GRE · 2025: 91% (39 de 43 escolas)"><i></i><em>91</em></div><div class="b b26" style="--v:98%" title="06ª GRE · 2026: 98%"><i></i><em>98</em></div><b>06ª</b></div><div class="grp" style="--k:6"><div class="b b25" style="--v:100%" title="07ª GRE · 2025: 100% (30 de 30 escolas)"><i></i><em>100</em></div><div class="b b26" style="--v:97%" title="07ª GRE · 2026: 97%"><i></i><em>97</em></div><b>07ª</b></div><div class="grp" style="--k:7"><div class="b b25" style="--v:90%" title="08ª GRE · 2025: 90% (19 de 21 escolas)"><i></i><em>90</em></div><div class="b b26" style="--v:95%" title="08ª GRE · 2026: 95%"><i></i><em>95</em></div><b>08ª</b></div><div class="grp" style="--k:8"><div class="b b25" style="--v:100%" title="09ª GRE · 2025: 100% (33 de 33 escolas)"><i></i><em>100</em></div><div class="b b26" style="--v:97%" title="09ª GRE · 2026: 97%"><i></i><em>97</em></div><b>09ª</b></div><div class="grp" style="--k:9"><div class="b b25" style="--v:96%" title="10ª GRE · 2025: 96% (27 de 28 escolas)"><i></i><em>96</em></div><div class="b b26" style="--v:93%" title="10ª GRE · 2026: 93%"><i></i><em>93</em></div><b>10ª</b></div><div class="grp" style="--k:10"><div class="b b25 sd" title="11ª GRE · 2025: sem dados no painel"><em>s/d</em></div><div class="b b26" style="--v:94%" title="11ª GRE · 2026: 94%"><i></i><em>94</em></div><b>11ª</b></div><div class="grp" style="--k:11"><div class="b b25" style="--v:87%" title="12ª GRE · 2025: 87% (20 de 23 escolas)"><i></i><em>87</em></div><div class="b b26" style="--v:91%" title="12ª GRE · 2026: 91%"><i></i><em>91</em></div><b>12ª</b></div><div class="grp" style="--k:12"><div class="b b25 sd" title="13ª GRE · 2025: sem dados no painel"><em>s/d</em></div><div class="b b26" style="--v:100%" title="13ª GRE · 2026: 100%"><i></i><em>100</em></div><b>13ª</b></div><div class="grp" style="--k:13"><div class="b b25" style="--v:94%" title="14ª GRE · 2025: 94% (29 de 31 escolas)"><i></i><em>94</em></div><div class="b b26" style="--v:97%" title="14ª GRE · 2026: 97%"><i></i><em>97</em></div><b>14ª</b></div><div class="grp" style="--k:14"><div class="b b25" style="--v:100%" title="15ª GRE · 2025: 100% (22 de 22 escolas)"><i></i><em>100</em></div><div class="b b26" style="--v:100%" title="15ª GRE · 2026: 100%"><i></i><em>100</em></div><b>15ª</b></div><div class="grp" style="--k:15"><div class="b b25" style="--v:84%" title="16ª GRE · 2025: 84% (52 de 62 escolas)"><i></i><em>84</em></div><div class="b b26" style="--v:87%" title="16ª GRE · 2026: 87%"><i></i><em>87</em></div><b>16ª</b></div></div>
-      <div class="ast">Diretores presentes, em % das escolas de cada GRE · * 2025: o painel não traz a 04ª, a 11ª e a 13ª GRE (s/d)</div>
+      <div class="cmp so26" role="img" aria-label="Participação dos diretores por GRE em 2026, em % das escolas: de 85% (5ª GRE) a 100% (3ª, 4ª, 13ª e 15ª); rede 93%"><div class="linha" style="bottom:0%"><span>0%</span></div><div class="linha" style="bottom:50%"><span>50%</span></div><div class="linha" style="bottom:100%"><span>100%</span></div><div class="linha media" style="bottom:93%"><span>Rede · 93%</span></div><div class="grp" style="--k:0"><div class="b b26" style="--v:87%" title="1ª GRE: 87%"><i></i><em>87%</em></div><b>1ª GRE</b></div><div class="grp" style="--k:1"><div class="b b26" style="--v:86%" title="2ª GRE: 86%"><i></i><em>86%</em></div><b>2ª GRE</b></div><div class="grp" style="--k:2"><div class="b b26" style="--v:100%" title="3ª GRE: 100%"><i></i><em>100%</em></div><b>3ª GRE</b></div><div class="grp" style="--k:3"><div class="b b26" style="--v:100%" title="4ª GRE: 100%"><i></i><em>100%</em></div><b>4ª GRE</b></div><div class="grp" style="--k:4"><div class="b b26" style="--v:85%" title="5ª GRE: 85%"><i></i><em>85%</em></div><b>5ª GRE</b></div><div class="grp" style="--k:5"><div class="b b26" style="--v:98%" title="6ª GRE: 98%"><i></i><em>98%</em></div><b>6ª GRE</b></div><div class="grp" style="--k:6"><div class="b b26" style="--v:97%" title="7ª GRE: 97%"><i></i><em>97%</em></div><b>7ª GRE</b></div><div class="grp" style="--k:7"><div class="b b26" style="--v:95%" title="8ª GRE: 95%"><i></i><em>95%</em></div><b>8ª GRE</b></div><div class="grp" style="--k:8"><div class="b b26" style="--v:97%" title="9ª GRE: 97%"><i></i><em>97%</em></div><b>9ª GRE</b></div><div class="grp" style="--k:9"><div class="b b26" style="--v:93%" title="10ª GRE: 93%"><i></i><em>93%</em></div><b>10ª GRE</b></div><div class="grp" style="--k:10"><div class="b b26" style="--v:94%" title="11ª GRE: 94%"><i></i><em>94%</em></div><b>11ª GRE</b></div><div class="grp" style="--k:11"><div class="b b26" style="--v:91%" title="12ª GRE: 91%"><i></i><em>91%</em></div><b>12ª GRE</b></div><div class="grp" style="--k:12"><div class="b b26" style="--v:100%" title="13ª GRE: 100%"><i></i><em>100%</em></div><b>13ª GRE</b></div><div class="grp" style="--k:13"><div class="b b26" style="--v:97%" title="14ª GRE: 97%"><i></i><em>97%</em></div><b>14ª GRE</b></div><div class="grp" style="--k:14"><div class="b b26" style="--v:100%" title="15ª GRE: 100%"><i></i><em>100%</em></div><b>15ª GRE</b></div><div class="grp" style="--k:15"><div class="b b26" style="--v:87%" title="16ª GRE: 87%"><i></i><em>87%</em></div><b>16ª GRE</b></div></div>
+      <div class="ast">Diretores presentes, em % das escolas de cada GRE</div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
     </div>
   </section>
