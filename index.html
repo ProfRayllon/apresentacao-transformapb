@@ -455,6 +455,20 @@
   .pr .topo .d-h2{margin-bottom:0;font-size:58px}
   .pr-tag{display:inline-block;padding:9px 18px;border-radius:99px;background:#fff;border:2px dashed rgba(22,58,107,.3);font:800 15px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dk);margin-bottom:12px}
 
+  /* P0 · abertura: as três logos chegam ao centro e depois se acomodam à esquerda, com o card "o que é" */
+  .d-abre.pr-abre .d-logo{left:var(--x);top:420px;width:380px;height:191px;object-fit:contain}
+  .d-abre.pr-abre.on.assentado .d-logo{transform:translate(var(--ax),var(--ay)) scale(.62);transition:transform 1.3s cubic-bezier(.77,0,.18,1) calc(var(--k)*.08s)}
+  .pr-lema{position:absolute;left:130px;top:650px;width:600px;font:900 46px/1.05 'Archivo',sans-serif;font-stretch:112%;color:#fff;opacity:0;translate:0 30px;transition:opacity .4s,translate .4s}
+  .pr-lema span{display:block;margin-top:14px;font:600 18px 'Archivo',sans-serif;font-stretch:100%;letter-spacing:.2em;text-transform:uppercase;color:var(--pc)}
+  .d-abre.assentado .pr-lema{opacity:1;translate:none;transition:opacity .9s ease .7s,translate 1.1s cubic-bezier(.22,1,.36,1) .7s}
+  .pr-abre .d-card{display:flex;flex-direction:column;justify-content:center;padding-top:0}
+  .pr-abre .d-card .d-olho{margin-top:0}
+  .pr-abre .d-card .lombada{width:46px}
+  .pr-fatos{display:flex;gap:14px;margin-top:34px}
+  .pr-fatos div{flex:1;padding:18px 20px;border-radius:24px;background:#fff;box-shadow:0 10px 24px rgba(22,58,107,.08)}
+  .pr-fatos b{display:block;font:900 34px/1 'Archivo',sans-serif;color:var(--dk)}
+  .pr-fatos span{display:block;margin-top:6px;font:600 16px/1.3 'Archivo',sans-serif;color:var(--dn)}
+
   /* Anéis que se desenham (efeito dos slides do Nota 1000) */
   .aneis circle{fill:none;mix-blend-mode:multiply;stroke-dasharray:1;stroke-dashoffset:1;transform-box:fill-box;transform-origin:center;rotate:-90deg;transition:stroke-dashoffset .3s}
   .sl.on .aneis circle{stroke-dashoffset:0;transition:stroke-dashoffset 1.25s cubic-bezier(.65,0,.35,1) calc(var(--k)*.26s + .3s)}
@@ -466,16 +480,11 @@
   .obj-t .d-txt{font-size:25px}
   .obj-luz{position:absolute;left:820px;top:170px;width:700px;height:700px;border-radius:50%;background:radial-gradient(closest-side,rgba(229,23,109,.16),rgba(105,201,224,.12) 55%,transparent);opacity:0;transition:opacity .4s}
   .sl.on .obj-luz{opacity:1;transition:opacity 1.6s ease .6s}
-  .obj-trofeu{position:absolute;left:880px;top:200px;height:640px;width:auto;filter:drop-shadow(0 40px 50px rgba(22,58,107,.28));opacity:0;translate:0 80px;transition:opacity .4s,translate .4s}
-  .sl.on .obj-trofeu{opacity:1;translate:none;transition:opacity 1s ease .5s,translate 1.4s cubic-bezier(.22,1,.36,1) .5s;animation:trFlut 6s ease-in-out 2s infinite}
-  @keyframes trFlut{50%{translate:0 -14px}}
-  .pn-sim{position:absolute;right:104px;top:34px;width:300px;height:146px;overflow:visible}
-  .pn-sim .um-b{fill:#9A86D6;transform-box:fill-box;transform-origin:bottom;scale:1 0;transition:scale .3s}
-  .sl.on .pn-sim .um-b{scale:1;transition:scale .7s cubic-bezier(.65,0,.35,1) .3s}
-  .pn-sim .um-g{fill:none;stroke:#E3E41A;stroke-width:22;stroke-linecap:butt;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .3s}
-  .sl.on .pn-sim .um-g{stroke-dashoffset:0;transition:stroke-dashoffset .7s cubic-bezier(.65,0,.35,1) .9s}
-  .sl.on .pn-sim circle{stroke-dashoffset:0;transition:stroke-dashoffset 1.1s cubic-bezier(.65,0,.35,1) calc(var(--k)*.25s + 1.1s);animation:pnBob 3.2s ease-in-out calc(var(--k)*.4s + 2.8s) infinite}
-  @keyframes pnBob{50%{translate:0 -7px}}
+  .obj-trofeu{position:absolute;left:880px;top:190px;height:640px;transform-origin:50% 90%;width:auto;filter:drop-shadow(0 40px 50px rgba(22,58,107,.28));opacity:0;translate:0 80px;transition:opacity .4s,translate .4s}
+  .sl.on .obj-trofeu{opacity:1;translate:none;transition:opacity 1s ease .5s,translate 1.4s cubic-bezier(.22,1,.36,1) .5s;animation:trPulso 4.5s ease-in-out 2s infinite}
+  @keyframes trPulso{50%{scale:1.025}}
+  .obj-leg{position:absolute;left:880px;width:516px;top:806px;text-align:center;font:600 14px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9AA3C4;opacity:0;transition:opacity .3s}
+  .sl.on .obj-leg{opacity:1;transition:opacity 1s ease 1.6s}
 
   /* P3 · modalidades: texto e faixas das modalidades à esquerda, carrossel de fotos à direita */
   .pr-mod .mod-esq{position:absolute;left:100px;top:84px;width:690px}
@@ -544,7 +553,7 @@
   /* P6 · governança: as duas gerências com retrato redondo e atribuições, e os anéis do Professor Nota 1000 à direita */
   .pr-gov .topo{right:560px}
   .ger-cs{position:absolute;left:100px;top:262px;width:1010px;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:30px}
-  .ger-c{border-radius:36px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.1);padding:30px 30px 32px;border-top:10px solid var(--c)}
+  .ger-c{border-radius:36px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.1);padding:30px 30px 32px}
   .ger-top{display:flex;align-items:center;gap:20px}
   .ger-foto{flex:none;width:128px;height:128px;padding:6px;border-radius:50%;background:conic-gradient(#69C9E0,#E3E41A,#E5176D,#634EA0,#69C9E0)}
   .ger-foto img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:4px solid #fff;box-sizing:border-box}
@@ -988,6 +997,20 @@
 
   <!-- ===================== Bloco · Programas de Premiação (Professor Nota 1000, Escola Nota 1000 e Melhores do Ano) ===================== -->
   <!-- Entra pelo botão "Prêmios" (faixa da capa ou slide 5); ao final, → volta ao slide 5 com a frente de Formação aberta. -->
+  <section class="sl d pr d-abre pr-abre" data-bloco="premios" aria-label="Prêmios: Professor Nota 1000, Escola Nota 1000 e Melhores do Ano">
+    <img class="d-logo" src="assets/programas/professor-nota-1000.png" alt="Professor Nota 1000" style="--k:0;--x:300px;--ax:-242px;--ay:-256.5px">
+    <img class="d-logo" src="assets/programas/escola-nota-1000.png" alt="Escola Nota 1000" style="--k:1;--x:770px;--ax:-712px;--ay:-111.5px">
+    <img class="d-logo" src="assets/programas/melhores-do-ano.png" alt="Melhores do Ano" style="--k:2;--x:1240px;--ax:-1182px;--ay:33.5px">
+    <div class="pr-lema">Valorização e reconhecimento profissional<span>Programas de premiação · SEE-PB</span></div>
+    <div class="d-card">
+      <div class="d-olho">Programas de premiação</div>
+      <p class="lead">Três prêmios que reconhecem e valorizam professores, escolas, GREs e estudantes da rede estadual.</p>
+      <p class="d-txt">O <b>Professor Nota 1000</b> e o <b>Escola Nota 1000</b> premiam projetos pedagógicos avaliados por critérios públicos; o <b>Melhores do Ano</b> destaca os grandes nomes da rede no ano. A <b>GEFDP</b> conduz os editais e a parte pedagógica; a <b>GGEPS</b>, o sistema, a avaliação e os pagamentos.</p>
+      <div class="pr-fatos"><div><b>3</b><span>editais por ano</span></div><div><b>0–20</b><span>nota do projeto</span></div><div><b>14</b><span>pontos para premiar</span></div></div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
   <section class="sl d pr" data-bloco="premios" aria-label="Programas de premiação">
     <div class="cartao">
       <div class="foto" style="top:0;left:0;bottom:0;right:72px"><img src="assets/premios/capa.jpg" alt="Auditório lotado na cerimônia do Escola Nota 1000" style="object-position:50% 45%"></div>
@@ -1015,7 +1038,7 @@
       </div>
       <div class="obj-luz" aria-hidden="true"></div>
       <img class="obj-trofeu" src="assets/premios/trofeu26.png" alt="Troféu Melhores do Ano 2026">
-      <svg class="pn-sim aneis" viewBox="0 0 300 146" role="img" aria-label="Símbolo do Professor Nota 1000"><path class="um-g" pathLength="1" d="M8 112 C40 110 56 92 60 40"/><rect class="um-b" x="50" y="10" width="20" height="126"/><circle pathLength="1" style="--k:0" cx="120" cy="73" r="52" stroke="#69C9E0" stroke-width="22"/><circle pathLength="1" style="--k:1" cx="180" cy="73" r="52" stroke="#E3E41A" stroke-width="22"/><circle pathLength="1" style="--k:2" cx="240" cy="73" r="52" stroke="#634EA0" stroke-width="22"/></svg>
+      <div class="obj-leg">Troféu Melhores do Ano 2026</div>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
@@ -1259,7 +1282,7 @@
   document.querySelectorAll('.prog, .tile').forEach(function (b) {
     b.addEventListener('click', function () {
       var k = b.dataset.prog;
-      if (BLOCO_DE[k]) entrar(BLOCO_DE[k], b.querySelector('img'));
+      if (BLOCO_DE[k]) entrar(BLOCO_DE[k], b);
       else if (PRONTOS[k]) abrir(k);
     });
   });
@@ -1292,18 +1315,22 @@
   function inicio() { trilho = 'main'; L = TR.main; cur = 0; frente(''); mostrar(L[0]); }
 
   // A logo clicada voa até o centro e vira a logo da abertura do programa.
-  function voar(img, alvo) {
-    var st = stage.getBoundingClientRect(), s = st.width / 1920, r = img.getBoundingClientRect();
-    var dest = alvo.querySelector('.d-logo'); if (!dest || !r.width) return;
-    var c = img.cloneNode(); c.className = 'voo'; c.alt = ''; c.removeAttribute('style');
-    var de = { left: (r.left - st.left) / s + 'px', top: (r.top - st.top) / s + 'px', width: r.width / s + 'px', height: r.height / s + 'px' };
-    var ate = { left: dest.offsetLeft + 'px', top: dest.offsetTop + 'px', width: dest.offsetWidth + 'px', height: dest.offsetHeight + 'px' };
-    Object.assign(c.style, de); stage.appendChild(c); alvo.classList.add('chegando');
-    var a = c.animate([Object.assign({ transform: 'scale(1)' }, de), Object.assign({ transform: 'scale(1.06)', offset: .8 }, ate), Object.assign({ transform: 'scale(1)' }, ate)], { duration: 1100, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' });
-    a.onfinish = function () {
-      alvo.classList.remove('chegando');
-      c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 600, fill: 'forwards' }).onfinish = function () { c.remove(); };
-    };
+  function voar(b, alvo) {
+    var st = stage.getBoundingClientRect(), s = st.width / 1920;
+    var imgs = b.tagName === 'IMG' ? [b] : [].slice.call(b.querySelectorAll('img')), dests = alvo.querySelectorAll('.d-logo'), foi = false;
+    imgs.forEach(function (img, i) {
+      var r = img.getBoundingClientRect(), dest = dests[i]; if (!dest || !r.width) return;
+      var c = img.cloneNode(); c.className = 'voo'; c.alt = ''; c.removeAttribute('style'); foi = true;
+      var de = { left: (r.left - st.left) / s + 'px', top: (r.top - st.top) / s + 'px', width: r.width / s + 'px', height: r.height / s + 'px' };
+      var ate = { left: dest.offsetLeft + 'px', top: dest.offsetTop + 'px', width: dest.offsetWidth + 'px', height: dest.offsetHeight + 'px' };
+      Object.assign(c.style, de); stage.appendChild(c);
+      var a = c.animate([Object.assign({ transform: 'scale(1)' }, de), Object.assign({ transform: 'scale(1.06)', offset: .8 }, ate), Object.assign({ transform: 'scale(1)' }, ate)], { duration: 1100, delay: i * 90, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'both' });
+      a.onfinish = function () {
+        if (i === imgs.length - 1 || i === dests.length - 1) alvo.classList.remove('chegando');
+        c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 600, fill: 'forwards' }).onfinish = function () { c.remove(); };
+      };
+    });
+    if (foi) alvo.classList.add('chegando');
   }
 
   // Slide 5: escolher Formação ou Inovação leva o card para a direita e mostra os programas da frente.
@@ -1314,18 +1341,20 @@
   }
   FS.querySelectorAll('[data-frente]').forEach(function (b) { b.addEventListener('click', function () { frente(aberta === b.dataset.frente ? '' : b.dataset.frente); }); });
 
-  // Diretores · abertura: a logo fica sozinha um instante e depois se acomoda à esquerda, com o card "o que é".
-  var dAbre = document.querySelector('.d-abre'), tAbre;
-  dAbre.addEventListener('entra', function () {
-    dAbre.classList.remove('assentado'); clearTimeout(tAbre);
-    tAbre = setTimeout(function () { if (atual === dAbre) dAbre.classList.add('assentado'); }, dAbre.classList.contains('chegando') ? 2400 : 1800);
+  // Aberturas (Diretores, Prêmios): a logo fica sozinha um instante e depois se acomoda à esquerda, com o card "o que é".
+  var tAbre;
+  [].forEach.call(document.querySelectorAll('.d-abre'), function (ab) {
+    ab.addEventListener('entra', function () {
+      ab.classList.remove('assentado'); clearTimeout(tAbre);
+      tAbre = setTimeout(function () { if (atual === ab) ab.classList.add('assentado'); }, ab.classList.contains('chegando') ? 2400 : 1800);
+    });
   });
   // Diretores · governança: primeiro as gerências parceiras, depois a força política estadual.
   var dGov = document.querySelector('.d-gov'), voltando = false;
   dGov.addEventListener('entra', function () { dGov.classList.toggle('passo2', voltando); });
   // Passos dentro de um slide: devolve true quando o avanço/recuo ficou no próprio slide.
   function passo(d) {
-    if (atual === dAbre && d > 0 && !dAbre.classList.contains('assentado')) { clearTimeout(tAbre); dAbre.classList.add('assentado'); return true; }
+    if (atual.classList.contains('d-abre') && d > 0 && !atual.classList.contains('assentado')) { clearTimeout(tAbre); atual.classList.add('assentado'); return true; }
     if (atual === dGov && d > 0 && !dGov.classList.contains('passo2')) { dGov.classList.add('passo2'); return true; }
     if (atual === dGov && d < 0 && dGov.classList.contains('passo2')) { dGov.classList.remove('passo2'); return true; }
     return false;
