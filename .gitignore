@@ -2,5 +2,10 @@
 antesqueaconteca/
 base_transforma/
 Portifolio/
-programas/**/materiais/
 *.HEIC
+
+# programas/: só as fichas (.md) vão para o GitHub; fotos, PDFs, planilhas e docs ficam locais.
+# As imagens usadas nos slides são tratadas e copiadas para assets/.
+programas/**/*
+!programas/**/
+!programas/**/*.md
