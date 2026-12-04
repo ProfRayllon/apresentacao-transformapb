@@ -439,6 +439,140 @@
   .d-tagc .d-lista li{background:rgba(255,255,255,.12);box-shadow:none;color:#fff;font-size:21px;padding:18px 22px}
   .d-tagc .ano27{font:900 120px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--dy);margin:4px 0 18px}
 
+  /* ===== Bloco · Programas de Premiação (identidade do Nota 1000: azul-marinho, rosa e os anéis coloridos) ===== */
+  .pr{--dn:#163A6B;--dy:#E3E41A;--dc:#F3F5FB;--ds:#14295A;--dk:#E5176D;--pc:#69C9E0;--pp:#634EA0;--po:#EF4B2A;--mb:#0B1E8C;--mg:#E8B84A;background:#0E1F47}
+  .lombada.pz{background:linear-gradient(#634EA0 0 20%,#69C9E0 20% 40%,#E3E41A 40% 60%,#E5176D 60% 80%,#EF4B2A 80%)}
+  .pr .d-tagc{background:rgba(22,58,107,.78)}
+  .pr .d-tagc .d-olho{color:var(--pc)}
+  .pr-logos{display:flex;align-items:center;gap:22px;margin-bottom:auto}
+  .pr-logos img{height:54px;width:auto;display:block}
+  .pr-pub{margin-top:22px;display:grid;gap:14px}
+  .pr-pub>small{font:900 14px 'Archivo',sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--dy)}
+  .pr-pub div{padding:14px 18px;border-radius:20px;background:rgba(255,255,255,.1);border-left:6px solid var(--c)}
+  .pr-pub b{display:block;font:800 19px 'Archivo',sans-serif;color:#fff}
+  .pr-pub span{display:block;margin-top:3px;font:400 17px/1.35 'Archivo',sans-serif;color:rgba(255,255,255,.82)}
+  .pr .topo{position:absolute;left:100px;right:172px;top:84px;display:flex;justify-content:space-between;align-items:flex-end}
+  .pr .topo .d-h2{margin-bottom:0;font-size:58px}
+  .pr-tag{display:inline-block;padding:9px 18px;border-radius:99px;background:#fff;border:2px dashed rgba(22,58,107,.3);font:800 15px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dk);margin-bottom:12px}
+
+  /* P2 · zoom: começa perto (a comemoração) e se afasta até mostrar todo o palco */
+  .zm{position:absolute;left:0;top:0;bottom:0;right:72px;overflow:hidden;background:#111}
+  .zm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .zm-l{object-position:50% 78%;transform:scale(2.1);transform-origin:50% 66%}
+  .zm-p{object-position:50% 70%;transform-origin:50% 60%}
+  .sl.on .zm-p{animation:zmP 2.4s cubic-bezier(.5,0,.3,1) .9s both}
+  .sl.on .zm-l{animation:zmL 4.2s cubic-bezier(.45,0,.15,1) 1.2s both}
+  @keyframes zmP{0%{opacity:1;transform:scale(1.04)}100%{opacity:0;transform:scale(.62)}}
+  @keyframes zmL{from{transform:scale(2.1)}to{transform:scale(1)}}
+  .zm-card{position:absolute;left:56px;top:56px;width:900px;z-index:2;padding:48px 54px;border-radius:44px;background:rgba(22,58,107,.8);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:2px solid rgba(255,255,255,.3);box-shadow:0 30px 70px rgba(5,10,40,.35);opacity:0;translate:0 -30px;transition:opacity .4s,translate .4s}
+  .sl.on .zm-card{opacity:1;translate:none;transition:opacity .9s ease 4.4s,translate 1.1s cubic-bezier(.22,1,.36,1) 4.4s}
+  .zm-card .d-olho{color:var(--pc)}
+  .zm-card .d-h2{color:#fff;font-size:60px;margin-bottom:18px}
+  .zm-card .d-txt{color:rgba(255,255,255,.9);font-size:24px}
+
+  /* P3 · modalidades: os três editais lado a lado */
+  .mods{position:absolute;left:100px;right:172px;top:270px;bottom:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .mod{position:relative;border-radius:36px;background:#fff;overflow:hidden;box-shadow:0 18px 40px rgba(22,58,107,.1);display:flex;flex-direction:column;border-top:10px solid var(--c)}
+  .mod .cert{display:block;width:100%;height:168px;object-fit:cover;object-position:50% 0}
+  .mod-c{flex:1;padding:22px 32px 0}
+  .mod h3{margin:0 0 6px;font:900 29px 'Archivo',sans-serif;font-stretch:108%;color:var(--c)}
+  .mod dt{margin-top:14px;font:900 13px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#7782AE}
+  .mod dd{margin:4px 0 0;font:500 19px/1.38 'Archivo',sans-serif;color:var(--dn)}
+  .mod dl{margin:0}
+  .mod.mda{background:var(--mb)}
+  .mod.mda h3{color:var(--mg)}
+  .mod.mda dt{color:rgba(255,255,255,.55)}
+  .mod.mda dd{color:#fff}
+
+  /* P4 · critérios: como a nota se forma + reconhecimento financeiro */
+  .crit{position:absolute;left:100px;top:280px;width:900px}
+  .crit>small,.alinh>small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#7782AE}
+  .barra{position:relative;display:flex;height:96px;margin-top:18px;border-radius:24px;overflow:hidden;box-shadow:0 14px 30px rgba(22,58,107,.12)}
+  .barra div{flex:var(--n);display:flex;flex-direction:column;justify-content:center;padding:0 22px;color:#fff;transform-origin:left;transform:scaleX(0);transition:transform .3s}
+  .sl.on .barra div{transform:none;transition:transform .9s cubic-bezier(.65,0,.35,1) calc(var(--k)*.35s + .7s)}
+  .barra b{font:900 34px/1 'Archivo',sans-serif}
+  .barra span{margin-top:4px;font:700 16px 'Archivo',sans-serif;opacity:.92}
+  .escala{position:relative;height:96px}
+  .corte{position:absolute;left:70%;top:-110px;bottom:20px;width:0;border-left:4px dashed var(--dn);opacity:0;transition:opacity .3s}
+  .sl.on .corte{opacity:1;transition:opacity .6s ease 2.1s}
+  .corte span{position:absolute;right:14px;bottom:0;white-space:nowrap;font:800 20px 'Archivo',sans-serif;color:var(--dn)}
+  .corte span b{color:var(--dk)}
+  .marcas{position:absolute;left:0;right:0;top:8px;display:flex;justify-content:space-between;font:700 15px 'Archivo',sans-serif;color:#7782AE}
+  .crit p{margin:0;font:500 19px/1.45 'Archivo',sans-serif;color:#4A5687}
+  .crit p b{color:var(--dn)}
+  .alinh{margin-top:40px}
+  .alinh .pills span{background:#fff;border:2px solid rgba(22,58,107,.12);color:var(--dn);font-size:18px;padding:12px 20px}
+  .alinh .pills .f{background:var(--dn);border-color:var(--dn);color:#fff}
+  .fin{position:absolute;left:1060px;right:132px;top:250px;bottom:60px;border-radius:40px;background:var(--dn);padding:40px 40px 0;color:#fff}
+  .fin>small{font:900 15px 'Archivo',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--dy)}
+  .fin-i{margin-top:16px;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.18)}
+  .fin-i em{display:flex;align-items:center;gap:10px;font:800 16px 'Archivo',sans-serif;font-style:normal;letter-spacing:.06em;color:rgba(255,255,255,.75)}
+  .fin-i em::before{content:'';width:12px;height:12px;border-radius:50%;background:var(--c)}
+  .fin-i b{display:block;margin-top:6px;font:900 30px/1.05 'Archivo',sans-serif;font-stretch:108%;color:#fff}
+  .fin-i span{display:block;margin-top:5px;font:500 16px/1.35 'Archivo',sans-serif;color:rgba(255,255,255,.8)}
+
+  /* P5 · ciclo anual: etapas à esquerda, fotos em pé à direita */
+  .pr-ciclo .esq{position:absolute;left:0;top:0;bottom:0;width:780px;padding:90px 40px 0 100px}
+  .ciclo{list-style:none;margin:10px 0 0;padding:0;position:relative}
+  .ciclo::before{content:'';position:absolute;left:25px;top:30px;bottom:40px;width:3px;background:repeating-linear-gradient(var(--dn) 0 8px,transparent 8px 14px);opacity:.25}
+  .ciclo li{position:relative;display:flex;align-items:flex-start;gap:24px;padding:12px 0}
+  .ciclo i{flex:none;width:54px;height:54px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font:900 22px 'Archivo',sans-serif;font-style:normal;box-shadow:0 0 0 6px var(--dc)}
+  .ciclo b{display:block;margin-top:3px;font:800 26px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .ciclo span{display:block;margin-top:4px;font:500 18px/1.35 'Archivo',sans-serif;color:#4A5687}
+  .verts{position:absolute;left:800px;right:112px;top:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;overflow:hidden}
+  .verts figure{margin:0;border-radius:32px;overflow:hidden;box-shadow:0 24px 50px rgba(22,58,107,.22);opacity:0;translate:0 60px;transition:opacity .4s,translate .5s}
+  .verts figure:nth-child(1){margin:60px 0 140px}.verts figure:nth-child(2){margin:140px 0 60px}.verts figure:nth-child(3){margin:30px 0 170px}
+  .sl.on .verts figure{opacity:1;translate:none;transition:opacity .9s ease,translate 1.2s cubic-bezier(.22,1,.36,1)}
+  .sl.on .verts figure:nth-child(1){transition-delay:.5s}.sl.on .verts figure:nth-child(2){transition-delay:.7s}.sl.on .verts figure:nth-child(3){transition-delay:.9s}
+  .verts img{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* P6 · governança: as duas gerências, com retrato e atribuições */
+  .govs{position:absolute;left:100px;right:172px;top:270px;bottom:60px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+  .gv{display:grid;grid-template-columns:290px 1fr;border-radius:36px;background:#fff;overflow:hidden;box-shadow:0 18px 40px rgba(22,58,107,.1)}
+  .gv figure{position:relative;margin:0}
+  .gv figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .gv figcaption{position:absolute;left:14px;right:14px;bottom:14px;padding:12px 16px;border-radius:18px;background:rgba(22,58,107,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:800 17px/1.2 'Archivo',sans-serif}
+  .gv figcaption small{display:block;margin-top:3px;font:500 14px 'Archivo',sans-serif;opacity:.8}
+  .gv-t{padding:36px 34px 0}
+  .gv-t>small{display:inline-block;padding:7px 16px;border-radius:99px;background:var(--c);font:900 14px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fff}
+  .gv-t h3{margin:16px 0 6px;font:900 30px/1.12 'Archivo',sans-serif;color:var(--dn)}
+  .gv-t ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+  .gv-t li{display:flex;gap:14px;font:600 20px/1.35 'Archivo',sans-serif;color:var(--dn)}
+  .gv-t li::before{content:'';flex:none;width:12px;height:12px;margin-top:9px;border-radius:50%;background:var(--c)}
+
+  /* P7 e P8 · resultados e investimento: quadros por modalidade (2025 consolidado, 2026 parcial) */
+  .anos-leg{display:flex;gap:12px;padding-bottom:8px}
+  .anos-leg span{padding:10px 20px;border-radius:99px;font:800 17px 'Archivo',sans-serif}
+  .anos-leg .a25{background:#DCE3F5;color:var(--dn)}.anos-leg .a26{background:var(--dn);color:#fff}
+  .quadro{position:absolute;left:100px;width:1408px;top:280px;border-collapse:separate;border-spacing:0;font-family:'Archivo',sans-serif;color:var(--dn)}
+  .quadro th,.quadro td{padding:0 14px;height:64px;text-align:center;border-bottom:1px solid rgba(22,58,107,.1)}
+  .quadro thead th{height:auto;padding:12px 14px;border:0;font:900 14px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+  .quadro thead tr:first-child th{font-size:15px;letter-spacing:.24em}
+  .quadro .g25{background:#DCE3F5;color:var(--dn)}
+  .quadro .g26{background:var(--dn);color:#fff}
+  .quadro thead tr:first-child .g25,.quadro thead tr:first-child .g26{border-radius:18px 18px 0 0}
+  .quadro tbody th{text-align:left;padding-left:0;font:800 21px 'Archivo',sans-serif}
+  .quadro tbody th small{display:block;margin-top:3px;font:500 15px 'Archivo',sans-serif;color:#6B76A3}
+  .quadro td{font:900 26px 'Archivo',sans-serif;background:rgba(255,255,255,.6)}
+  .quadro td.v{color:rgba(22,58,107,.28)}
+  .quadro td.na{font:600 14px 'Archivo',sans-serif;color:#9AA3C4}
+  .quadro td.t26{background:rgba(22,58,107,.05)}
+  .quadro .mt i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);margin-right:8px;vertical-align:1px}
+  .quadro tr.tot th,.quadro tr.tot td{border-bottom:0;border-top:3px solid var(--dn)}
+  .quadro td.k{color:var(--dn)}
+  .pr .ast{position:absolute;left:100px;right:172px;bottom:50px;font:500 16px/1.45 'Archivo',sans-serif;color:#4A5687}
+  .pr .ast b{color:var(--dn)}
+
+  /* P9 · relevância: feed de fotos */
+  .pr .ig-av{background:var(--dk);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--dy)}
+  .pr .ig-av svg{width:22px;height:22px;fill:#fff}
+  .pr .ig figcaption::before{content:'premiosgefdp '}
+  .pr .pontos li::before{background:var(--dk)}
+  .pr .pontos li{flex-direction:column;align-items:flex-start;gap:4px;font-size:23px}
+  .pr .pontos li span{font:400 17px/1.35 'Archivo',sans-serif;opacity:.8}
+  .pr .pontos li::before{position:absolute;margin:10px 0 0 -40px}
+  .pr .pontos li{position:relative;padding-left:52px}
+
   /* Voo da logo do programa (da faixa ou do slide 5 até a abertura do bloco) */
   .voo{position:absolute;z-index:60;object-fit:contain;pointer-events:none}
 
@@ -828,6 +962,214 @@
     </div>
   </section>
 
+  <!-- ===================== Bloco · Programas de Premiação (Professor Nota 1000, Escola Nota 1000 e Melhores do Ano) ===================== -->
+  <!-- Entra pelo botão "Prêmios" (faixa da capa ou slide 5); ao final, → volta ao slide 5 com a frente de Formação aberta. -->
+  <section class="sl d pr" data-bloco="premios" aria-label="Programas de premiação">
+    <div class="cartao">
+      <div class="foto" style="top:0;left:0;bottom:0;right:72px"><img src="assets/premios/capa.jpg" alt="Auditório lotado na cerimônia do Escola Nota 1000" style="object-position:50% 45%"></div>
+      <div class="d-tagc e" style="--d:.5">
+        <div class="pr-logos"><img src="assets/programas/professor-nota-1000.png" alt="Professor Nota 1000"><img src="assets/programas/escola-nota-1000.png" alt="Escola Nota 1000"><img src="assets/programas/melhores-do-ano.png" alt="Melhores do Ano"></div>
+        <div class="d-olho">Programas de premiação</div>
+        <h2 class="d-h2" style="margin-bottom:0;font-size:48px">Três prêmios, uma política de valorização</h2>
+        <div class="pr-pub">
+          <small>Público-alvo</small>
+          <div style="--c:#9A86D6"><b>Professor Nota 1000</b><span>Professores em regência na rede estadual</span></div>
+          <div style="--c:#E5176D"><b>Escola Nota 1000</b><span>Escolas estaduais em funcionamento</span></div>
+          <div style="--c:#E8B84A"><b>Melhores do Ano</b><span>Professores, escolas, GREs e estudantes</span></div>
+        </div>
+      </div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr" data-bloco="premios" aria-label="Valorização e reconhecimento profissional">
+    <div class="cartao">
+      <div class="zm" role="img" aria-label="Premiados comemorando com os troféus no palco e, de longe, todo o grupo reunido"><img class="zm-l" src="assets/premios/zoom-longe.jpg" alt=""><img class="zm-p" src="assets/premios/zoom-perto.jpg" alt=""></div>
+      <div class="zm-card">
+        <div class="d-olho">Programas de premiação</div>
+        <h2 class="d-h2">Valorização e reconhecimento profissional</h2>
+        <p class="d-txt">A premiação como <b>política de valorização</b> e <b>instrumento de indução</b> de práticas educacionais na rede estadual.</p>
+      </div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr" data-bloco="premios" aria-label="Modalidades">
+    <div class="cartao">
+      <div class="topo"><div><div class="d-olho e" style="--d:.3">01 · Modalidades</div><h2 class="d-h2 e" style="--d:.4">Três editais, uma frente de valorização</h2></div></div>
+      <div class="mods">
+        <article class="mod e" style="--d:.55;--c:#634EA0"><img class="cert" src="assets/premios/cert-professor.jpg" alt="Certificado do Professor Nota 1000"><div class="mod-c">
+          <h3>Professor Nota 1000</h3>
+          <dl><dt>Público</dt><dd>Professores em regência de sala, da BNCC e da base técnica</dd>
+          <dt>Como concorre</dt><dd>Projeto pedagógico próprio, em uma das 16 áreas temáticas, com metodologia ativa</dd>
+          <dt>Reconhece</dt><dd>A prática docente que melhora a aprendizagem</dd></dl>
+        </div></article>
+        <article class="mod e" style="--d:.7;--c:#E5176D"><img class="cert" src="assets/premios/cert-escola.jpg" alt="Certificado do Escola Nota 1000"><div class="mod-c">
+          <h3>Escola Nota 1000</h3>
+          <dl><dt>Público</dt><dd>Escolas da rede estadual em funcionamento</dd>
+          <dt>Como concorre</dt><dd>Projeto de intervenção da escola, com objetivos em 5 dimensões</dd>
+          <dt>Reconhece</dt><dd>A escola que avança em aprendizagem, fluxo e gestão</dd></dl>
+        </div></article>
+        <article class="mod mda e" style="--d:.85;--c:#E8B84A"><img class="cert" src="assets/premios/cert-melhores.jpg" alt="Certificado do Melhores do Ano"><div class="mod-c">
+          <h3>Melhores do Ano</h3>
+          <dl><dt>Público</dt><dd>Professores, escolas, GREs e estudantes</dd>
+          <dt>Como concorre</dt><dd>Destaques entre os premiados do Nota 1000 e nos indicadores da rede</dd>
+          <dt>Reconhece</dt><dd>Os grandes destaques da educação no ano</dd></dl>
+        </div></article>
+      </div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr" data-bloco="premios" aria-label="Critérios e alinhamento">
+    <div class="cartao">
+      <div class="topo"><div><div class="d-olho e" style="--d:.3">02 · Critérios e alinhamento</div><h2 class="d-h2 e" style="--d:.4">O que conta na avaliação</h2></div></div>
+      <div class="crit e" style="--d:.5">
+        <small>Professor e Escola Nota 1000 · nota de 0 a 20</small>
+        <div class="barra" role="img" aria-label="Projeto até 4 pontos, relatório de execução até 6 e dossiê de resultados até 10; mínimo de 14 pontos para a premiação">
+          <div style="--n:4;--k:0;background:#634EA0"><b>4</b><span>Projeto</span></div>
+          <div style="--n:6;--k:1;background:#3AA9C6"><b>6</b><span>Relatório de execução</span></div>
+          <div style="--n:10;--k:2;background:#E5176D"><b>10</b><span>Dossiê de resultados</span></div>
+        </div>
+        <div class="escala"><div class="marcas" aria-hidden="true"><span>0</span><span>20</span></div><div class="corte"><span><b>14 pontos</b> · mínimo para premiar</span></div></div>
+        <p>Cada critério tem nota mínima. Na Escola, o <b>Dossiê de Gestão</b> é eliminatório. Plágio, uso de IA e dados inconsistentes eliminam.</p>
+        <div class="alinh">
+          <small>Alinhamento com a Secretaria</small>
+          <div class="pills"><span class="f">16 áreas temáticas</span><span class="f">5 dimensões da escola</span><span>Recomposição das aprendizagens</span><span>Metodologias ativas</span><span>Formação Continuada BNCC</span><span>Dados oficiais da SEE</span></div>
+        </div>
+      </div>
+      <div class="fin e" style="--d:.7">
+        <small>Reconhecimento financeiro</small>
+        <div class="fin-i" style="--c:#9A86D6"><em>Professor Nota 1000</em><b>1 remuneração mensal</b><span>ao professor aprovado</span></div>
+        <div class="fin-i" style="--c:#E5176D"><em>Escola Nota 1000</em><b>1 remuneração mensal</b><span>a cada profissional da escola aprovada</span></div>
+        <div class="fin-i" style="--c:#E8B84A"><em>Melhores do Ano</em><b>R$ 15 mil por escola</b><span>e remuneração aos servidores das GREs premiadas, além de troféus, intercâmbio e notebooks</span></div>
+      </div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr pr-ciclo" data-bloco="premios" aria-label="Ciclo anual">
+    <div class="cartao">
+      <div class="esq">
+        <div class="d-olho e" style="--d:.3">03 · Ciclo anual</div>
+        <h2 class="d-h2 e" style="--d:.4">Um ciclo a cada ano letivo</h2>
+        <ol class="ciclo">
+          <li class="e" style="--d:.55;--c:#634EA0"><i>1</i><div><b>Publicação dos editais</b><span>Início do ano</span></div></li>
+          <li class="e" style="--d:.65;--c:#3AA9C6"><i>2</i><div><b>Inscrição e envio do projeto</b><span>Abril</span></div></li>
+          <li class="e" style="--d:.75;--c:#B9BA00"><i>3</i><div><b>Execução nas escolas</b><span>Maio a novembro, no mínimo dois bimestres</span></div></li>
+          <li class="e" style="--d:.85;--c:#E5176D"><i>4</i><div><b>Relatório e dossiê</b><span>Fim de novembro</span></div></li>
+          <li class="e" style="--d:.95;--c:#EF4B2A"><i>5</i><div><b>Avaliação, resultado e premiação</b><span>Dezembro a janeiro</span></div></li>
+        </ol>
+      </div>
+      <div class="verts" aria-hidden="true">
+        <figure><img src="assets/premios/v-notebook.jpg" alt="" style="object-position:40% 40%"></figure>
+        <figure><img src="assets/premios/v-trofeu.jpg" alt="" style="object-position:50% 50%"></figure>
+        <figure><img src="assets/premios/v-registro.jpg" alt="" style="object-position:50% 30%"></figure>
+      </div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr" data-bloco="premios" aria-label="Governança compartilhada">
+    <div class="cartao">
+      <div class="topo"><div><div class="d-olho e" style="--d:.3">04 · Governança compartilhada</div><h2 class="d-h2 e" style="--d:.4">Duas gerências, um mesmo processo</h2></div></div>
+      <div class="govs">
+        <article class="gv e" style="--d:.55;--c:#634EA0">
+          <figure><img src="assets/premios/ger-formacao.jpg" alt="Tatiany Andrade" style="object-position:50% 25%"><figcaption>Tatiany Andrade<small>Gerente Executiva · GEFDP</small></figcaption></figure>
+          <div class="gv-t"><small>Formação</small><h3>Gerência de Formação</h3>
+            <ul><li>Elabora os editais</li><li>Conduz a parte pedagógica: guia, temáticas e critérios</li><li>Alinha os prêmios às políticas da Secretaria</li><li>Participa da estruturação avaliativa</li></ul>
+          </div>
+        </article>
+        <article class="gv e" style="--d:.7;--c:#E5176D">
+          <figure><img src="assets/premios/ger-pessoas.jpg" alt="Representante da Gerência de Gestão de Pessoas" style="object-position:50% 25%"><figcaption>Gestão de Pessoas<small>Recursos Humanos</small></figcaption></figure>
+          <div class="gv-t"><small>Recursos Humanos</small><h3>Gerência de Gestão de Pessoas</h3>
+            <ul><li>Gerencia o sistema dos prêmios</li><li>Organiza as informações de inscrições e envios</li><li>Conduz a avaliação pelo sistema</li><li>Operacionaliza os pagamentos</li></ul>
+          </div>
+        </article>
+      </div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr" data-bloco="premios" aria-label="Resultados de 2025 e 2026">
+    <div class="cartao">
+      <div class="topo"><div><div class="pr-tag e" style="--d:.25">Dados em consolidação</div><div class="d-olho e" style="--d:.3">05 · Resultados</div><h2 class="d-h2 e" style="--d:.4">Resultados por modalidade</h2></div>
+        <div class="anos-leg e" style="--d:.5"><span class="a25">2025 · consolidado</span><span class="a26">2026 · parcial</span></div></div>
+      <table class="quadro e" style="--d:.6">
+        <thead>
+          <tr><th></th><th colspan="3" class="g25">2025</th><th colspan="3" class="g26">2026</th></tr>
+          <tr><th></th><th class="mt" style="--c:#634EA0"><i></i>Professor</th><th class="mt" style="--c:#E5176D"><i></i>Escola</th><th class="mt" style="--c:#E8B84A"><i></i>Melhores</th><th class="mt" style="--c:#634EA0"><i></i>Professor</th><th class="mt" style="--c:#E5176D"><i></i>Escola</th><th class="mt" style="--c:#E8B84A"><i></i>Melhores</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>Inscrições</th><td class="v">—</td><td class="v">—</td><td class="na">não se aplica</td><td class="v t26">—</td><td class="v t26">—</td><td class="na t26">não se aplica</td></tr>
+          <tr><th>Projetos avaliados</th><td class="v">—</td><td class="v">—</td><td class="na">não se aplica</td><td class="v t26">—</td><td class="v t26">—</td><td class="na t26">não se aplica</td></tr>
+          <tr><th>Premiados</th><td class="v">—</td><td class="v">—</td><td class="k">51</td><td class="v t26">—</td><td class="v t26">—</td><td class="v t26">—</td></tr>
+          <tr><th>Taxa de aprovação</th><td class="v">—</td><td class="v">—</td><td class="na">não se aplica</td><td class="v t26">—</td><td class="v t26">—</td><td class="na t26">não se aplica</td></tr>
+          <tr><th>GREs envolvidas</th><td class="v">—</td><td class="v">—</td><td class="v">—</td><td class="v t26">—</td><td class="v t26">—</td><td class="v t26">—</td></tr>
+          <tr><th>Profissionais da SEE<small>mobilizados na avaliação</small></th><td class="v">—</td><td class="v">—</td><td class="v">—</td><td class="v t26">—</td><td class="v t26">—</td><td class="v t26">—</td></tr>
+        </tbody>
+      </table>
+      <div class="ast e" style="--d:.8">Melhores do Ano 2025: <b>16 professores, 16 escolas, 3 GREs e 16 estudantes</b>, conforme o Edital nº 019/2025. Os demais números entram quando forem consolidados.</div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr" data-bloco="premios" aria-label="Investimento">
+    <div class="cartao">
+      <div class="topo"><div><div class="pr-tag e" style="--d:.25">Valores em consolidação</div><div class="d-olho e" style="--d:.3">06 · Investimento</div><h2 class="d-h2 e" style="--d:.4">Folha dos prêmios</h2></div>
+        <div class="anos-leg e" style="--d:.5"><span class="a25">2025</span><span class="a26">2026</span></div></div>
+      <table class="quadro e" style="--d:.6">
+        <thead>
+          <tr><th></th><th colspan="3" class="g25">2025</th><th colspan="3" class="g26">2026</th></tr>
+          <tr><th></th><th>Beneficiários</th><th>Previsto</th><th>Pago</th><th>Beneficiários</th><th>Previsto</th><th>Pago</th></tr>
+        </thead>
+        <tbody>
+          <tr><th><span class="mt" style="--c:#634EA0"><i></i></span>Professor Nota 1000<small>1 remuneração mensal por professor</small></th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
+          <tr><th><span class="mt" style="--c:#E5176D"><i></i></span>Escola Nota 1000<small>1 remuneração mensal por profissional</small></th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
+          <tr><th><span class="mt" style="--c:#E8B84A"><i></i></span>Melhores do Ano<small>R$ 15 mil por escola e remuneração nas GREs</small></th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
+          <tr class="tot"><th>Folha total</th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
+        </tbody>
+      </table>
+      <div class="ast e" style="--d:.8"><b>Previsto:</b> estimativa pela regra de cada edital. <b>Pago:</b> valor efetivamente creditado em folha, pela Gestão de Pessoas.</div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr d-met" data-bloco="premios" aria-label="Relevância político-institucional">
+    <div class="cartao">
+      <div class="esq">
+        <div class="d-olho e" style="--d:.3">07 · Relevância institucional</div>
+        <h2 class="d-h2 e" style="--d:.4">Por que premiar</h2>
+        <ul class="pontos">
+          <li class="e" style="--d:.55">Reconhecimento público<span>Cerimônias com a rede e as autoridades do Estado</span></li>
+          <li class="e" style="--d:.65">Valorização remuneratória<span>Prêmio em folha para quem alcança o resultado</span></li>
+          <li class="e" style="--d:.75">Incentivo a projetos e boas práticas<span>Projetos que viram referência para outras escolas</span></li>
+          <li class="e" style="--d:.85">Escolas alinhadas às prioridades<span>Aprendizagem, fluxo, equidade e gestão</span></li>
+        </ul>
+      </div>
+      <div class="feed" id="pr-feed" aria-label="Fotos das cerimônias de premiação"></div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sl d pr" data-bloco="premios" aria-label="Perspectivas para 2027">
+    <div class="cartao">
+      <div class="foto" style="top:0;left:0;bottom:0;right:72px"><img src="assets/premios/plateia.jpg" alt="Plateia da cerimônia de premiação" style="object-position:50% 60%"></div>
+      <div class="d-tagc e" style="--d:.5">
+        <div class="pr-logos"><img src="assets/programas/professor-nota-1000.png" alt=""><img src="assets/programas/escola-nota-1000.png" alt=""><img src="assets/programas/melhores-do-ano.png" alt=""></div>
+        <div class="d-olho">08 · Perspectivas</div>
+        <div class="ano27">2027</div>
+        <ol class="d-lista">
+          <li><i>1</i>Melhorar e sistematizar os sistemas dos prêmios</li>
+          <li><i>2</i>Fortalecer a comunicação com professores e escolas</li>
+          <li><i>3</i>Consolidar bases e indicadores para a tomada de decisão</li>
+          <li><i>4</i>Ajustes pontuais nos editais</li>
+        </ol>
+      </div>
+      <div class="lombada pz" aria-hidden="true"></div>
+    </div>
+  </section>
+
   <div class="navs" id="navs"><button type="button" id="ant" aria-label="Slide anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span id="cont">02 / 05</span><button type="button" id="prox" aria-label="Próximo slide"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
 </div>
 
@@ -858,7 +1200,7 @@
   // e zoom na logo e no lema; depois tudo congela num zoom leve e um toque (ou tecla) abre o painel.
   (function () {
     var stage = document.getElementById('stage'), intro = document.getElementById('intro');
-    if (location.hash === '#menu' || /^#(s\d+|diretores(-\d+)?)$/.test(location.hash) || matchMedia('(prefers-reduced-motion: reduce)').matches) { intro.remove(); return; }
+    if (location.hash === '#menu' || /^#(s\d+|(diretores|premios)(-\d+)?)$/.test(location.hash) || matchMedia('(prefers-reduced-motion: reduce)').matches) { intro.remove(); return; }
     var ic = function (k, cor) { var f = F[k], m = Math.max(f[0], f[1]); return '<svg viewBox="' + (f[0] - m) / 2 + ' ' + (f[1] - m) / 2 + ' ' + m + ' ' + m + '"><path d="' + f[2] + '" fill="' + cor + '"/></svg>'; };
     var ger = 'GERÊNCIA EXECUTIVA DE<br>FORMAÇÃO E DESENVOLVIMENTO<br>DOS PROFISSIONAIS DE EDUCAÇÃO';
     var seq = [['#0F89FF', 'balao', '#5F00D0'], ['#9966F7', 'capelo', '#FCEAE2'], ['#5F00D0', 'livro', '#F78BDB'], ['#9966F7', 'txt'], ['#F78BDB', 'balao', '#5F00D0'], ['#0F89FF', null], ['#5F00D0', 'capelo', '#9966F7'], ['#9966F7', 'nome'], ['#0F89FF', 'faixas', '#FCEAE2'], ['#5F00D0', 'seta', '#F78BDB']];
@@ -894,7 +1236,7 @@
 
   // Logos dos programas: os que já têm apresentação própria abrem o arquivo; os que já têm bloco nesta apresentação entram nele.
   var PRONTOS = { transforma: 1, nota: 1, jornada: 1, antes: 1, ieg: 1 };
-  var BLOCO_DE = { diretores: 'diretores' }, NOME = { diretores: 'Diretores' };
+  var BLOCO_DE = { diretores: 'diretores', nota: 'premios' }, NOME = { diretores: 'Diretores', premios: 'Prêmios' };
   var stage = document.getElementById('stage'), iniciar = document.getElementById('iniciar');
   var progs = [].slice.call(document.querySelectorAll('.prog:not([tabindex="-1"])'));
   document.querySelectorAll('.prog, .tile').forEach(function (b) {
@@ -972,8 +1314,21 @@
     return false;
   }
 
+  // Prêmios · relevância: feed de fotos das cerimônias, em três colunas passando (cada coluna repete as fotos para o loop).
+  (function () {
+    var acoes = '<div class="ig-acoes" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div>';
+    var av = '<span class="ig-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.4A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.4 12H8a4 4 0 0 1-4-4V5h3zM6 7v1a2 2 0 0 0 1.2 1.8C7.1 9.2 7 8.6 7 8V7zm11 0v1c0 .6-.1 1.2-.2 1.8A2 2 0 0 0 18 8V7z"/></svg></span>';
+    var cols = [
+      [['f-estudantes', 'Estudantes na plateia', '50% 40%'], ['f-cheque', 'Entrega do prêmio', '50% 50%'], ['f-autoridades5', 'Autoridades na cerimônia', '35% 40%'], ['f-registro2', 'Registro da premiação', '50% 40%']],
+      [['f-notebook-trofeu', 'Notebook e troféu', '45% 50%'], ['f-evento', 'Auditório lotado', '50% 50%'], ['f-certificados', 'Entrega de certificados', '50% 50%'], ['f-estudantes2', 'Orgulho de ser premiado', '50% 40%']],
+      [['f-autoridades', 'Melhores do Ano', '50% 50%'], ['f-estudantes3', 'A rede reunida', '50% 40%'], ['f-autoridades4', 'Reconhecimento público', '30% 40%'], ['f-plateia2', 'Cerimônia de premiação', '60% 50%']]
+    ];
+    var post = function (f) { return '<figure class="ig"><div class="ig-topo">' + av + '<span><b>Prêmios GEFDP</b><small>Professor · Escola · Melhores do Ano</small></span></div><img class="ig-foto" src="assets/premios/' + f[0] + '.jpg" alt="" style="object-position:' + f[2] + '">' + acoes + '<figcaption>' + f[1] + '</figcaption></figure>'; };
+    document.getElementById('pr-feed').innerHTML = cols.map(function (c, k) { var h = c.map(post).join(''); return '<div class="ig-col c' + k + '"><div class="ig-trilho">' + h + h + '</div></div>'; }).join('');
+  })();
+
   iniciar.addEventListener('click', function (e) { e.preventDefault(); go(1); });
-  // Atalhos diretos: index.html#s2, #s3… (slides do início) e #diretores (bloco do programa; #diretores-3 abre no 3º slide).
+  // Atalhos diretos: index.html#s2, #s3… (slides do início), #diretores e #premios (bloco do programa; #premios-3 abre no 3º slide).
   (function () {
     var m = location.hash.match(/^#([a-z]+)(?:-(\d+))?$/);
     if (/^#s\d+$/.test(location.hash)) go(+location.hash.slice(2) - 1);
