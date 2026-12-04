@@ -20,8 +20,8 @@ Um botão só na apresentação (faixa da capa e painel “Nossos programas” d
 4. **02 · Critérios e alinhamento**: fluxo do projeto ao prêmio (projeto 4 + relatório 6 + dossiê 10; mínimo 14 de 20) e o reconhecimento financeiro do Melhores do Ano (R$ 15 mil por escola) sobre a foto do cheque, com zoom lento
 5. **03 · Ciclo anual**: publicação → inscrição (abril) → execução (maio a novembro) → relatório e dossiê (fim de novembro) → avaliação e premiação (dezembro a janeiro), com três fotos em pé (notebook, João na tribuna, premiada com troféu)
 6. **04 · Governança compartilhada**: cards brancos da GEFDP e da GGEPS (sem faixa colorida) com retrato redondo e atribuições, e os anéis do Professor Nota 1000 à direita
-7. **05 · Resultados 2025 (consolidado) e 2026 (parcial)**: inscrições, projetos avaliados, premiados, taxa de aprovação, GREs e profissionais da SEE na avaliação, por modalidade
-8. **06 · Investimento**: beneficiários, previsto e pago por modalidade e folha total, 2025 e 2026
+7. **05 · Resultados (só 2025)**: Professor Nota 1000 com 3.307 professores, Escola Nota 1000 com 229 escolas e 6.598 profissionais e colaboradores beneficiados, mais de R$ 56 milhões nos dois prêmios; Melhores do Ano 2025 com 16 estudantes (notebook), 16 professores (intercâmbio nacional), 16 escolas (R$ 15 mil) e GREs destaque (remuneração adicional às equipes). Números sobem ao entrar
+8. **06 · Investimento (só 2025)**: tela cheia com a foto do governador (zoom lento), “mais de R$ 56 milhões” subindo em contagem e a assinatura GEFDP · SEE · Governo da Paraíba
 9. **07 · Relevância institucional**: reconhecimento público, valorização remuneratória, incentivo a boas práticas e alinhamento às prioridades, com painel (mosaico) de fotos das cerimônias
 10. **08 · Perspectivas 2027**: sistematizar sistemas e comunicação, consolidar bases e indicadores, ajustes pontuais nos editais
 
@@ -32,6 +32,6 @@ Um botão só na apresentação (faixa da capa e painel “Nossos programas” d
 
 ## Pendências
 
-- [ ] Resultados 2025 e 2026 por modalidade (slide 7 está com “—”; só os 51 premiados do Melhores do Ano 2025 vêm do edital)
-- [ ] Valores previstos e pagos, beneficiários e folha total (slide 8)
+- [x] Resultados 2025 (2026 fica de fora, por decisão)
+- [x] Investimento 2025: mais de R$ 56 milhões (Professor e Escola Nota 1000)
 - [ ] Nome de quem aparece na foto da Gestão de Pessoas (slide 6 mostra só a gerência)

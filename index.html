@@ -573,6 +573,46 @@
   .sl.on .gov-rot{opacity:1;transition:opacity .8s ease calc(var(--k)*.3s + 1.6s)}
 
   /* P7 e P8 · resultados e investimento: quadros por modalidade (2025 consolidado, 2026 parcial) */
+  /* Prêmios · Resultados 2025 */
+  .rs-n{position:absolute;left:100px;top:250px;width:860px}
+  .rs-rot{font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6B76A3;margin-bottom:18px}
+  .rs-g{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .rs-t{height:210px;box-sizing:border-box;padding:30px 32px;border-radius:32px;background:#fff;box-shadow:0 18px 40px rgba(22,58,107,.09);border-left:10px solid var(--c);display:flex;flex-direction:column;justify-content:center}
+  .rs-t b{display:block;font:900 78px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.02em;color:var(--c)}
+  .rs-t span{display:block;margin-top:12px;font:500 19px/1.35 'Archivo',sans-serif;color:var(--dn)}
+  .rs-t strong{font-weight:800}
+  .rs-din{background:var(--dn);border-left-color:var(--dy)}
+  .rs-din b{color:#fff;font-size:66px}.rs-din b i{font-style:normal;color:var(--dy)}
+  .rs-din b small{display:block;font:700 18px 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pc);margin-bottom:8px}
+  .rs-din span{color:rgba(255,255,255,.85)}
+  .rs-m{position:absolute;left:1010px;top:284px;width:500px;height:440px;box-sizing:border-box;padding:34px 38px;border-radius:36px;background:var(--mb);box-shadow:0 24px 50px rgba(11,30,140,.3);color:#fff}
+  .rs-m-t{display:flex;align-items:center;justify-content:space-between;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.18)}
+  .rs-m-t img{height:70px;display:block}
+  .rs-m-t span{padding:8px 16px;border-radius:99px;background:var(--mg);font:900 14px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mb)}
+  .rs-m ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+  .rs-m li{display:flex;align-items:center;gap:20px}
+  .rs-m li b{flex:none;width:86px;font:900 52px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--mg)}
+  .rs-m li b.gre{font-size:28px;letter-spacing:.04em}
+  .rs-m strong{display:block;font:800 21px/1.2 'Archivo',sans-serif}
+  .rs-m li span{display:block;margin-top:3px;font:500 17px/1.3 'Archivo',sans-serif;color:rgba(255,255,255,.75)}
+  /* Prêmios · Investimento 2025 (tela cheia com o governador) */
+  .pr-inv{background:#081230}
+  .gov-f{position:absolute;inset:0;overflow:hidden}
+  .gov-f img{width:100%;height:100%;object-fit:cover;object-position:30% 40%;display:block;transform-origin:20% 35%;transform:scale(1.14);filter:saturate(.9)}
+  .sl.on .gov-f img{animation:govZ 14s cubic-bezier(.22,1,.36,1) both}
+  @keyframes govZ{from{transform:scale(1.14)}to{transform:scale(1)}}
+  .gov-f::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,48,.15) 0%,rgba(8,18,48,.1) 30%,rgba(8,18,48,.82) 52%,rgba(8,18,48,.96) 72%),linear-gradient(0deg,rgba(8,18,48,.7),transparent 40%)}
+  .gov-t{position:absolute;left:1000px;right:110px;top:190px;color:#fff}
+  .gov-t .d-olho{color:var(--pc)}
+  .gov-mais{margin-top:36px;font:800 44px 'Archivo',sans-serif;font-stretch:112%;color:rgba(255,255,255,.85)}
+  .gov-n{font:900 110px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.02em;white-space:nowrap}
+  .gov-n b{font-size:240px;line-height:.9;color:var(--dy);font-variant-numeric:tabular-nums}
+  .gov-n span{display:block;margin-top:6px;font-size:96px}
+  .gov-barra{display:flex;width:440px;height:10px;margin:36px 0 30px;border-radius:99px;overflow:hidden}
+  .gov-barra i{flex:1}.gov-barra i:nth-child(1){background:#634EA0}.gov-barra i:nth-child(2){background:#69C9E0}.gov-barra i:nth-child(3){background:#E3E41A}.gov-barra i:nth-child(4){background:#E5176D}.gov-barra i:nth-child(5){background:#EF4B2A}
+  .gov-t p{margin:0;max-width:720px;font:500 26px/1.4 'Archivo',sans-serif;color:rgba(255,255,255,.88)}
+  .gov-t p strong{color:#fff;font-weight:800}
+  .gov-ass{display:block;height:34px;margin-top:56px;opacity:.9}
   .anos-leg{display:flex;gap:12px;padding-bottom:8px}
   .anos-leg span{padding:10px 20px;border-radius:99px;font:800 17px 'Archivo',sans-serif}
   .anos-leg .a25{background:#DCE3F5;color:var(--dn)}.anos-leg .a26{background:var(--dn);color:#fff}
@@ -1130,47 +1170,40 @@
     </div>
   </section>
 
-  <section class="sl d pr" data-bloco="premios" aria-label="Resultados de 2025 e 2026">
+  <section class="sl d pr pr-res" data-bloco="premios" aria-label="Resultados de 2025">
     <div class="cartao">
-      <div class="topo"><div><div class="pr-tag e" style="--d:.25">Dados em consolidação</div><div class="d-olho e" style="--d:.3">05 · Resultados</div><h2 class="d-h2 e" style="--d:.4">Resultados por modalidade</h2></div>
-        <div class="anos-leg e" style="--d:.5"><span class="a25">2025 · consolidado</span><span class="a26">2026 · parcial</span></div></div>
-      <table class="quadro e" style="--d:.6">
-        <thead>
-          <tr><th></th><th colspan="3" class="g25">2025</th><th colspan="3" class="g26">2026</th></tr>
-          <tr><th></th><th class="mt" style="--c:#634EA0"><i></i>Professor</th><th class="mt" style="--c:#E5176D"><i></i>Escola</th><th class="mt" style="--c:#E8B84A"><i></i>Melhores</th><th class="mt" style="--c:#634EA0"><i></i>Professor</th><th class="mt" style="--c:#E5176D"><i></i>Escola</th><th class="mt" style="--c:#E8B84A"><i></i>Melhores</th></tr>
-        </thead>
-        <tbody>
-          <tr><th>Inscrições</th><td class="v">—</td><td class="v">—</td><td class="na">não se aplica</td><td class="v t26">—</td><td class="v t26">—</td><td class="na t26">não se aplica</td></tr>
-          <tr><th>Projetos avaliados</th><td class="v">—</td><td class="v">—</td><td class="na">não se aplica</td><td class="v t26">—</td><td class="v t26">—</td><td class="na t26">não se aplica</td></tr>
-          <tr><th>Premiados</th><td class="v">—</td><td class="v">—</td><td class="k">51</td><td class="v t26">—</td><td class="v t26">—</td><td class="v t26">—</td></tr>
-          <tr><th>Taxa de aprovação</th><td class="v">—</td><td class="v">—</td><td class="na">não se aplica</td><td class="v t26">—</td><td class="v t26">—</td><td class="na t26">não se aplica</td></tr>
-          <tr><th>GREs envolvidas</th><td class="v">—</td><td class="v">—</td><td class="v">—</td><td class="v t26">—</td><td class="v t26">—</td><td class="v t26">—</td></tr>
-          <tr><th>Profissionais da SEE<small>mobilizados na avaliação</small></th><td class="v">—</td><td class="v">—</td><td class="v">—</td><td class="v t26">—</td><td class="v t26">—</td><td class="v t26">—</td></tr>
-        </tbody>
-      </table>
-      <div class="ast e" style="--d:.8">Melhores do Ano 2025: <b>16 professores, 16 escolas, 3 GREs e 16 estudantes</b>, conforme o Edital nº 019/2025. Os demais números entram quando forem consolidados.</div>
+      <div class="topo"><div><div class="d-olho e" style="--d:.3">05 · Resultados</div><h2 class="d-h2 e" style="--d:.4">A edição de 2025 em números</h2></div></div>
+      <div class="rs-n">
+        <div class="rs-rot e" style="--d:.5">Professor Nota 1000 · Escola Nota 1000</div>
+        <div class="rs-g">
+          <div class="rs-t e" style="--d:.6;--c:#634EA0"><b data-v="3307">3.307</b><span><strong>professores</strong> contemplados pelo Professor Nota 1000</span></div>
+          <div class="rs-t e" style="--d:.7;--c:#E5176D"><b data-v="229">229</b><span><strong>escolas</strong> contempladas pelo Escola Nota 1000</span></div>
+          <div class="rs-t e" style="--d:.8;--c:#1C9BBA"><b data-v="6598">6.598</b><span><strong>profissionais e colaboradores</strong> beneficiados nas escolas premiadas</span></div>
+          <div class="rs-t rs-din e" style="--d:.9"><b><small>mais de</small>R$ <i data-v="56">56</i> mi</b><span>em investimento nos dois prêmios</span></div>
+        </div>
+      </div>
+      <div class="rs-m e" style="--d:.7">
+        <div class="rs-m-t"><img src="assets/programas/melhores-do-ano.png" alt="Melhores do Ano"><span>Edição 2025</span></div>
+        <ul>
+          <li><b data-v="16">16</b><div><strong>estudantes</strong><span>um notebook para cada</span></div></li>
+          <li><b data-v="16">16</b><div><strong>professores</strong><span>intercâmbio nacional</span></div></li>
+          <li><b data-v="16">16</b><div><strong>escolas</strong><span>R$ 15 mil por escola</span></div></li>
+          <li><b class="gre">GREs</b><div><strong>destaques em resultados ou avanços</strong><span>remuneração adicional para as equipes</span></div></li>
+        </ul>
+      </div>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
 
-  <section class="sl d pr" data-bloco="premios" aria-label="Investimento">
-    <div class="cartao">
-      <div class="topo"><div><div class="pr-tag e" style="--d:.25">Valores em consolidação</div><div class="d-olho e" style="--d:.3">06 · Investimento</div><h2 class="d-h2 e" style="--d:.4">Folha dos prêmios</h2></div>
-        <div class="anos-leg e" style="--d:.5"><span class="a25">2025</span><span class="a26">2026</span></div></div>
-      <table class="quadro e" style="--d:.6">
-        <thead>
-          <tr><th></th><th colspan="3" class="g25">2025</th><th colspan="3" class="g26">2026</th></tr>
-          <tr><th></th><th>Beneficiários</th><th>Previsto</th><th>Pago</th><th>Beneficiários</th><th>Previsto</th><th>Pago</th></tr>
-        </thead>
-        <tbody>
-          <tr><th><span class="mt" style="--c:#634EA0"><i></i></span>Professor Nota 1000<small>1 remuneração mensal por professor</small></th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
-          <tr><th><span class="mt" style="--c:#E5176D"><i></i></span>Escola Nota 1000<small>1 remuneração mensal por profissional</small></th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
-          <tr><th><span class="mt" style="--c:#E8B84A"><i></i></span>Melhores do Ano<small>R$ 15 mil por escola e remuneração nas GREs</small></th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
-          <tr class="tot"><th>Folha total</th><td class="v">—</td><td class="v">R$ —</td><td class="v">R$ —</td><td class="v t26">—</td><td class="v t26">R$ —</td><td class="v t26">R$ —</td></tr>
-        </tbody>
-      </table>
-      <div class="ast e" style="--d:.8"><b>Previsto:</b> estimativa pela regra de cada edital. <b>Pago:</b> valor efetivamente creditado em folha, pela Gestão de Pessoas.</div>
-      <div class="lombada pz" aria-hidden="true"></div>
+  <section class="sl d pr pr-inv" data-bloco="premios" aria-label="Investimento de 2025: mais de R$ 56 milhões">
+    <div class="gov-f"><img src="assets/premios/gov.jpg" alt="O governador discursa na cerimônia dos prêmios"></div>
+    <div class="gov-t">
+      <div class="d-olho e" style="--d:.5">06 · Investimento · Edição 2025</div>
+      <div class="gov-mais e" style="--d:.7">mais de</div>
+      <div class="gov-n e" style="--d:.8">R$&nbsp;<b data-v="56" data-ms="2200">56</b><span>milhões</span></div>
+      <div class="gov-barra e" style="--d:1.1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="e" style="--d:1.2">investidos pelo Governo da Paraíba no <strong>Professor Nota 1000</strong> e no <strong>Escola Nota 1000</strong>, valorizando 3.307 professores e 229 escolas da rede estadual.</p>
+      <img class="gov-ass e" style="--d:1.4" src="assets/identidade/ge-gov-branco.png" alt="GEFDP · Secretaria de Estado da Educação · Governo da Paraíba">
     </div>
   </section>
 
@@ -1340,6 +1373,21 @@
   }
   FS.querySelectorAll('[data-frente]').forEach(function (b) { b.addEventListener('click', function () { frente(aberta === b.dataset.frente ? '' : b.dataset.frente); }); });
 
+  // Números que sobem ao entrar no slide (Prêmios: resultados e investimento)
+  [].forEach.call(document.querySelectorAll('.pr-res,.pr-inv'), function (sl) {
+    var els = [].slice.call(sl.querySelectorAll('[data-v]'));
+    sl.addEventListener('entra', function () {
+      els.forEach(function (el) {
+        var v = +el.getAttribute('data-v'), ms = +(el.getAttribute('data-ms') || 1600), t0 = null;
+        el.textContent = '0';
+        setTimeout(function () {
+          function f(t) { if (!t0) t0 = t; var k = Math.min(1, (t - t0) / ms); k = 1 - Math.pow(1 - k, 3);
+            el.textContent = Math.round(v * k).toLocaleString('pt-BR'); if (k < 1 && atual === sl) requestAnimationFrame(f); else el.textContent = v.toLocaleString('pt-BR'); }
+          requestAnimationFrame(f);
+        }, 700);
+      });
+    });
+  });
   // Aberturas (Diretores, Prêmios): a logo fica sozinha um instante e depois se acomoda à esquerda, com o card "o que é".
   var tAbre;
   [].forEach.call(document.querySelectorAll('.d-abre'), function (ab) {
