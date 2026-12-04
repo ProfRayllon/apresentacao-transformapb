@@ -22,7 +22,7 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 8. **Governança** (em dois passos, com →): primeiro as gerências parceiras (retratos em pé), depois a força política estadual (carrossel horizontal de fotos das autoridades)
 9. **Resultados:** foto em pé; 2025 e 2026 lado a lado, cada um só com a participação (%), o número de escolas e a avaliação geral do evento com estrelas; card com 85% e 83% (2026) passando em loop
 10. **Participação por GRE (2026):** 16 barras, da 1ª à 16ª GRE, com o % de cada uma e a linha da rede (93%)
-11. **Investimentos:** espaço reservado, valores a consolidar
+11. **Investimentos (2026):** total de R$ 142.166,14 em destaque. Materiais, estrutura e equipe somam R$ 60.032,14: kit do cursista R$ 12.887,00, squeeze R$ 21.000,00, painel de LED R$ 17.630,00 e diárias R$ 8.515,14. A alimentação, estimada, soma R$ 82.134,00: almoço R$ 41.526,00 e coffee break R$ 40.608,00, para seis dias em três polos. Fonte: Custos/Financeiro_Formacao_de_Diretores.docx
 12. **Perspectivas para 2027**
 
 ## Dados consolidados
@@ -52,7 +52,7 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 
 ## Pendências
 - [ ] Confirmar o status
-- [ ] Investimentos: custo por edição, logística, materiais, equipe
+- [x] Investimentos: resumo financeiro de 2026 (alimentação ainda é estimativa)
 - [ ] Datas e carga horária de 2026
 - [ ] Gráfico por GRE de 2025: o painel mostra só 13 das 16 GREs
 - [ ] Origem dos "mais de 66%" de participação citados no roteiro
