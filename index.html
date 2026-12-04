@@ -139,8 +139,12 @@
   .painel.ve .tile{opacity:1;translate:none;scale:1;transition:opacity .7s ease calc(var(--i)*70ms + .75s),translate .9s cubic-bezier(.22,1,.36,1) calc(var(--i)*70ms + .75s),scale .9s cubic-bezier(.22,1,.36,1) calc(var(--i)*70ms + .75s),background .3s}
   .painel.ve .tile:hover,.tile:focus-visible{background:#4A00A8;scale:1.05;transition:scale .3s,background .3s}
   .tile:focus-visible{outline:3px solid var(--creme);outline-offset:4px}
-  .tile.premios{grid-column:span 3} /* os três prêmios num botão só, ocupando o resto da última linha */
+  .tile.premios{grid-column:1/-1} /* os três prêmios num botão só, ocupando a última linha inteira */
   .tile.premios .logos{display:flex;align-items:center;gap:56px;opacity:1}
+  .grade.tres{grid-template-columns:repeat(3,310px);gap:24px}
+  .grade.tres .tile{height:340px;gap:30px}
+  .grade.tres .tile img{max-width:250px}
+  .grade.tres .tile span{font-size:19px}
   .grade.uma{grid-template-columns:520px}
   .grade.uma .tile{height:340px;gap:26px}
   .grade.uma .tile img{max-width:420px}
@@ -819,15 +823,16 @@
           <button class="tile" type="button" data-prog="inicial" style="--i:5;--h:88px" tabindex="-1"><img src="assets/programas/formacao-inicial.png" alt=""><span>Formação Inicial</span></button>
           <button class="tile" type="button" data-prog="estagio" style="--i:6;--h:64px" tabindex="-1"><img src="assets/programas/estagio-docente.png" alt=""><span>Estágio Docente</span></button>
           <button class="tile" type="button" data-prog="conexao" style="--i:7;--h:62px" tabindex="-1"><img src="assets/programas/conexao-mundo.png" alt=""><span>Conexão Mundo</span></button>
-          <button class="tile" type="button" data-prog="antes" style="--i:8;--h:66px" tabindex="-1"><img src="assets/programas/antes-que-aconteca.png" alt=""><span>Antes que Aconteça</span></button>
-          <button class="tile premios" type="button" data-prog="nota" style="--i:9" tabindex="-1" aria-label="Prêmios: Professor Nota 1000, Escola Nota 1000 e Melhores do Ano"><span class="logos"><img src="assets/programas/professor-nota-1000.png" alt="" style="--h:66px"><img src="assets/programas/escola-nota-1000.png" alt="" style="--h:66px"><img src="assets/programas/melhores-do-ano.png" alt="" style="--h:72px"></span><span>Prêmios · Professor Nota 1000 · Escola Nota 1000 · Melhores do Ano</span></button>
+          <button class="tile premios" type="button" data-prog="nota" style="--i:8" tabindex="-1" aria-label="Prêmios: Professor Nota 1000, Escola Nota 1000 e Melhores do Ano"><span class="logos"><img src="assets/programas/professor-nota-1000.png" alt="" style="--h:66px"><img src="assets/programas/escola-nota-1000.png" alt="" style="--h:66px"><img src="assets/programas/melhores-do-ano.png" alt="" style="--h:72px"></span><span>Prêmios · Professor Nota 1000 · Escola Nota 1000 · Melhores do Ano</span></button>
       </div>
     </div>
     <div class="painel" id="p-inovacao" aria-hidden="true">
       <div class="olho">Frente de inovação</div>
-      <h2 class="serif">Nosso programa</h2>
-      <div class="grade uma">
-          <button class="tile" type="button" data-prog="hibrida" style="--i:0;--h:120px" tabindex="-1"><img src="assets/programas/educacao-hibrida.png" alt=""><span>Educação Híbrida na Paraíba</span></button>
+      <h2 class="serif">Nossos programas</h2>
+      <div class="grade tres">
+          <button class="tile" type="button" data-prog="hibrida" style="--i:0;--h:104px" tabindex="-1"><img src="assets/programas/educacao-hibrida.png" alt=""><span>Educação Híbrida na Paraíba</span></button>
+          <button class="tile" type="button" data-prog="antes" style="--i:1;--h:96px" tabindex="-1"><img src="assets/programas/antes-que-aconteca.png" alt=""><span>Antes que Aconteça</span></button>
+          <button class="tile" type="button" data-prog="portal" style="--i:2;--h:112px" tabindex="-1"><img src="assets/identidade/gefdp-simbolo-creme.png" alt=""><span>Portal Docente</span></button>
       </div>
     </div>
   </section>
