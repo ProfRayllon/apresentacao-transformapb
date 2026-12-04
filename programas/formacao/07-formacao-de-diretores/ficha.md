@@ -17,7 +17,7 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 3. **Objetivos:** texto corrido com destaques, ao lado de 3 fotos que se alternam devagar, em loop
 4. **Planejamento:** dois cards com itens numerados (pedagógico: palestras, participação dos diretores, materiais pedagógicos; logístico: inscrição, divisão em 3 polos, credenciamento no evento); mapa da Paraíba com os 3 polos e as sedes das 16 GREs
 5. **Metodologia:** 4 pontos, com fotos em formato de feed passando
-6. **Materiais produzidos** (continua a metodologia): camiseta, ecobag, bloco, garrafa, canetas e crachá (foto a enviar)
+6. **Materiais produzidos** (continua a metodologia): camiseta, ecobag, bloco, garrafa, canetas e crachá
 7. **Periodicidade:** calendário do ano com uma formação inicial (início do ano: orientação e planejamento) e uma final (final do ano: consolidação e avaliação)
 8. **Governança** (em dois passos, com →): primeiro as gerências parceiras (retratos em pé), depois a força política estadual (carrossel horizontal de fotos das autoridades)
 9. **Resultados:** foto em pé; 2025 e 2026 lado a lado, cada um só com a participação (%), o número de escolas e a avaliação geral do evento com estrelas; card com 85% e 83% (2026) passando em loop
@@ -56,6 +56,6 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 - [ ] Datas e carga horária de 2026
 - [ ] Gráfico por GRE de 2025: o painel mostra só 13 das 16 GREs
 - [ ] Origem dos "mais de 66%" de participação citados no roteiro
-- [ ] Foto do crachá
+- [x] Foto do crachá
 - [ ] Lista completa das gerências parceiras e da força política estadual (governança)
 - [ ] Polo de cada GRE (o mapa mostra só os polos e as sedes)
