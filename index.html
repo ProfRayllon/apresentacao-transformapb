@@ -436,16 +436,15 @@
   .cst{position:absolute;left:100px;top:300px;width:880px}
   .cst-g{display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:2px solid rgba(14,33,127,.15)}
   .cst-g b{font:900 15px 'Archivo',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--dn)}
-  .cst-g em{padding:4px 12px;border-radius:99px;border:2px dashed var(--dk);font:800 12px 'Archivo',sans-serif;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--dk)}
   .cst-g span{margin-left:auto;font:900 20px 'Archivo',sans-serif;color:var(--dn)}
-  .cst-g.est{margin-top:26px}
+  .cst-g.ali{margin-top:26px}
   .cst ul{list-style:none;margin:6px 0 0;padding:0}
   .cst li{display:grid;grid-template-columns:290px 1fr 170px;align-items:center;gap:20px;height:56px}
   .cst li span{font:700 20px/1.15 'Archivo',sans-serif;color:var(--dn)}
   .cst li small{display:block;font:500 15px 'Archivo',sans-serif;color:#4A5A9A}
   .cst li i{height:16px;border-radius:99px;background:rgba(14,33,127,.08);overflow:hidden}
   .cst li i b{display:block;height:100%;width:0;border-radius:99px;background:var(--dn);transition:width .3s}
-  .cst li.est i b{background:repeating-linear-gradient(135deg,var(--dk) 0 8px,#6FA8E0 8px 14px)}
+  .cst li.ali i b{background:var(--dk)}
   .sl.on .cst li i b{width:var(--w);transition:width 1.2s cubic-bezier(.22,1,.36,1) calc(var(--k)*.1s + .9s)}
   .cst li strong{text-align:right;font:800 21px 'Archivo',sans-serif;color:var(--dn);font-variant-numeric:tabular-nums}
   .cst-tot{position:absolute;left:1020px;right:150px;top:300px;padding:38px 36px;border-radius:40px;background:var(--dn);color:#fff;box-shadow:0 30px 60px rgba(14,33,127,.35)}
@@ -453,7 +452,7 @@
   .cst-tot>b{display:block;margin-top:12px;font:900 50px/1 'Archivo',sans-serif;font-stretch:108%;letter-spacing:-.02em;white-space:nowrap}
   .cst-div{display:flex;gap:4px;height:16px;margin:28px 0 18px;border-radius:99px;overflow:hidden}
   .cst-div i:first-child,.cst-tot li i{background:var(--dy)}
-  .cst-div i+i,.cst-tot li.est i{background:repeating-linear-gradient(135deg,var(--dk) 0 8px,#6FA8E0 8px 14px)}
+  .cst-div i+i,.cst-tot li.ali i{background:#6FA8E0}
   .cst-tot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
   .cst-tot li{display:flex;align-items:center;gap:12px;font:600 17px 'Archivo',sans-serif}
   .cst-tot li i{width:16px;height:16px;border-radius:5px}
@@ -1066,18 +1065,18 @@
           <li class="" style="--w:42.5%;--k:2"><span>Painel de LED<small>locação e montagem</small></span><i><b></b></i><strong>R$ 17.630,00</strong></li>
           <li class="" style="--w:20.5%;--k:3"><span>Diárias de servidores</span><i><b></b></i><strong>R$ 8.515,14</strong></li>
         </ul>
-        <div class="cst-g est"><b>Alimentação</b><em>estimativa</em><span>R$ 82.134,00</span></div>
+        <div class="cst-g ali"><b>Alimentação</b><span>R$ 82.134,00</span></div>
         <ul>
-          <li class="est" style="--w:100.0%;--k:4"><span>Almoço</span><i><b></b></i><strong>R$ 41.526,00</strong></li>
-          <li class="est" style="--w:97.8%;--k:5"><span>Coffee break</span><i><b></b></i><strong>R$ 40.608,00</strong></li>
+          <li class="ali" style="--w:100.0%;--k:4"><span>Almoço</span><i><b></b></i><strong>R$ 41.526,00</strong></li>
+          <li class="ali" style="--w:97.8%;--k:5"><span>Coffee break</span><i><b></b></i><strong>R$ 40.608,00</strong></li>
         </ul>
       </div>
       <div class="cst-tot e" style="--d:.8">
         <small>Total em 2026</small>
         <b>R$ 142.166,14</b>
         <div class="cst-div" aria-hidden="true"><i style="flex:60032"></i><i style="flex:82134"></i></div>
-        <ul><li><i></i><span>Materiais, estrutura e equipe</span><strong>42%</strong></li><li class="est"><i></i><span>Alimentação (estimativa)</span><strong>58%</strong></li></ul>
-        <p>A alimentação foi estimada com base em outras formações. Finalidade: fortalecer a gestão administrativa e pedagógica das escolas estaduais.</p>
+        <ul><li><i></i><span>Materiais, estrutura e equipe</span><strong>42%</strong></li><li class="ali"><i></i><span>Alimentação</span><strong>58%</strong></li></ul>
+        <p>Finalidade: fortalecer a gestão administrativa e pedagógica das escolas estaduais.</p>
       </div>
       <div class="cst-ref e" style="--d:1">Referências: Diretrizes Operacionais, Administrativas e Pedagógicas da Rede Estadual 2026 (item 9.11) e Marco de Gestão Escolar do Estado da Paraíba.</div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
