@@ -13,12 +13,12 @@ Um botão só na apresentação (faixa da capa e painel “Nossos programas” d
 
 ## Roteiro (10 slides)
 
-1. **Capa**: foto do auditório com card lateral e público-alvo de cada prêmio
-2. **Valorização e reconhecimento**: efeito de zoom (comemoração de perto → palco inteiro)
-3. **01 · Modalidades**: os três editais lado a lado, com certificado, público, como concorre e o que reconhece
-4. **02 · Critérios e alinhamento**: nota de 0 a 20 (projeto 4 + relatório 6 + dossiê 10; mínimo 14), alinhamento com a Secretaria e reconhecimento financeiro de cada edital
+1. **Capa**: foto do auditório com card lateral e público-alvo de cada prêmio (sem faixa colorida nos cards)
+2. **Objetivo dos programas**: anéis animados do Nota 1000 (se desenham e recuam para a direita, um por prêmio) e o objetivo, do guia
+3. **01 · Modalidades**: troféu Melhores do Ano 2026 à esquerda e carrossel de fotos em pé, estilo shorts (professor, escola, estudante, plateia), cada uma com frase curta
+4. **02 · Critérios e alinhamento**: fluxo do projeto ao prêmio (projeto 4 + relatório 6 + dossiê 10; mínimo 14 de 20) e o reconhecimento financeiro do Melhores do Ano (R$ 15 mil por escola) sobre a foto do cheque, com zoom lento
 5. **03 · Ciclo anual**: publicação → inscrição (abril) → execução (maio a novembro) → relatório e dossiê (fim de novembro) → avaliação e premiação (dezembro a janeiro), com fotos em pé
-6. **04 · Governança compartilhada**: GEFDP (editais, parte pedagógica, alinhamento, estruturação avaliativa) e Gestão de Pessoas (sistema, informações, avaliação pelo sistema, pagamentos)
+6. **04 · Governança compartilhada**: as duas gerências em conversa estilo WhatsApp (GEFDP: editais, parte pedagógica, alinhamento, estruturação avaliativa; GGEPS: sistema, informações, avaliação pelo sistema, pagamentos) e os anéis do Professor Nota 1000 à direita
 7. **05 · Resultados 2025 (consolidado) e 2026 (parcial)**: inscrições, projetos avaliados, premiados, taxa de aprovação, GREs e profissionais da SEE na avaliação, por modalidade
 8. **06 · Investimento**: beneficiários, previsto e pago por modalidade e folha total, 2025 e 2026
 9. **07 · Relevância institucional**: reconhecimento público, valorização remuneratória, incentivo a boas práticas e alinhamento às prioridades, com feed de fotos
