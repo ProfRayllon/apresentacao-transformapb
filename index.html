@@ -465,7 +465,7 @@
   .pr-abre .d-card .d-olho{margin-top:0}
   .pr-abre .d-card .lombada{width:46px}
   .pr-ico{display:flex;align-items:center;gap:34px;margin-bottom:46px;padding-bottom:40px;border-bottom:2px solid rgba(22,58,107,.1)}
-  .pr-ico img{height:84px;width:auto;display:block}
+  .pr-ico img{height:130px;width:auto;display:block}
 
   /* Anéis que se desenham (efeito dos slides do Nota 1000) */
   .aneis circle{fill:none;mix-blend-mode:multiply;stroke-dasharray:1;stroke-dashoffset:1;transform-box:fill-box;transform-origin:center;rotate:-90deg;transition:stroke-dashoffset .3s}
@@ -563,6 +563,9 @@
   .sl.on .ger-l li{opacity:1;translate:none;transition:opacity .6s ease calc(var(--k)*.22s + .9s),translate .8s cubic-bezier(.22,1,.36,1) calc(var(--k)*.22s + .9s)}
   .ger-l i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center}
   .ger-l svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+  .guia{position:absolute;left:1132px;top:96px;width:430px;margin:0}
+  .guia img{display:block;width:100%;border-radius:14px;box-shadow:0 30px 60px rgba(22,58,107,.28);rotate:2deg}
+  .guia figcaption{margin-top:24px;text-align:center;font:600 14px 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9AA3C4}
   .pr-gov .aneis{position:absolute;top:0;left:1120px;width:450px;height:860px;overflow:visible;pointer-events:none}
   .gov-rot{position:absolute;translate:-50% -50%;text-align:center;font:900 26px/1.05 'Archivo',sans-serif;color:var(--dn);opacity:0;transition:opacity .3s}
   .gov-rot small{display:block;margin-top:4px;font:600 15px/1.25 'Archivo',sans-serif;color:#4A5687}
@@ -1001,7 +1004,7 @@
     <img class="d-logo" src="assets/programas/melhores-do-ano.png" alt="Melhores do Ano" style="--k:2;--x:1240px;--ax:-890px;--ay:-143.5px">
     <div class="pr-lema">Valorização e reconhecimento profissional<span>Programas de premiação · SEE-PB</span></div>
     <div class="d-card">
-      <div class="pr-ico"><img src="assets/premios/cor-professor.png" alt="Professor Nota 1000"><img src="assets/premios/cor-escola.png" alt="Escola Nota 1000"><img src="assets/premios/cor-melhores.png" alt="Melhores do Ano"></div>
+      <div class="pr-ico"><img src="assets/professor-nota-1000-cor.png" alt="Professor Nota 1000"></div>
       <div class="d-olho">Programas de premiação</div>
       <p class="lead">Três prêmios que reconhecem e valorizam professores, escolas, GREs e estudantes da rede estadual.</p>
       <p class="d-txt">O <b>Professor Nota 1000</b> e o <b>Escola Nota 1000</b> premiam projetos pedagógicos avaliados por critérios públicos; o <b>Melhores do Ano</b> destaca os grandes nomes da rede no ano. A <b>GEFDP</b> conduz os editais e a parte pedagógica; a <b>GGEPS</b>, o sistema, a avaliação e os pagamentos.</p>
@@ -1121,10 +1124,7 @@
           <ul class="ger-l"><li style="--k:4"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Gerencia o sistema dos prêmios</li><li style="--k:5"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Organiza as informações de inscrições e envios</li><li style="--k:6"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Conduz a avaliação pelo sistema</li><li style="--k:7"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Operacionaliza os pagamentos</li></ul>
         </article>
       </div>
-      <svg class="aneis" viewBox="0 0 450 860" aria-hidden="true" style="opacity:.55"><circle pathLength="1" style="--k:0" cx="225" cy="215" r="175" stroke="#69C9E0" stroke-width="50"/><circle pathLength="1" style="--k:1" cx="225" cy="430" r="175" stroke="#E3E41A" stroke-width="50"/><circle pathLength="1" style="--k:2" cx="225" cy="645" r="175" stroke="#634EA0" stroke-width="50"/></svg>
-      <div class="gov-rot" style="left:1345px;top:205px;--k:0">GEFDP<small>editais e<br>parte pedagógica</small></div>
-      <div class="gov-rot" style="left:1345px;top:430px;--k:1">Prêmios</div>
-      <div class="gov-rot" style="left:1345px;top:655px;--k:2">GGEPS<small>sistema, avaliação<br>e pagamentos</small></div>
+      <figure class="guia e" style="--d:.5"><img src="assets/premios/guia-capa.jpg" alt="Capa do Guia de Orientações dos Prêmios 2026"><figcaption>Guia de Orientações · Prêmios</figcaption></figure>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
   </section>
