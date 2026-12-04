@@ -14,19 +14,20 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 ## Roteiro (slides)
 1. **Abertura:** a logo vem da faixa ou do slide 5 e depois se acomoda ao lado do card "o que é" (texto do portfólio)
 2. **Público-alvo:** diretores das escolas estaduais; público delimitado, com logística mais simples
-3. **Objetivos:** orientar a gestão escolar, o planejamento, a organização administrativa e a implementação das políticas da SEE
-4. **Metodologia:** carrossel de fotos com as etiquetas formação presencial, oficinas, materiais pedagógicos e orientações de gestão
-5. **Materiais produzidos:** camiseta, ecobag, bloco, garrafa, canetas e identidade visual
-6. **Periodicidade:** hoje, 1 formação anual; proposta de 2 momentos (início do ano: planejamento; final do ano: consolidação e avaliação)
-7. **Governança:** a GEFDP organiza, em articulação com as áreas de gestão escolar (fotos: GEFDP, GEDRA, Protagonismo)
-8. **Resultados de 2025 e 2026** (números abaixo)
-9. **Investimentos:** espaço reservado, valores a consolidar
-10. **Perspectivas para 2027**
+3. **Objetivos:** texto corrido com destaques, ao lado de 3 fotos que se alternam devagar, em loop
+4. **Planejamento:** frente pedagógica (palestras, oficinas, participação, materiais) e frente logística (inscrição → credenciamento → formação no polo); mapa da Paraíba com os 3 polos e as sedes das 16 GREs
+5. **Metodologia:** 4 pontos, com fotos em formato de feed passando
+6. **Materiais produzidos** (continua a metodologia): camiseta, ecobag, bloco, garrafa, canetas e crachá (foto a enviar)
+7. **Periodicidade:** calendário do ano; hoje, 1 formação (setembro, em 2025); proposta: início do ano (orientação e planejamento) e final do ano (consolidação e avaliação)
+8. **Governança:** gerências parceiras e força política estadual à esquerda; fotos passando à direita
+9. **Resultados:** 2025 (azul-claro) × 2026 (amarelo sobre azul-marinho), com % de participação em destaque; gráfico por GRE de 2026 embaixo
+10. **Investimentos:** espaço reservado, valores a consolidar
+11. **Perspectivas para 2027**
 
 ## Dados consolidados
 | | 2025 | 2026 |
 |---|---|---|
-| Diretores | 553 credenciados | 557 presentes, de 599 escolas (93%) |
+| Diretores | 553 credenciados; 94% de participação nas 13 GREs do painel (515 de 549 escolas) | 557 presentes, de 599 escolas (93%) |
 | Polos | Sousa, Campina Grande, João Pessoa | Sousa, Campina Grande, João Pessoa |
 | Carga horária | 16 h (02 a 09/09/2025) | — |
 | Avaliação | satisfação geral 8,79 | pedagógica 9,56 · logística 9,48 (média 9,52) |
@@ -52,3 +53,6 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 - [ ] Datas e carga horária de 2026
 - [ ] Gráfico por GRE de 2025: o painel mostra só 13 das 16 GREs
 - [ ] Origem dos "mais de 66%" de participação citados no roteiro
+- [ ] Foto do crachá
+- [ ] Lista completa das gerências parceiras e da força política estadual (governança)
+- [ ] Polo de cada GRE (o mapa mostra só os polos e as sedes)
