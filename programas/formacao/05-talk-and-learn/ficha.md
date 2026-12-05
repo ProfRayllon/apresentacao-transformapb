@@ -18,15 +18,15 @@ Workshop de formação continuada para os professores de Língua Inglesa da Rede
 Roteiro do bloco (12 slides, foco em 2025; identidade do workshop: azul, ciano e amarelo, com balões de conversa e o lema "Talk, talk, talk. Who's there? Learn"):
 
 1. **Abertura:** a logo voa do menu ao centro e se acomoda à esquerda, com o lema; o card traz o texto padrão do programa
-2. **Público-alvo** (foto em tela cheia): professores de inglês; em 2025, 1ª GRE (João Pessoa) e 16ª GRE (Santa Rita), 107 credenciados
-3. **Objetivo:** texto com destaques e fotos passando
-4. **Planejamento** em formato de conversa: pedagógico (azul) e logístico (amarelo) trocando mensagens
-5. **Como acontece:** celulares estilo stories/reels (o do meio passa as fotos com a barrinha correndo)
-6. **Materiais produzidos:** camiseta, ecobag, bloco, crachá, pasta e squeeze
-7. **Quando acontece:** julho no calendário; 10/07/2025, um dia e 8 horas; linha do tempo do dia (em 2026: 8 de julho)
-8. **O evento** (tela cheia): importância do workshop e o card do reel (4.003 visualizações, 2.344 contas alcançadas, 146 curtidas e 18 comentários em 24h; 40,9% de não seguidores)
-9. **Indicadores 2025:** 107 credenciados, 67 avaliações, média geral 8,49 (meta 8,0); formadores 9,75, qualidade 9,46, conteúdos 9,43 e logística 6,28 (alimentação 3,67 como ponto de atenção)
-10. **O que os professores disseram:** nota 9,46 em estrelas, distribuição das notas (85% deram 9 ou 10) e balões com comentários positivos, sem nomes
+2. **Público-alvo** (foto em tela cheia, sem a lateral; logo grande no card): professores de inglês; em 2025, 1ª GRE (João Pessoa) e 16ª GRE (Santa Rita), 107 credenciados
+3. **Objetivo:** texto com destaques em azul e a foto da gerente
+4. **Planejamento:** cards do pedagógico e do logístico, o fluxo do dia (8h credenciamento, 9h palestras, 12h almoço, 13h30 oficinas, 16h30 encerramento) e o mapa da Paraíba com João Pessoa (local de 2026: Sesc Centro, Rua Desembargador Souto Maior, 281)
+5. **Como acontece:** ícones de plateia, oficinas, tecnologia e IA e troca; fotos em pé, estilo shorts, passando
+6. **Materiais produzidos** (fundo branco): camiseta, ecobag, bloco, pasta e squeeze no lugar alto; crachá com cordão aguardando imagem
+7. **Quando acontece:** julho no calendário; 10/07/2025, um dia e 8 horas (em 2026: 8 de julho); foto do palco
+8. **O evento** (tela cheia, logo solta no canto): participação de 2025 (107 credenciados, 2 GREs, 57 escolas e 8 municípios entre os que avaliaram)
+9. **Resultados 2025:** participação (67 de 107 responderam, 63%; por GRE 50 e 17; municípios) e avaliação (média 8,49, meta 8,0; formadores 9,75, qualidade 9,46, conteúdos 9,43 e logística 6,28, com alimentação 3,67 como ponto de atenção)
+10. **O que os professores disseram:** nota 9,46 em estrelas, distribuição das notas (85% deram 9 ou 10) e seis comentários positivos, com avatar sem foto e sem nomes
 11. **Investimento:** R$ 19.281,90 (squeezes, alimentação, camisetas, blocos, ecobags e crachás), cerca de R$ 180 por professor credenciado
 12. **Perspectivas 2027** (tela cheia): levar a mais GREs com edição no interior, melhorar a logística (alimentação) e ampliar oficinas e projetos exitosos
 
@@ -35,5 +35,7 @@ Fontes: relatório "Workshop_de_Língua_Inglesa (1).pdf", planilha de avaliaçã
 ## Pendências
 
 - [ ] Confirmar o ano do financeiro: o documento diz "Resumo financeiro de 2026", mas o slide mostra como 2025
-- [ ] Local da edição de 2025 (o relatório não informa)
+- [ ] Local da edição de 2025 (o relatório não informa; o slide 4 mostra o Sesc Centro como local de 2026)
+- [ ] Imagem do crachá com cordão (slide 6)
+- [ ] Mais informações sobre os indicadores (slide 9), a enviar
 - [ ] Responsável na GEFDP
