@@ -312,15 +312,28 @@
   .passos{position:absolute;left:100px;bottom:80px;display:flex;gap:10px}
   .passos i{width:40px;height:6px;border-radius:9px;background:rgba(255,255,255,.2);transition:background .5s}
   .d-gov:not(.passo2) .passos i:first-child,.d-gov.passo2 .passos i:last-child{background:var(--dy)}
-  .retratos{position:absolute;left:800px;right:132px;top:80px;bottom:80px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .retratos figure{position:relative;margin:0;border-radius:32px;overflow:hidden;opacity:0;translate:0 40px;transition:opacity .5s ease,translate .6s ease}
-  .retratos figure:nth-child(2){margin-top:60px}.retratos figure:nth-child(3){margin-top:120px}
-  .sl.on .retratos figure{opacity:1;translate:none;transition:opacity .9s ease,translate 1.1s cubic-bezier(.22,1,.36,1)}
-  .sl.on .retratos figure:nth-child(1){transition-delay:.6s}.sl.on .retratos figure:nth-child(2){transition-delay:.75s}.sl.on .retratos figure:nth-child(3){transition-delay:.9s}
-  .sl.on.passo2 .retratos figure{opacity:0;translate:0 -50px;transition:opacity .5s ease,translate .7s cubic-bezier(.65,0,.35,1)}
-  .sl.on.passo2 .retratos figure:nth-child(2){transition-delay:.06s}.sl.on.passo2 .retratos figure:nth-child(3){transition-delay:.12s}
+  .retratos{position:absolute;left:800px;right:132px;top:80px;bottom:80px;overflow:hidden;border-radius:32px;opacity:0;translate:0 40px;transition:opacity .5s ease,translate .6s ease}
+  .sl.on .retratos{opacity:1;translate:none;transition:opacity .9s ease .6s,translate 1.1s cubic-bezier(.22,1,.36,1) .6s}
+  .sl.on.passo2 .retratos{opacity:0;translate:0 -50px;transition:opacity .5s ease,translate .7s cubic-bezier(.65,0,.35,1)}
+  /* carrossel: a foto grande diminui e sai pela esquerda; a próxima cresce no lugar; as seguintes entram pela direita */
+  .retratos figure{position:absolute;margin:0;left:780px;top:180px;width:168px;height:520px;border-radius:28px;overflow:hidden;opacity:0;
+    transition:left 1.3s cubic-bezier(.65,0,.35,1),top 1.3s cubic-bezier(.65,0,.35,1),width 1.3s cubic-bezier(.65,0,.35,1),height 1.3s cubic-bezier(.65,0,.35,1),opacity .8s ease}
+  .retratos figure.s0{left:0;top:0;width:380px;height:700px;opacity:1}
+  .retratos figure.s1{left:396px;opacity:1}
+  .retratos figure.s2{left:580px;opacity:1}
+  .retratos figure.sp{left:-420px;top:0;width:380px;height:700px;opacity:1}
+  .retratos figure.pula{transition:none}
+  .retratos figure::after{content:'';position:absolute;inset:0;background:rgba(14,33,127,.35);transition:opacity 1.1s ease}
+  .retratos figure.s0::after{opacity:0}
   .retratos img{width:100%;height:100%;object-fit:cover;display:block}
-  .retratos figcaption{position:absolute;left:14px;bottom:14px;padding:7px 15px;border-radius:99px;background:rgba(14,33,127,.85);color:#fff;font:800 14px 'Archivo',sans-serif;letter-spacing:.08em}
+  .retratos figcaption{position:absolute;z-index:1;left:14px;bottom:14px;padding:7px 14px;border-radius:99px;background:rgba(14,33,127,.88);color:#fff;font:800 14px 'Archivo',sans-serif;letter-spacing:.08em;white-space:nowrap;transition:font-size .9s ease,padding .9s ease,left .9s ease,bottom .9s ease}
+  .retratos figcaption small{display:none;font:900 12px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dn);background:var(--dy);border-radius:99px;padding:4px 10px;margin-right:10px;vertical-align:3px}
+  .retratos .s0 figcaption{left:24px;bottom:24px;padding:12px 22px;font-size:24px}
+  .retratos .s0 figcaption small{display:inline-block}
+  .pills{gap:10px}
+  .d-gov .f1 .pills span{padding:10px 18px;font-size:18px;transition:background .5s,border-color .5s,color .5s,box-shadow .5s}
+  .d-gov .f1 .pills span.ag{background:#fff;border-color:#fff;color:var(--dn)}
+  .d-gov .f1 .pills .f.ag{background:var(--dy);border-color:var(--dy);box-shadow:0 0 0 5px rgba(255,214,0,.3)}
   .mural{position:absolute;left:800px;right:132px;top:70px;bottom:70px;pointer-events:none}
   .mural figure{position:absolute;margin:0;padding:14px;background:#fff;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,30,.45);opacity:0;translate:0 -70px;rotate:var(--r);transition:opacity .4s ease,translate .5s ease}
   .mural img{width:100%;height:100%;object-fit:cover;display:block;border-radius:4px}
@@ -1018,8 +1031,8 @@
         <div class="fases e" style="--d:.55">
           <div class="fase f1">
             <small>Gerências parceiras</small>
-            <p class="d-txt">A GEFDP organiza a formação em articulação com as gerências que acompanham a gestão escolar.</p>
-            <div class="pills"><span class="f">GEFDP · organiza</span><span>GEDRA</span><span>Protagonismo</span><span class="add">+ outras a incluir</span></div>
+            <p class="d-txt">A GEFDP organiza a formação em articulação com nove gerências da Secretaria que acompanham a gestão escolar.</p>
+            <div class="pills"><span class="f" data-g="GEFDP">GEFDP · organiza</span><span data-g="GEGEP">GEGEP</span><span data-g="GEECI">GEECI</span><span data-g="GEECT">GEECT</span><span data-g="GEDRA">GEDRA</span><span data-g="GGEPS">GGEPS</span><span data-g="GEEDI">GEEDI</span><span data-g="GEDPE">GEDPE</span><span data-g="GEPPE">GEPPE</span><span data-g="GEEJA">GEEJA</span></div>
           </div>
           <div class="fase f2">
             <small>Força política estadual</small>
@@ -1030,9 +1043,14 @@
         <div class="passos e" style="--d:.7" aria-hidden="true"><i></i><i></i></div>
       </div>
       <div class="retratos">
-        <figure><img src="assets/diretores/f-gefdp.jpg" alt=""><figcaption>GEFDP</figcaption></figure>
-        <figure><img src="assets/diretores/f-gedra.jpg" alt=""><figcaption>GEDRA</figcaption></figure>
-        <figure><img src="assets/diretores/f-protagonismo.jpg" alt="" style="object-position:40% 40%"><figcaption>Protagonismo</figcaption></figure>
+        <figure data-g="GEFDP"><img src="assets/diretores/f-gefdp.jpg" alt="Representante da GEFDP na formação"><figcaption><small>Organizadora</small>GEFDP</figcaption></figure>
+        <figure data-g="GEGEP"><img src="assets/diretores/f-gegep.jpg" alt="Representante da GEGEP na formação" style="object-position:45% 50%"><figcaption>GEGEP</figcaption></figure>
+        <figure data-g="GEECI"><img src="assets/diretores/f-geeci.jpg" alt="Representante da GEECI na formação" style="object-position:40% 50%"><figcaption>GEECI</figcaption></figure>
+        <figure data-g="GEECT"><img src="assets/diretores/f-geect.jpg" alt="Representante da GEECT na formação" style="object-position:40% 50%"><figcaption>GEECT</figcaption></figure>
+        <figure data-g="GEDRA"><img src="assets/diretores/f-gedra.jpg" alt="Representante da GEDRA na formação"><figcaption>GEDRA</figcaption></figure>
+        <figure data-g="GGEPS"><img src="assets/diretores/f-ggeps.jpg" alt="Representante da GGEPS na formação" style="object-position:45% 50%"><figcaption>GGEPS</figcaption></figure>
+        <figure data-g="GEEDI"><img src="assets/diretores/f-geedi.jpg" alt="Representante da GEEDI na formação" style="object-position:50% 50%"><figcaption>GEEDI</figcaption></figure>
+        <figure data-g="GEDPE"><img src="assets/diretores/f-gedpe.jpg" alt="Representante da GEDPE na formação" style="object-position:40% 40%"><figcaption>GEDPE</figcaption></figure>
       </div>
       <div class="carr" aria-hidden="true">
         <div class="carr-t"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"><img src="assets/diretores/f-autoridades2.jpg" alt="" style="object-position:50% 35%"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"></div>
@@ -1533,6 +1551,23 @@
   // Diretores · governança: primeiro as gerências parceiras, depois a força política estadual.
   var dGov = document.querySelector('.d-gov'), voltando = false;
   dGov.addEventListener('entra', function () { dGov.classList.toggle('passo2', voltando); });
+  // Gerências parceiras: as fotos passam em loop; a gerência da foto grande acende na lista ao lado.
+  (function () {
+    var fs = [].slice.call(dGov.querySelectorAll('.retratos figure')), n = fs.length, cur = 0, t,
+      pills = [].slice.call(dGov.querySelectorAll('.f1 [data-g]'));
+    function pos(seco) {
+      fs.forEach(function (f, k) {
+        var s = (k - cur + n) % n, c = s < 3 ? 's' + s : s === n - 1 ? 'sp' : '';
+        if (seco || (f.classList.contains('sp') && !c)) { f.className = c + ' pula'; f.offsetWidth; f.classList.remove('pula'); }
+        else f.className = c;
+      });
+      var g = fs[cur].dataset.g;
+      pills.forEach(function (p) { p.classList.toggle('ag', p.dataset.g === g); });
+    }
+    function gira() { clearTimeout(t); t = setTimeout(function () { if (atual !== dGov) return; cur = (cur + 1) % n; pos(); gira(); }, 3800); }
+    pos(true);
+    dGov.addEventListener('entra', function () { cur = 0; pos(true); gira(); });
+  })();
   // Passos dentro de um slide: devolve true quando o avanço/recuo ficou no próprio slide.
   function passo(d) {
     if (atual.classList.contains('d-abre') && d > 0 && !atual.classList.contains('assentado')) { clearTimeout(tAbre); atual.classList.add('assentado'); return true; }

@@ -19,7 +19,7 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 5. **Metodologia:** 4 pontos, com fotos em formato de feed passando
 6. **Materiais produzidos** (continua a metodologia): camiseta, ecobag, bloco, garrafa, canetas e crachá
 7. **Periodicidade:** calendário do ano com uma formação inicial (início do ano: orientação e planejamento) e uma final (final do ano: consolidação e avaliação)
-8. **Governança** (em dois passos, com →): primeiro as gerências parceiras (retratos em pé), depois a força política estadual (carrossel horizontal de fotos das autoridades)
+8. **Governança** (em dois passos, com →): primeiro as gerências parceiras — GEFDP (organizadora) e as nove gerências GEGEP, GEECI, GEECT, GEDRA, GGEPS, GEEDI, GEDPE, GEPPE, GEEJA, com carrossel de fotos em loop (a foto grande diminui e passa para a próxima, e a gerência acende na lista); faltam fotos da GEPPE e da GEEJA —, depois a força política estadual (carrossel horizontal de fotos das autoridades)
 9. **Resultados:** foto em pé; 2025 e 2026 lado a lado, cada um só com a participação (%), o número de escolas e a avaliação geral do evento com estrelas; card com 85% e 83% (2026) passando em loop
 10. **Participação por GRE (2026):** 16 barras, da 1ª à 16ª GRE, com o % de cada uma e a linha da rede (93%)
 11. **Investimentos (2026):** total de R$ 142.166,14 em destaque. Materiais, estrutura e equipe somam R$ 60.032,14: kit do cursista R$ 12.887,00, squeeze R$ 21.000,00, painel de LED R$ 17.630,00 e diárias R$ 8.515,14. A alimentação soma R$ 82.134,00: almoço R$ 41.526,00 e coffee break R$ 40.608,00, para seis dias em três polos. Fonte: Custos/Financeiro_Formacao_de_Diretores.docx
@@ -57,5 +57,6 @@ Formação específica de gestores para fortalecer a gestão administrativa e pe
 - [ ] Gráfico por GRE de 2025: o painel mostra só 13 das 16 GREs
 - [ ] Origem dos "mais de 66%" de participação citados no roteiro
 - [x] Foto do crachá
-- [ ] Lista completa das gerências parceiras e da força política estadual (governança)
+- [x] Lista completa das gerências parceiras (governança)
+- [ ] Fotos da GEPPE e da GEEJA; lista da força política estadual
 - [ ] Polo de cada GRE (o mapa mostra só os polos e as sedes)
