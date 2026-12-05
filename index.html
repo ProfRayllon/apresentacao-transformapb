@@ -668,21 +668,50 @@
   .tk-aval .cartao{background:var(--dc)}
   .tk-aval .foto{left:0;top:0;bottom:0;width:640px;background:var(--tb)}
   .tk-aval .foto img{width:100%;height:100%;object-fit:cover;display:block}
-  .tk-aval .txt{position:absolute;left:720px;right:150px;top:84px}
-  .tk-aval .d-h2{font-size:54px;margin-bottom:0}
-  .tk-aval .ra-m{display:flex;align-items:center;gap:26px;margin-top:30px;padding:22px 34px;border-radius:30px;background:var(--dn);color:#fff}
-  .tk-aval .ra-m b{font:900 96px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--dy)}
+  .tk-aval .txt{position:absolute;left:720px;right:150px;top:72px;bottom:40px}
+  .tk-aval .d-h2{font-size:52px;margin-bottom:0}
+  /* dois passos no mesmo slide: primeiro a participação; o avanço troca para a avaliação */
+  .tk-aval .st{position:absolute;left:0;right:0;top:36px;transition:opacity .6s ease,translate .8s cubic-bezier(.22,1,.36,1)}
+  .tk-aval .st2{opacity:0;translate:60px 0;pointer-events:none}
+  .tk-aval.passo2 .st1{opacity:0;translate:-60px 0;pointer-events:none}
+  .tk-aval.passo2 .st2{opacity:1;translate:none;pointer-events:auto}
+  .passos-t{position:absolute;left:0;bottom:0;display:flex;gap:10px}
+  .passos-t i{width:44px;height:6px;border-radius:9px;background:#C8D8F5;transition:background .5s}
+  .tk-aval:not(.passo2) .passos-t i:first-child,.tk-aval.passo2 .passos-t i:last-child{background:var(--tb)}
+  .tk-aval .anel{position:relative;display:flex;align-items:center;gap:36px;margin-top:44px}
+  .tk-aval .anel svg{flex:none;width:220px;height:220px;transform:rotate(-90deg)}
+  .tk-aval .anel circle{fill:none;stroke:#D7E3F8;stroke-width:13}
+  .tk-aval .anel circle.v{stroke:var(--tb);stroke-linecap:round;stroke-dasharray:314.16;stroke-dashoffset:314.16;transition:stroke-dashoffset .3s}
+  .tk-aval.on .anel circle.v{stroke-dashoffset:calc(314.16*(1 - var(--p)));transition:stroke-dashoffset 1.6s cubic-bezier(.22,1,.36,1) 1s}
+  .tk-aval .anel-n{position:absolute;left:0;top:0;width:220px;height:220px;display:flex;align-items:center;justify-content:center}
+  .tk-aval .anel-n b{font:900 58px 'Archivo',sans-serif;color:var(--dn)}
+  .tk-aval .anel p{margin:0;font:600 26px/1.35 'Archivo',sans-serif;color:var(--dn)}
+  .tk-aval .anel p b{display:block;font:900 52px 'Archivo',sans-serif;color:var(--tb)}
+  .tk-aval .gre-b{margin-top:56px}
+  .tk-aval .gb-l{font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dn)}
+  .tk-aval .gb{display:flex;gap:6px;height:64px;margin-top:16px}
+  .tk-aval .gb i{width:0;border-radius:16px;background:var(--tb);display:flex;align-items:center;padding:0 20px;box-sizing:border-box;overflow:hidden;transition:width .3s}
+  .tk-aval .gb i.s{background:var(--dy)}
+  .tk-aval.on .gb i{width:var(--w);transition:width 1.3s cubic-bezier(.22,1,.36,1) 1.4s}
+  .tk-aval .gb em{font:900 22px 'Archivo',sans-serif;font-style:normal;color:#fff;white-space:nowrap}
+  .tk-aval .gb i.s em{color:var(--dn)}
+  .tk-aval .gb-n{display:flex;justify-content:space-between;margin-top:10px;font:600 18px 'Archivo',sans-serif;color:#5B6A9A}
+  .tk-aval .ra-m{display:flex;align-items:center;gap:26px;margin-top:20px;padding:16px 34px;border-radius:30px;background:var(--dn);color:#fff}
+  .tk-aval .ra-m b{font:900 80px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--dy)}
   .tk-aval .ra-m small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dy)}
   .tk-aval .ra-m span{display:block;margin-top:8px;font:700 24px 'Archivo',sans-serif}
-  .tk-aval .dims{margin-top:22px;border-radius:30px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:28px 36px}
-  .tk-aval .dims ul{margin-top:42px;gap:16px}
+  .tk-aval .dims{margin-top:16px;border-radius:30px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:26px 36px}
+  .tk-aval .dims ul{margin-top:40px;gap:14px}
   .tk-aval .dims li{grid-template-columns:270px 1fr 74px;gap:16px}
   .tk-aval .dims li span{font-size:19px}
   .tk-aval .dims li span small{font-size:14px}
   .tk-aval .dims li i{height:24px}
   .tk-aval .dims li strong{font-size:30px}
   .tk-aval .dims .meta{left:calc(270px + 16px + (100% - 270px - 74px - 32px)*.8)}
-  .tk-aval .dims .obs{margin-top:20px;font-size:15px;padding:12px 18px}
+  .tk-aval .dims .obs{margin-top:18px;font-size:15px;padding:12px 18px}
+  /* as barras só correm quando a avaliação aparece */
+  .sl.on.tk-aval .dims li i b{width:0;transition:width .3s}
+  .sl.on.tk-aval.passo2 .dims li i b{width:var(--w);transition:width 1.4s cubic-bezier(.22,1,.36,1) calc(var(--k)*.12s + .5s)}
   .dims>small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dn)}
   .dims ul{list-style:none;margin:46px 0 0;padding:0;display:grid;gap:22px;position:relative}
   .dims li{display:grid;grid-template-columns:310px 1fr 90px;align-items:center;gap:20px}
@@ -1815,7 +1844,7 @@
     </div>
   </section>
 
-  <section class="sl d tk tk-aval" data-bloco="talk" aria-label="Resultados avaliativos de 2025">
+  <section class="sl d tk tk-aval dois" data-bloco="talk" aria-label="Resultados de 2025: participação e avaliação">
     <div class="cartao">
       <div class="foto d-fade">
         <img src="assets/talk/f-oficina2.jpg" alt="Professores participando do workshop" style="object-position:40% 50%">
@@ -1823,10 +1852,24 @@
         <img src="assets/talk/f-palestra.jpg" alt="Conversa no palco do workshop" style="object-position:60% 50%">
       </div>
       <div class="txt">
-        <div class="d-olho e" style="--d:.3">08 · Resultados avaliativos</div>
-        <h2 class="d-h2 e" style="--d:.4">Formação bem avaliada pelos professores</h2>
-        <div class="ra-m e" style="--d:.55"><b>8,49</b><div><small>Média geral</small><span>acima da meta de 8,0</span></div></div>
-        <div class="dims e" style="--d:.7">
+        <div class="d-olho e" style="--d:.3">08 · Resultados</div>
+        <div class="st st1">
+          <h2 class="d-h2 e" style="--d:.4">Participação: quem participou também avaliou</h2>
+          <div class="anel e" style="--d:.55">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50"/><circle class="v" cx="60" cy="60" r="50" style="--p:.626"/></svg>
+            <div class="anel-n"><b>63%</b></div>
+            <p><b>67 de 107</b> participantes responderam à avaliação</p>
+          </div>
+          <div class="gre-b e" style="--d:.75">
+            <div class="gb-l">Quem avaliou, por GRE</div>
+            <div class="gb"><i style="--w:74.6%"><em>1ª GRE · 50</em></i><i class="s" style="--w:25.4%"><em>16ª · 17</em></i></div>
+            <div class="gb-n"><span>João Pessoa</span><span>Santa Rita</span></div>
+          </div>
+        </div>
+        <div class="st st2">
+          <h2 class="d-h2">Avaliação: formação bem avaliada pelos professores</h2>
+          <div class="ra-m"><b>8,49</b><div><small>Média geral</small><span>acima da meta de 8,0</span></div></div>
+        <div class="dims">
         <small>Média por dimensão · de 0 a 10</small>
         <ul>
           <span class="meta">Meta 8,0</span>
@@ -1837,6 +1880,8 @@
         </ul>
         <p class="obs"><b>Ponto de atenção:</b> a alimentação (3,67) puxou a logística para baixo; é a prioridade de melhoria.</p>
       </div>
+        </div>
+        <div class="passos-t" aria-hidden="true"><i></i><i></i></div>
       </div>
       <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
     </div>
@@ -2072,6 +2117,8 @@
   // Diretores · governança: primeiro as gerências parceiras, depois a força política estadual.
   var dGov = document.querySelector('.d-gov'), voltando = false;
   dGov.addEventListener('entra', function () { dGov.classList.toggle('passo2', voltando); });
+  // Slides com dois passos (.dois): voltando de um slide adiante, entram já no segundo passo.
+  [].forEach.call(document.querySelectorAll('.sl.dois'), function (x) { x.addEventListener('entra', function () { x.classList.toggle('passo2', voltando); }); });
   // Força política: as fotos passam; em cada uma, o rosto da autoridade é recortado num círculo e voa para a lista.
   (function () {
     var carr = dGov.querySelector('.carr'), tr = carr.querySelector('.carr-t'), imgs = [].slice.call(tr.children), n = imgs.length - 1,
@@ -2132,6 +2179,8 @@
     if (atual.classList.contains('d-abre') && d > 0 && !atual.classList.contains('assentado')) { clearTimeout(tAbre); atual.classList.add('assentado'); return true; }
     if (atual === dGov && d > 0 && !dGov.classList.contains('passo2')) { dGov.classList.add('passo2'); return true; }
     if (atual === dGov && d < 0 && dGov.classList.contains('passo2')) { dGov.classList.remove('passo2'); return true; }
+    if (atual.classList.contains('dois') && d > 0 && !atual.classList.contains('passo2')) { atual.classList.add('passo2'); return true; }
+    if (atual.classList.contains('dois') && d < 0 && atual.classList.contains('passo2')) { atual.classList.remove('passo2'); return true; }
     return false;
   }
 
