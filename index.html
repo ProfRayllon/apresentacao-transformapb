@@ -456,32 +456,38 @@
   /* D9 · investimentos */
   .d-inv .topo-c{position:absolute;left:100px;top:84px;right:172px}
   .d-inv .topo-c .d-txt{margin-top:10px}
-  .cst{position:absolute;left:100px;top:300px;width:880px}
-  .cst-g{display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:2px solid rgba(14,33,127,.15)}
-  .cst-g b{font:900 15px 'Archivo',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--dn)}
-  .cst-g span{margin-left:auto;font:900 20px 'Archivo',sans-serif;color:var(--dn)}
-  .cst-g.ali{margin-top:26px}
-  .cst ul{list-style:none;margin:6px 0 0;padding:0}
-  .cst li{display:grid;grid-template-columns:290px 1fr 170px;align-items:center;gap:20px;height:56px}
-  .cst li span{font:700 20px/1.15 'Archivo',sans-serif;color:var(--dn)}
-  .cst li small{display:block;font:500 15px 'Archivo',sans-serif;color:#4A5A9A}
-  .cst li i{height:16px;border-radius:99px;background:rgba(14,33,127,.08);overflow:hidden}
-  .cst li i b{display:block;height:100%;width:0;border-radius:99px;background:var(--dn);transition:width .3s}
-  .cst li.ali i b{background:var(--dk)}
-  .sl.on .cst li i b{width:var(--w);transition:width 1.2s cubic-bezier(.22,1,.36,1) calc(var(--k)*.1s + .9s)}
-  .cst li strong{text-align:right;font:800 21px 'Archivo',sans-serif;color:var(--dn);font-variant-numeric:tabular-nums}
-  .cst-tot{position:absolute;left:1020px;right:150px;top:300px;padding:38px 36px;border-radius:40px;background:var(--dn);color:#fff;box-shadow:0 30px 60px rgba(14,33,127,.35)}
-  .cst-tot small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dy)}
-  .cst-tot>b{display:block;margin-top:12px;font:900 50px/1 'Archivo',sans-serif;font-stretch:108%;letter-spacing:-.02em;white-space:nowrap}
-  .cst-div{display:flex;gap:4px;height:16px;margin:28px 0 18px;border-radius:99px;overflow:hidden}
-  .cst-div i:first-child,.cst-tot li i{background:var(--dy)}
-  .cst-div i+i,.cst-tot li.ali i{background:#6FA8E0}
-  .cst-tot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-  .cst-tot li{display:flex;align-items:center;gap:12px;font:600 17px 'Archivo',sans-serif}
-  .cst-tot li i{width:16px;height:16px;border-radius:5px}
-  .cst-tot li strong{margin-left:auto;font:900 20px 'Archivo',sans-serif}
-  .cst-tot p{margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font:500 16px/1.45 'Archivo',sans-serif;color:rgba(255,255,255,.78)}
-  .cst-ref{position:absolute;left:100px;right:172px;bottom:44px;font:500 14px 'Archivo',sans-serif;color:#4A5A9A}
+  /* valor em destaque à esquerda, com os 6 dias (3 polos × 2 dias); gastos resumidos em dois grupos à direita */
+  .inv-h{position:absolute;left:100px;top:290px;width:860px;height:500px;box-sizing:border-box;padding:44px 50px;border-radius:40px;background:var(--dn);color:#fff;box-shadow:0 30px 60px rgba(14,33,127,.35)}
+  .inv-h>small{display:block;font:900 16px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dy)}
+  .inv-h>b{display:block;margin-top:14px;font:900 112px/1 'Archivo',sans-serif;font-stretch:108%;letter-spacing:-.03em;white-space:nowrap}
+  .inv-h>b span{font-size:.5em;letter-spacing:0;vertical-align:.62em;margin-right:12px;color:var(--dy)}
+  .inv-h>p{margin:18px 0 0;font:500 24px/1.4 'Archivo',sans-serif;color:rgba(255,255,255,.88)}
+  .inv-h>p strong{color:var(--dy);font-weight:800}
+  .inv-dia{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);font:500 20px 'Archivo',sans-serif;color:rgba(255,255,255,.8)}
+  .inv-dia strong{color:#fff;font-weight:900;font-size:26px}
+  .dias{display:flex;align-items:stretch;gap:12px;margin-top:30px}
+  .dias .po{flex:1;padding:16px 18px;border-radius:22px;background:rgba(255,255,255,.1)}
+  .dias .po b{display:block;font:800 19px 'Archivo',sans-serif;white-space:nowrap}
+  .dias .po span{display:flex;align-items:center;gap:6px;margin-top:10px;font:600 15px 'Archivo',sans-serif;color:rgba(255,255,255,.75)}
+  .dias .po span i{width:14px;height:14px;border-radius:50%;background:var(--dy)}
+  .dias .op{align-self:center;font:900 26px 'Archivo',sans-serif;color:rgba(255,255,255,.5)}
+  .dias .tot{flex:none;padding:12px 22px;border-radius:22px;background:var(--dy);color:var(--dn);text-align:center}
+  .dias .tot b{display:block;font:900 44px/1 'Archivo',sans-serif}
+  .dias .tot small{display:block;margin-top:2px;font:900 13px 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+  .inv-g{position:absolute;left:1000px;right:172px;top:290px;display:flex;flex-direction:column;gap:22px}
+  .inv-g>div{padding:24px 32px;border-radius:32px;background:#fff;box-shadow:0 18px 40px rgba(14,33,127,.1)}
+  .inv-g header{display:flex;align-items:baseline;gap:12px}
+  .inv-g header small{font:900 14px 'Archivo',sans-serif;letter-spacing:.14em;white-space:nowrap;text-transform:uppercase;color:var(--dn)}
+  .inv-g header em{margin-left:auto;font:900 15px 'Archivo',sans-serif;font-style:normal;color:var(--dn);background:rgba(14,33,127,.08);padding:4px 10px;border-radius:99px}
+  .inv-g>div>b{display:block;margin-top:8px;font:900 40px/1 'Archivo',sans-serif;color:var(--dn);letter-spacing:-.01em}
+  .inv-g .bar{height:12px;margin:16px 0 14px;border-radius:99px;background:rgba(14,33,127,.08);overflow:hidden}
+  .inv-g .bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--dn)}
+  .inv-g .ali .bar i{background:var(--dk)}
+  .sl.on .inv-g .bar i{width:var(--w);transition:width 1.2s cubic-bezier(.22,1,.36,1) 1s}
+  .inv-g ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+  .inv-g li{display:flex;justify-content:space-between;gap:10px;font:600 17px 'Archivo',sans-serif;color:#4A5A9A}
+  .inv-g li strong{color:var(--dn);font-weight:800;white-space:nowrap}
+  .cst-ref{position:absolute;left:100px;right:172px;bottom:30px;font:500 14px 'Archivo',sans-serif;color:#4A5A9A}
 
   /* D10 · perspectivas */
   .d-tagc .d-lista{gap:14px;margin-top:4px}
@@ -1122,28 +1128,36 @@
       <div class="topo-c">
         <div class="d-olho e" style="--d:.3">07 · Investimentos</div>
         <h2 class="d-h2 e" style="--d:.4">Quanto custa a formação</h2>
-        <p class="d-txt e" style="--d:.5">Resumo financeiro de 2026 · recursos estaduais (SEE-PB) · seis dias de evento em três polos</p>
+        <p class="d-txt e" style="--d:.5">Resumo financeiro de 2026 · recursos estaduais (SEE-PB)</p>
       </div>
-      <div class="cst e" style="--d:.6">
-        <div class="cst-g"><b>Materiais, estrutura e equipe</b><span>R$ 60.032,14</span></div>
-        <ul>
-          <li class="" style="--w:31.0%;--k:0"><span>Kit do cursista<small>pasta, bloco e caneta</small></span><i><b></b></i><strong>R$ 12.887,00</strong></li>
-          <li class="" style="--w:50.6%;--k:1"><span>Squeeze personalizado<small>500 mL</small></span><i><b></b></i><strong>R$ 21.000,00</strong></li>
-          <li class="" style="--w:42.5%;--k:2"><span>Painel de LED<small>locação e montagem</small></span><i><b></b></i><strong>R$ 17.630,00</strong></li>
-          <li class="" style="--w:20.5%;--k:3"><span>Diárias de servidores</span><i><b></b></i><strong>R$ 8.515,14</strong></li>
-        </ul>
-        <div class="cst-g ali"><b>Alimentação</b><span>R$ 82.134,00</span></div>
-        <ul>
-          <li class="ali" style="--w:100.0%;--k:4"><span>Almoço</span><i><b></b></i><strong>R$ 41.526,00</strong></li>
-          <li class="ali" style="--w:97.8%;--k:5"><span>Coffee break</span><i><b></b></i><strong>R$ 40.608,00</strong></li>
-        </ul>
+      <div class="inv-h e" style="--d:.55">
+        <small>Investimento total · 2026</small>
+        <b><span>R$</span>142.166,14</b>
+        <p>Valor de <strong>todo o evento</strong>: 2 dias de formação em cada um dos 3 polos, num total de <strong>6 dias</strong>.</p>
+        <div class="dias">
+          <div class="po"><b>Sousa</b><span><i></i><i></i>2 dias</span></div>
+          <div class="op">+</div>
+          <div class="po"><b>Campina Grande</b><span><i></i><i></i>2 dias</span></div>
+          <div class="op">+</div>
+          <div class="po"><b>João Pessoa</b><span><i></i><i></i>2 dias</span></div>
+          <div class="op">=</div>
+          <div class="tot"><b>6</b><small>dias</small></div>
+        </div>
+        <p class="inv-dia">Em média, <strong>R$ 23,7 mil</strong> por dia de evento.</p>
       </div>
-      <div class="cst-tot e" style="--d:.8">
-        <small>Total em 2026</small>
-        <b>R$ 142.166,14</b>
-        <div class="cst-div" aria-hidden="true"><i style="flex:60032"></i><i style="flex:82134"></i></div>
-        <ul><li><i></i><span>Materiais, estrutura e equipe</span><strong>42%</strong></li><li class="ali"><i></i><span>Alimentação</span><strong>58%</strong></li></ul>
-        <p>Finalidade: fortalecer a gestão administrativa e pedagógica das escolas estaduais.</p>
+      <div class="inv-g e" style="--d:.75">
+        <div class="ali">
+          <header><small>Alimentação</small><em>58%</em></header>
+          <b>R$ 82.134,00</b>
+          <div class="bar"><i style="--w:58%"></i></div>
+          <ul><li>Almoço<strong>R$ 41.526</strong></li><li>Coffee break<strong>R$ 40.608</strong></li></ul>
+        </div>
+        <div>
+          <header><small>Materiais, estrutura e equipe</small><em>42%</em></header>
+          <b>R$ 60.032,14</b>
+          <div class="bar"><i style="--w:42%"></i></div>
+          <ul><li>Squeeze<strong>R$ 21.000</strong></li><li>Painel de LED<strong>R$ 17.630</strong></li><li>Kit do cursista<strong>R$ 12.887</strong></li><li>Diárias<strong>R$ 8.515</strong></li></ul>
+        </div>
       </div>
       <div class="cst-ref e" style="--d:1">Referências: Diretrizes Operacionais, Administrativas e Pedagógicas da Rede Estadual 2026 (item 9.11) e Marco de Gestão Escolar do Estado da Paraíba.</div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
