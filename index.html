@@ -828,25 +828,20 @@
   .sl.on .obj-leg{opacity:1;transition:opacity 1s ease 1.6s}
 
   /* P3 · modalidades: texto e faixas das modalidades à esquerda, carrossel de fotos à direita */
-  .pr-mod .mod-esq{position:absolute;left:100px;top:84px;width:690px}
+  .pr-mod .mod-esq{position:absolute;left:100px;top:40px;bottom:40px;width:720px;display:flex;flex-direction:column;justify-content:flex-start;padding-top:24px}
   .pr-mod .d-h2{font-size:56px;margin-bottom:18px}
   .pr-mod .d-txt{font-size:21px}
-  .mfx{margin-top:30px;display:grid;gap:14px}
-  .mfx>div{display:flex;align-items:center;gap:22px;padding:16px 26px;border-radius:24px;background:var(--c);color:#fff;transform-origin:left;opacity:.6;scale:.96;transition:opacity .6s,scale .6s cubic-bezier(.22,1,.36,1),box-shadow .6s}
-  .mfx>div.ve{opacity:1;scale:1;box-shadow:0 16px 34px rgba(22,58,107,.25)}
-  .mfx img{flex:none;width:118px;height:auto;display:block}
-  .mfx b{display:block;font:800 22px 'Archivo',sans-serif}
-  .mfx span{display:block;margin-top:2px;font:500 17px/1.3 'Archivo',sans-serif;opacity:.88}
+  .mfx{flex:1;margin-top:34px;display:grid;grid-auto-rows:1fr;gap:18px}
+  .mfx>div{display:flex;align-items:center;gap:30px;padding:20px 36px;border-radius:30px;background:var(--c);color:#fff;box-shadow:0 16px 34px rgba(22,58,107,.22)}
+  .mfx img{flex:none;width:150px;height:auto;display:block}
+  .mfx b{display:block;font:800 30px/1.15 'Archivo',sans-serif}
+  .mfx span{display:block;margin-top:6px;font:500 21px/1.35 'Archivo',sans-serif;opacity:.9}
   .mfx .mda b{color:var(--mg)}
   .pcar{position:absolute;left:860px;right:112px;top:40px;bottom:40px;border-radius:40px;overflow:hidden;background:#0B1240;box-shadow:0 24px 50px rgba(22,58,107,.25)}
   .pcar-t{position:absolute;inset:0;display:flex;transition:transform 1s cubic-bezier(.65,0,.35,1)}
   .pcar-t figure{flex:none;width:100%;height:100%;margin:0;position:relative}
   .pcar-t img{width:100%;height:100%;object-fit:cover;display:block}
-  .pcar::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(8,18,60,.75));pointer-events:none}
-  .pcar-c{position:absolute;left:36px;right:36px;bottom:34px;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;color:#fff}
-  .pcar-c b{display:block;font:800 26px/1.2 'Archivo',sans-serif}
-  .pcar-c small{display:inline-block;margin-bottom:10px;padding:7px 14px;border-radius:99px;background:var(--c,#634EA0);font:800 13px 'Archivo',sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:background .6s}
-  .pcar-d{display:flex;gap:8px;padding-bottom:8px}
+    .pcar-d{position:absolute;left:0;right:0;bottom:30px;z-index:1;display:flex;justify-content:center;gap:8px;filter:drop-shadow(0 1px 4px rgba(0,0,0,.4))}
   .pcar-d i{width:10px;height:10px;border-radius:99px;background:rgba(255,255,255,.45);transition:width .5s,background .5s}
   .pcar-d i.ve{width:30px;background:#fff}
 
@@ -897,7 +892,7 @@
   .sl.pano-mov:not(.on) .e,.sl.pano-mov:not(.on) .ger-l li{opacity:1;transform:none;translate:none;transition:none}
   .pano .topo{position:absolute;left:110px;top:150px;right:auto;display:block}
   .pano .topo .d-h2{margin-bottom:0;font-size:62px}
-  .gov-ft{position:absolute;left:0;top:0;bottom:0;width:690px;margin:0;overflow:hidden}
+  .gov-ft{position:absolute;left:0;top:0;bottom:0;width:740px;margin:0;overflow:hidden}
   .gov-ft img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;transform:scale(1.08);transition:transform .3s}
   .sl.on .gov-ft img{transform:none;transition:transform 6s cubic-bezier(.2,.6,.3,1)}
   .gov-ft::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,31,71,.72),transparent 38%)}
@@ -1530,8 +1525,8 @@
         </div>
       </div>
       <div class="pcar e" style="--d:.5" aria-label="Fotos das premiações por modalidade">
-        <div class="pcar-t"><figure data-m="0" data-c="#634EA0" data-tag="Professor Nota 1000" data-txt="O professor que transforma a sala de aula"><img src="assets/premios/sh-professor.jpg" alt="Professores aplaudem de pé na cerimônia do Professor Nota 1000" style="object-position:62% 40%"></figure><figure data-m="1" data-c="#E5176D" data-tag="Escola Nota 1000" data-txt="A escola que avança junta"><img src="assets/premios/sh-escola.jpg" alt="Gestores da escola recebem o troféu no palco" style="object-position:40% 40%"></figure><figure data-m="2" data-c="#0B1E8C" data-tag="Melhores do Ano" data-txt="O estudante destaque do ano"><img src="assets/premios/sh-estudante.jpg" alt="Estudante premiado com um notebook" style="object-position:50% 30%"></figure><figure data-m="2" data-c="#0B1E8C" data-tag="Melhores do Ano" data-txt="Uma festa de toda a rede"><img src="assets/premios/sh-plateia.jpg" alt="Estudantes na plateia da cerimônia" style="object-position:50% 40%"></figure></div>
-        <div class="pcar-c"><div><small></small><b></b></div><div class="pcar-d" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        <div class="pcar-t"><figure><img src="assets/premios/pm-certificado.jpg" alt="Premiado e gerente seguram o certificado no palco" style="object-position:50% 38%"></figure><figure><img src="assets/premios/pm-plateia.jpg" alt="Representantes na plateia da cerimônia" style="object-position:50% 30%"></figure><figure><img src="assets/premios/sh-professor.jpg" alt="Professores aplaudem de pé na cerimônia do Professor Nota 1000" style="object-position:62% 40%"></figure><figure><img src="assets/premios/sh-escola.jpg" alt="Gestores da escola recebem o troféu no palco" style="object-position:40% 40%"></figure><figure><img src="assets/premios/sh-estudante.jpg" alt="Estudante premiado com um notebook" style="object-position:50% 30%"></figure><figure><img src="assets/premios/sh-plateia.jpg" alt="Estudantes na plateia da cerimônia" style="object-position:50% 40%"></figure></div>
+        <div class="pcar-d" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
       </div>
       <div class="lombada pz" aria-hidden="true"></div>
     </div>
@@ -1585,7 +1580,7 @@
   </section>
 
   <section class="sl d pr pr-gov pano pano-1" data-bloco="premios" data-pano="gov" aria-label="Governança compartilhada">
-    <figure class="gov-ft"><img src="assets/premios/g-gerentes.jpg" alt="Representantes da GEFDP e da GGEPS na cerimônia dos prêmios"><figcaption><b>GEFDP + GGEPS</b>As duas gerências, lado a lado, do edital à cerimônia.</figcaption></figure>
+    <figure class="gov-ft"><img src="assets/premios/g-gerencia.jpg" style="object-position:54% 50%" alt="Representantes da GEFDP e da GGEPS na plateia da cerimônia dos prêmios"><figcaption><b>GEFDP + GGEPS</b>As duas gerências, lado a lado, do edital à cerimônia.</figcaption></figure>
     <div class="topo"><div class="d-olho e" style="--d:.3">04 · Governança compartilhada</div><h2 class="d-h2 e" style="--d:.4">Duas gerências,<br>um mesmo processo</h2></div>
       <div class="ger-cs">
         <article class="ger-c e" style="--d:.45;--c:#634EA0"><span class="ger-foto"><img src="assets/premios/av-gefdp.jpg" alt="Tatiany Andrade"></span><div><small>GEFDP</small><h3>Gerência Executiva de Formação e Desenvolvimento dos Profissionais da Educação</h3><em>Tatiany Andrade · Gerente Executiva</em></div></article>
@@ -2180,16 +2175,12 @@
     return false;
   }
 
-  // Prêmios · modalidades: carrossel de fotos à direita; a faixa da modalidade da foto acende à esquerda.
+  // Prêmios · modalidades: carrossel de fotos à direita, em loop (as duas primeiras são fixas na ordem).
   (function () {
     var box = document.querySelector('.pr-mod'), tr = box.querySelector('.pcar-t'), fs = [].slice.call(tr.children), n = fs.length,
-      fx = [].slice.call(box.querySelectorAll('.mfx>div')), ds = [].slice.call(box.querySelectorAll('.pcar-d i')),
-      leg = box.querySelector('.pcar-c'), cur = 0, t;
+      ds = [].slice.call(box.querySelectorAll('.pcar-d i')), cur = 0, t;
     function pos() {
-      var f = fs[cur];
       tr.style.transform = 'translateX(' + (-cur * 100) + '%)';
-      leg.style.setProperty('--c', f.dataset.c); leg.querySelector('small').textContent = f.dataset.tag; leg.querySelector('b').textContent = f.dataset.txt;
-      fx.forEach(function (x, k) { x.classList.toggle('ve', k === +f.dataset.m); });
       ds.forEach(function (d, k) { d.classList.toggle('ve', k === cur); });
     }
     function gira() { clearTimeout(t); t = setTimeout(function () { if (atual !== box) return; cur = (cur + 1) % n; pos(); gira(); }, 3800); }
