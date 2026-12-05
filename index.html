@@ -664,38 +664,25 @@
   .part .pv span{display:block;margin-top:14px;font:700 28px 'Archivo',sans-serif}
   .part-n{position:absolute;left:120px;bottom:64px;z-index:2;margin:0;font:500 15px 'Archivo',sans-serif;color:rgba(255,255,255,.6)}
 
-  /* T9 · resultados: participação (foto + anel + GRE) e avaliação (média + dimensões), em slides separados */
-  .tk-part .cartao{background:var(--dc)}
-  .tk-part .foto{left:0;top:0;bottom:0;width:680px}
-  .tk-part .foto img{width:100%;height:100%;object-fit:cover;display:block}
-  .tk-part .txt{position:absolute;left:770px;right:172px;top:96px}
-  .tk-part .d-h2{font-size:60px}
-  .anel{position:relative;display:flex;align-items:center;gap:36px;margin-top:40px}
-  .anel svg{flex:none;width:210px;height:210px;transform:rotate(-90deg)}
-  .anel circle{fill:none;stroke:#D7E3F8;stroke-width:13}
-  .anel circle.v{stroke:var(--tb);stroke-linecap:round;stroke-dasharray:314.16;stroke-dashoffset:314.16;transition:stroke-dashoffset .3s}
-  .sl.on .anel circle.v{stroke-dashoffset:calc(314.16*(1 - var(--p)));transition:stroke-dashoffset 1.6s cubic-bezier(.22,1,.36,1) 1s}
-  .anel-n{position:absolute;left:0;top:0;width:210px;height:210px;display:flex;align-items:center;justify-content:center}
-  .anel-n b{font:900 56px 'Archivo',sans-serif;color:var(--dn)}
-  .anel p{margin:0;font:600 26px/1.35 'Archivo',sans-serif;color:var(--dn)}
-  .anel p b{display:block;font:900 48px 'Archivo',sans-serif;color:var(--tb)}
-  .gre-b{margin-top:56px}
-  .gb-l{font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dn)}
-  .gb{display:flex;gap:6px;height:64px;margin-top:16px}
-  .gb i{width:0;border-radius:16px;background:var(--tb);display:flex;align-items:center;padding:0 20px;overflow:hidden;transition:width .3s}
-  .gb i.s{background:var(--dy)}
-  .sl.on .gb i{width:var(--w);transition:width 1.3s cubic-bezier(.22,1,.36,1) 1.4s}
-  .gb em{font:900 22px 'Archivo',sans-serif;font-style:normal;color:#fff;white-space:nowrap}
-  .gb i.s em{color:var(--dn)}
-  .gb-n{display:flex;justify-content:space-between;margin-top:10px;font:600 18px 'Archivo',sans-serif;color:#5B6A9A}
-  .tk-ind .cartao{background:var(--dc)}
-  .tk-ind .topo{position:absolute;left:100px;top:96px;right:172px}
-  .tk-ind .d-h2{font-size:60px;white-space:nowrap}
-  .ra-m{position:absolute;left:100px;top:320px;width:420px;bottom:80px;box-sizing:border-box;border-radius:40px;background:var(--dn);color:#fff;padding:50px 44px;display:flex;flex-direction:column;justify-content:center}
-  .ra-m small{font:900 16px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dy)}
-  .ra-m b{margin-top:14px;font:900 134px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--dy)}
-  .ra-m span{margin-top:16px;font:700 24px 'Archivo',sans-serif}
-  .dims{position:absolute;left:570px;right:172px;top:320px;bottom:80px;border-radius:40px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:40px 48px}
+  /* T9 · resultados avaliativos: fotos passando à esquerda; média geral e médias por dimensão à direita */
+  .tk-aval .cartao{background:var(--dc)}
+  .tk-aval .foto{left:0;top:0;bottom:0;width:640px;background:var(--tb)}
+  .tk-aval .foto img{width:100%;height:100%;object-fit:cover;display:block}
+  .tk-aval .txt{position:absolute;left:720px;right:150px;top:84px}
+  .tk-aval .d-h2{font-size:54px;margin-bottom:0}
+  .tk-aval .ra-m{display:flex;align-items:center;gap:26px;margin-top:30px;padding:22px 34px;border-radius:30px;background:var(--dn);color:#fff}
+  .tk-aval .ra-m b{font:900 96px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--dy)}
+  .tk-aval .ra-m small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dy)}
+  .tk-aval .ra-m span{display:block;margin-top:8px;font:700 24px 'Archivo',sans-serif}
+  .tk-aval .dims{margin-top:22px;border-radius:30px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:28px 36px}
+  .tk-aval .dims ul{margin-top:42px;gap:16px}
+  .tk-aval .dims li{grid-template-columns:270px 1fr 74px;gap:16px}
+  .tk-aval .dims li span{font-size:19px}
+  .tk-aval .dims li span small{font-size:14px}
+  .tk-aval .dims li i{height:24px}
+  .tk-aval .dims li strong{font-size:30px}
+  .tk-aval .dims .meta{left:calc(270px + 16px + (100% - 270px - 74px - 32px)*.8)}
+  .tk-aval .dims .obs{margin-top:20px;font-size:15px;padding:12px 18px}
   .dims>small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dn)}
   .dims ul{list-style:none;margin:46px 0 0;padding:0;display:grid;gap:22px;position:relative}
   .dims li{display:grid;grid-template-columns:310px 1fr 90px;align-items:center;gap:20px}
@@ -1828,35 +1815,18 @@
     </div>
   </section>
 
-  <section class="sl d tk tk-part" data-bloco="talk" aria-label="Resultados de 2025: participação">
+  <section class="sl d tk tk-aval" data-bloco="talk" aria-label="Resultados avaliativos de 2025">
     <div class="cartao">
-      <div class="foto"><img src="assets/talk/f-oficina2.jpg" alt="Professores participando do workshop" style="object-position:40% 50%"></div>
+      <div class="foto d-fade">
+        <img src="assets/talk/f-oficina2.jpg" alt="Professores participando do workshop" style="object-position:40% 50%">
+        <img src="assets/talk/f-oficina.jpg" alt="Oficina com professores" style="object-position:45% 50%">
+        <img src="assets/talk/f-palestra.jpg" alt="Conversa no palco do workshop" style="object-position:60% 50%">
+      </div>
       <div class="txt">
-        <div class="d-olho e" style="--d:.3">08 · Resultados · Participação</div>
-        <h2 class="d-h2 e" style="--d:.4">Quem participou também avaliou</h2>
-        <div class="anel e" style="--d:.55">
-          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50"/><circle class="v" cx="60" cy="60" r="50" style="--p:.626"/></svg>
-          <div class="anel-n"><b>63%</b></div>
-          <p><b>67 de 107</b> participantes responderam à avaliação</p>
-        </div>
-        <div class="gre-b e" style="--d:.75">
-          <div class="gb-l">Quem avaliou, por GRE</div>
-          <div class="gb"><i style="--w:74.6%"><em>1ª GRE · 50</em></i><i class="s" style="--w:25.4%"><em>16ª · 17</em></i></div>
-          <div class="gb-n"><span>João Pessoa</span><span>Santa Rita</span></div>
-        </div>
-      </div>
-      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
-    </div>
-  </section>
-
-  <section class="sl d tk tk-ind" data-bloco="talk" aria-label="Resultados de 2025: avaliação">
-    <div class="cartao">
-      <div class="topo">
-        <div class="d-olho e" style="--d:.3">08 · Resultados · Avaliação</div>
+        <div class="d-olho e" style="--d:.3">08 · Resultados avaliativos</div>
         <h2 class="d-h2 e" style="--d:.4">Formação bem avaliada pelos professores</h2>
-      </div>
-      <div class="ra-m e" style="--d:.5"><small>Média geral</small><b>8,49</b><span>acima da meta de 8,0</span></div>
-      <div class="dims e" style="--d:.6">
+        <div class="ra-m e" style="--d:.55"><b>8,49</b><div><small>Média geral</small><span>acima da meta de 8,0</span></div></div>
+        <div class="dims e" style="--d:.7">
         <small>Média por dimensão · de 0 a 10</small>
         <ul>
           <span class="meta">Meta 8,0</span>
@@ -1866,6 +1836,7 @@
           <li class="baixa" style="--w:62.8%;--k:3"><span>Logística<small>ambiente e alimentação</small></span><i><b></b></i><strong>6,28</strong></li>
         </ul>
         <p class="obs"><b>Ponto de atenção:</b> a alimentação (3,67) puxou a logística para baixo; é a prioridade de melhoria.</p>
+      </div>
       </div>
       <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
     </div>
