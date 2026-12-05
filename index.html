@@ -429,10 +429,20 @@
   .d-per .cal-meses::after{display:none}
   .carr{position:absolute;left:820px;right:132px;top:150px;bottom:150px;border-radius:36px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,30,.45);opacity:0;translate:60px 0;transition:opacity .4s,translate .5s}
   .sl.on.passo2 .carr{opacity:1;translate:none;transition:opacity .7s ease .25s,translate 1s cubic-bezier(.22,1,.36,1) .25s}
-  .carr-t{display:flex;height:100%;animation:dcarr 20s cubic-bezier(.65,0,.35,1) infinite paused}
-  .sl.on.passo2 .carr-t{animation-play-state:running}
+  .carr-t{display:flex;height:100%;transition:transform 1.1s cubic-bezier(.65,0,.35,1)}
   .carr-t img{flex:none;width:100%;height:100%;object-fit:cover;display:block}
-  @keyframes dcarr{0%,21%{transform:none}25%,46%{transform:translateX(-100%)}50%,71%{transform:translateX(-200%)}75%,96%{transform:translateX(-300%)}100%{transform:translateX(-400%)}}
+  /* representantes: o rosto sai da foto num círculo e voa para a lista à esquerda */
+  .reps{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
+  .reps li{display:flex;align-items:center;gap:20px;opacity:.28;transition:opacity .6s ease}
+  .reps li.tem{opacity:.7}.reps li.ag{opacity:1}
+  .reps i{flex:none;width:84px;height:84px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);overflow:hidden;position:relative;transition:box-shadow .5s}
+  .reps li.ag i{box-shadow:0 0 0 4px var(--dy)}
+  .reps i img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .3s}
+  .reps li.tem i img{opacity:1}
+  .reps small{display:block;font:800 14px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dy)}
+  .reps b{display:block;margin-top:4px;font:800 28px 'Archivo',sans-serif;color:#fff;letter-spacing:-.01em}
+  .rosto-voa{position:absolute;z-index:20;border-radius:50%;overflow:hidden;box-shadow:0 0 0 4px var(--dy),0 20px 40px rgba(0,0,30,.45);pointer-events:none}
+  .rosto-voa img{width:100%;height:100%;object-fit:cover;display:block}
   .carr-tag{position:absolute;left:20px;bottom:20px;padding:9px 18px;border-radius:99px;background:rgba(14,33,127,.85);color:#fff;font:800 15px 'Archivo',sans-serif;letter-spacing:.06em}
   .cmp.so26{top:300px;right:230px;gap:16px}
   .so26 .grp>b{font-size:17px;white-space:nowrap}
@@ -1036,8 +1046,12 @@
           </div>
           <div class="fase f2">
             <small>Força política estadual</small>
-            <p class="d-txt">Secretários e autoridades do Estado presentes no evento, dando peso institucional à formação.</p>
-            <div class="pills"><span>Secretaria de Estado da Educação</span><span>Governo da Paraíba</span><span class="add">+ a incluir</span></div>
+            <p class="d-txt">Autoridades do Estado presentes no evento, dando peso institucional à formação.</p>
+            <ul class="reps">
+              <li><i><img src="assets/diretores/r-lucas.jpg" alt=""></i><span><small>Vice-governador da Paraíba</small><b>Lucas Ribeiro</b></span></li>
+              <li><i><img src="assets/diretores/r-wilson.jpg" alt=""></i><span><small>Secretário de Estado da Educação · 2025</small><b>Wilson Filho</b></span></li>
+              <li><i><img src="assets/diretores/r-edilson.jpg" alt=""></i><span><small>Secretário Executivo de Gestão Pedagógica</small><b>José Edilson de Amorim</b></span></li>
+            </ul>
           </div>
         </div>
         <div class="passos e" style="--d:.7" aria-hidden="true"><i></i><i></i></div>
@@ -1053,7 +1067,7 @@
         <figure data-g="GEDPE"><img src="assets/diretores/f-gedpe.jpg" alt="Representante da GEDPE na formação" style="object-position:40% 40%"><figcaption>GEDPE</figcaption></figure>
       </div>
       <div class="carr" aria-hidden="true">
-        <div class="carr-t"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"><img src="assets/diretores/f-autoridades2.jpg" alt="" style="object-position:50% 35%"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%"><img src="assets/diretores/f-img9759.jpg" alt="" style="object-position:45% 50%"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"></div>
+        <div class="carr-t"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%" data-rosto="820 400 330"><img src="assets/diretores/f-autoridades2.jpg" alt="" style="object-position:50% 35%" data-rosto="583 290 140"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%" data-rosto="395 310 260"><img src="assets/diretores/f-img9759.jpg" alt="" style="object-position:45% 50%"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"></div>
         <span class="carr-tag">Autoridades estaduais na formação</span>
       </div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
@@ -1551,6 +1565,44 @@
   // Diretores · governança: primeiro as gerências parceiras, depois a força política estadual.
   var dGov = document.querySelector('.d-gov'), voltando = false;
   dGov.addEventListener('entra', function () { dGov.classList.toggle('passo2', voltando); });
+  // Força política: as fotos passam; em cada uma, o rosto da autoridade é recortado num círculo e voa para a lista.
+  (function () {
+    var carr = dGov.querySelector('.carr'), tr = carr.querySelector('.carr-t'), imgs = [].slice.call(tr.children), n = imgs.length - 1,
+      lis = [].slice.call(dGov.querySelectorAll('.reps li')), cart = dGov.querySelector('.cartao'), i = 0, t, ativo = false;
+    function ir(k, seco) {
+      i = k; tr.style.transition = seco ? 'none' : ''; tr.style.transform = 'translateX(' + (-k * 100) + '%)'; if (seco) tr.offsetWidth;
+    }
+    function marca(k) { lis.forEach(function (l, j) { l.classList.toggle('ag', j === k); }); }
+    function voa(k) {
+      var img = imgs[k], li = lis[k]; if (!img || !li || !img.dataset.rosto) return marca(-1);
+      var r = img.dataset.rosto.split(' ').map(Number), cw = carr.offsetWidth, ch = carr.offsetHeight,
+        nw = img.naturalWidth, nh = img.naturalHeight; if (!nw) return;
+      var esc = Math.max(cw / nw, ch / nh), op = getComputedStyle(img).objectPosition.split(' ').map(parseFloat),
+        ox = (cw - nw * esc) * op[0] / 100, oy = (ch - nh * esc) * op[1] / 100, d = r[2] * esc;
+      var de = { left: carr.offsetLeft + ox + r[0] * esc - d / 2 + 'px', top: carr.offsetTop + oy + r[1] * esc - d / 2 + 'px', width: d + 'px', height: d + 'px' };
+      var alvo = li.querySelector('i'), ac = alvo.getBoundingClientRect(), cc = cart.getBoundingClientRect(), s = cc.width / cart.offsetWidth;
+      var ate = { left: (ac.left - cc.left) / s + 'px', top: (ac.top - cc.top) / s + 'px', width: ac.width / s + 'px', height: ac.height / s + 'px' };
+      var c = document.createElement('div'); c.className = 'rosto-voa'; c.innerHTML = '<img src="' + alvo.querySelector('img').src + '" alt="">';
+      Object.assign(c.style, de); cart.appendChild(c);
+      c.animate([Object.assign({ opacity: 0, transform: 'scale(.6)' }, de), Object.assign({ opacity: 1, transform: 'scale(1.08)', offset: .25 }, de), Object.assign({ opacity: 1, transform: 'scale(1)' }, ate)],
+        { duration: 1500, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'both' }).onfinish = function () { li.classList.add('tem'); marca(k); c.remove(); };
+    }
+    function para() { clearTimeout(t); ativo = false; ir(0, true); lis.forEach(function (l) { l.classList.remove('tem', 'ag'); }); cart.querySelectorAll('.rosto-voa').forEach(function (c) { c.remove(); }); }
+    function passa() {
+      t = setTimeout(function () {
+        if (!ativo) return;
+        if (i + 1 >= n) { ir(n); setTimeout(function () { if (ativo) { ir(0, true); lis.forEach(function (l) { l.classList.remove('tem', 'ag'); }); voa(0); } }, 1150); }
+        else { ir(i + 1); setTimeout(function () { if (ativo) voa(i); }, 1100); }
+        passa();
+      }, 5200);
+    }
+    function confere() {
+      var deve = atual === dGov && dGov.classList.contains('passo2');
+      if (deve && !ativo) { para(); ativo = true; setTimeout(function () { if (ativo) voa(0); }, 1300); passa(); }
+      else if (!deve && ativo) para();
+    }
+    new MutationObserver(confere).observe(dGov, { attributes: true, attributeFilter: ['class'] });
+  })();
   // Gerências parceiras: as fotos passam em loop; a gerência da foto grande acende na lista ao lado.
   (function () {
     var fs = [].slice.call(dGov.querySelectorAll('.retratos figure')), n = fs.length, cur = 0, t,
