@@ -21,7 +21,7 @@ Roteiro do bloco (13 slides, foco em 2025; identidade do workshop: azul, ciano e
 2. **Público-alvo** (foto em tela cheia, sem a lateral; logo grande no card): professores de inglês; em 2025, 1ª GRE (João Pessoa) e 16ª GRE (Santa Rita), 107 credenciados
 3. **Objetivo:** texto com destaques em azul e a foto da gerente
 4. **Planejamento · pedagógico e logístico** (tela cheia, sem cards): as duas frentes lado a lado; à direita, metade do mapa da Paraíba
-4b. **Planejamento · onde e como** (continua o anterior: a passagem empurra para o lado e o mapa segue): pino em João Pessoa, local discreto (Sesc Centro, edição 2026), lista do dia com horários e ícones, oficinas em destaque e álbum de fotos do painel de oficinas
+4b. **Planejamento · onde e como** (continua o anterior: a passagem empurra para o lado e o mapa segue): pino em João Pessoa, local discreto (Sesc Centro, edição 2026), lista do dia com horários e ícones, oficinas em destaque e uma foto vertical das oficinas passando em loop
 5. **Como acontece:** ícones de plateia, oficinas, tecnologia e IA e troca; fotos em pé, estilo shorts, passando
 6. **Materiais produzidos** (fundo branco): camiseta, ecobag, bloco, pasta e squeeze no lugar alto; crachá com cordão aguardando imagem
 7. **Quando acontece:** julho no calendário; 10/07/2025, um dia e 8 horas (em 2026: 8 de julho); foto do palco ("Conversa sobre a importância do tema")
