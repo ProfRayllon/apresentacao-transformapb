@@ -494,6 +494,244 @@
   .d-tagc .d-lista li{background:rgba(255,255,255,.12);box-shadow:none;color:#fff;font-size:21px;padding:18px 22px}
   .d-tagc .ano27{font:900 120px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--dy);margin:4px 0 18px}
 
+
+  /* ===== Bloco · Talk & Learn (identidade do workshop: azul, ciano e amarelo; balões de conversa) ===== */
+  .tk{--dn:#0A2C8C;--dy:#FDD05F;--dc:#EAF3FF;--ds:#1E5BEA;--dk:#009EFA;--tb:#286CF7;--ta:#F8B419;background:#0B49E6}
+  .tk::before{content:'';position:absolute;inset:0;background:radial-gradient(1100px 700px at 12% 0%,rgba(0,158,250,.45),transparent 60%),radial-gradient(900px 600px at 100% 100%,rgba(40,108,247,.6),transparent 60%);pointer-events:none}
+  .lombada.tl{background:var(--tb)}
+  .lombada.tl img{width:118px;top:120px;opacity:1}
+  .tk .d-tagc{background:rgba(10,44,140,.7)}
+  .tk .d-tagc .simb{height:74px}
+  .tk .d-h2{font-family:'Archivo',sans-serif}
+  /* tela cheia: a foto ocupa o slide inteiro; a lateral fica na borda da tela */
+  .tk-cheia{position:absolute;inset:0;overflow:hidden}
+  .tk-cheia>.foto{inset:0}
+  .tk-cheia>.lombada{width:84px}
+  .tk-cheia>.lombada img{width:136px;top:130px}
+
+  /* T1 · abertura: o balão chega ao centro e se acomoda; o "Talk Talk Talk" entra embaixo */
+  .tk-abre .d-logo{left:660px;top:300px;width:600px;height:483px;object-fit:contain}
+  .tk-abre.on.assentado .d-logo{transform:translate(-560px,-262px) scale(.5)}
+  .tk-abre .d-letter{left:205px;top:470px;width:400px}
+  .tk-abre .d-card{display:flex;flex-direction:column;justify-content:center;padding-top:0}
+  .tk-abre .d-card .marca{height:130px;align-self:flex-start}
+  .tk-abre .d-card .d-olho{margin-top:44px}
+  .tk-abre .d-card .lead{font-size:36px}
+  .tk-abre .d-card .d-txt{font-size:24px}
+  .tk-abre .d-card .lombada{width:46px}
+  .tk-abre .d-card .lombada img{width:84px;top:100px}
+
+  /* T3 · objetivo */
+  .tk-obj .d-obj-p{font-size:32px}
+  .tk-obj .foto{background:var(--tb)}
+
+  /* T4 · planejamento como uma conversa: pedagógico à esquerda, logístico à direita */
+  .tk-plan .cartao{background:var(--dc)}
+  .tk-plan .esq{position:absolute;left:0;top:0;bottom:0;width:640px;padding:96px 40px 0 100px}
+  .tk-plan .d-h2{font-size:60px}
+  .quem{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+  .quem span{display:flex;align-items:center;gap:14px;font:800 20px 'Archivo',sans-serif;color:var(--dn)}
+  .quem i{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 16px 'Archivo',sans-serif;font-style:normal}
+  .quem .qp i{background:var(--tb);color:#fff}.quem .ql i{background:var(--dy);color:var(--dn)}
+  .chat{position:absolute;left:640px;right:132px;top:56px;bottom:56px;border-radius:44px;background:#fff;box-shadow:0 30px 60px rgba(10,44,140,.12);padding:36px 40px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+  .chat-t{display:flex;align-items:center;gap:14px;padding-bottom:16px;border-bottom:2px solid #EEF2FB;margin-bottom:6px}
+  .chat-t img{height:46px}
+  .chat-t b{display:block;font:800 19px 'Archivo',sans-serif;color:var(--dn)}
+  .chat-t small{display:block;font:600 14px 'Archivo',sans-serif;color:#22A45D}
+  .msg{max-width:74%;display:flex;flex-direction:column;gap:4px;opacity:0;translate:0 18px;transition:opacity .3s,translate .3s}
+  .msg b{padding:16px 22px;border-radius:24px;font:700 21px/1.3 'Archivo',sans-serif}
+  .msg small{font:800 12px 'Archivo',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#7D8BB8;padding:0 10px}
+  .msg.p{align-self:flex-start}.msg.p b{background:var(--tb);color:#fff;border-bottom-left-radius:6px}
+  .msg.l{align-self:flex-end;align-items:flex-end}.msg.l b{background:var(--dy);color:var(--dn);border-bottom-right-radius:6px}
+  .sl.on .msg{opacity:1;translate:none;transition:opacity .5s ease calc(var(--k)*.55s + .9s),translate .7s cubic-bezier(.34,1.4,.64,1) calc(var(--k)*.55s + .9s)}
+  .digita{align-self:flex-end;display:flex;gap:6px;padding:16px 20px;border-radius:24px;background:#F1F4FB;opacity:0}
+  .digita i{width:9px;height:9px;border-radius:50%;background:#9AA6CC;animation:tkdig 1.2s ease-in-out infinite}
+  .digita i:nth-child(2){animation-delay:.15s}.digita i:nth-child(3){animation-delay:.3s}
+  .sl.on .digita{opacity:1;transition:opacity .5s ease 4.6s}
+  @keyframes tkdig{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-6px);opacity:1}}
+
+  /* T5 · como acontece: stories/reels — um celular no centro passando as fotos, dois de lado */
+  .tk-met .cartao{background:var(--ds)}
+  .tk-met .esq{position:absolute;left:0;top:0;bottom:0;width:640px;padding:96px 40px 0 100px}
+  .tk-met .d-olho{color:var(--dy)}
+  .tk-met .d-h2{color:#fff}
+  .tk-met .pontos li{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2)}
+  .cels{position:absolute;left:640px;right:72px;top:0;bottom:0}
+  .cel{position:absolute;border-radius:44px;background:#0B0F1E;padding:10px;box-shadow:0 40px 80px rgba(0,10,60,.45)}
+  .cel>div{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#111}
+  .cel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .cel.m{left:300px;top:80px;width:380px;height:700px;z-index:2}
+  .cel.a{left:40px;top:150px;width:290px;height:540px;rotate:-6deg;opacity:.92}
+  .cel.b{left:650px;top:150px;width:290px;height:540px;rotate:6deg;opacity:.92}
+  .sl.on .cel.a{animation:tkboia 6s ease-in-out infinite}
+  .sl.on .cel.b{animation:tkboia 6s ease-in-out 3s infinite}
+  @keyframes tkboia{50%{translate:0 -14px}}
+  .cel .sto{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+  .cel .sto.ve{opacity:1}
+  .cel .sto img{transform:scale(1.08);transition:transform 4.2s linear}
+  .cel .sto.ve img{transform:scale(1)}
+  .barras{position:absolute;left:16px;right:16px;top:16px;display:flex;gap:6px;z-index:3}
+  .barras i{flex:1;height:4px;border-radius:9px;background:rgba(255,255,255,.4);overflow:hidden}
+  .barras i b{display:block;height:100%;width:0;background:#fff}
+  .cel-top{position:absolute;left:16px;right:16px;top:32px;display:flex;align-items:center;gap:10px;z-index:3;color:#fff}
+  .cel-top span{width:38px;height:38px;border-radius:50%;background:var(--dy);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+  .cel-top span img{position:static;width:30px;height:auto}
+  .cel-top b{font:800 15px 'Archivo',sans-serif;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .cel-top small{font:600 13px 'Archivo',sans-serif;opacity:.85;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .cel-leg{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:80px 22px 26px;background:linear-gradient(transparent,rgba(0,10,50,.85));color:#fff;font:800 24px/1.2 'Archivo',sans-serif}
+  .cel-leg small{display:block;margin-bottom:6px;font:800 12px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dy)}
+  .cel.a .cel-leg,.cel.b .cel-leg{font-size:18px;padding:60px 18px 20px}
+  .cel-ac{position:absolute;right:14px;bottom:110px;z-index:3;display:flex;flex-direction:column;gap:18px}
+  .cel-ac svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round;filter:drop-shadow(0 1px 4px rgba(0,0,0,.5))}
+  .cel-ac svg:first-child{fill:#FF3B5C;stroke:#FF3B5C}
+  .reel{position:absolute;right:14px;top:30px;z-index:3;font:800 12px 'Archivo',sans-serif;letter-spacing:.14em;color:#fff;background:rgba(0,0,0,.35);padding:5px 10px;border-radius:99px}
+
+  /* T6 · materiais: fundo azul da marca, peças em mosaico */
+  .tk-mat .cartao{background:var(--ds)}
+  .tk-mat .topo{position:absolute;left:100px;top:96px}
+  .tk-mat .d-olho{color:var(--dy)}
+  .tk-mat .d-h2{color:#fff;margin:14px 0 0}
+  .tk-mat .bento{grid-template-columns:1.25fr 1fr 1fr .8fr}
+  .tk-mat .bento figure{background:#1146D8}
+  .tk-mat .bento .g4 img{object-fit:contain;background:#2F63E9}
+  .tk-mat .bento figcaption{background:rgba(10,44,140,.85)}
+
+  /* T7 · quando acontece: julho no calendário e o dia de workshop em linha do tempo */
+  .tk-quando .cartao{background:var(--dc)}
+  .tk-quando .topo{position:absolute;left:100px;top:96px;right:172px}
+  .tk-quando .cal-meses{position:absolute;left:100px;right:172px;top:300px;height:64px;border-radius:99px;background:#fff;box-shadow:0 10px 26px rgba(10,44,140,.08)}
+  .tk-quando .mes{font-size:16px}
+  .tk-quando .cal-meses::after{display:none}
+  .tk-quando .mes.p::before{background:var(--tb)}
+  .tk-quando .mes.p{color:#fff}
+  .dia{position:absolute;left:100px;right:172px;top:430px;bottom:70px;display:grid;grid-template-columns:400px 1fr;gap:28px}
+  .dia-c{border-radius:40px;background:var(--tb);color:#fff;padding:40px 40px 0;position:relative;overflow:hidden}
+  .dia-c small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dy)}
+  .dia-c b{display:block;margin-top:14px;font:900 130px/.9 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em}
+  .dia-c b span{display:block;font-size:40px;letter-spacing:0;margin-top:8px}
+  .dia-c p{margin:22px 0 0;font:600 20px/1.4 'Archivo',sans-serif;color:rgba(255,255,255,.88)}
+  .dia-c .bal-d{position:absolute;right:-40px;bottom:-50px;width:220px;opacity:.16}
+  .linha{border-radius:40px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:36px 44px 0;position:relative}
+  .linha>small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dn)}
+  .linha ol{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+  .linha ol::before{content:'';position:absolute;left:26px;right:26px;top:25px;height:4px;border-radius:9px;background:#E3EAF8}
+  .linha ol::after{content:'';position:absolute;left:26px;right:26px;top:25px;height:4px;border-radius:9px;background:var(--tb);transform-origin:left;transform:scaleX(0);transition:transform .3s}
+  .sl.on .linha ol::after{transform:none;transition:transform 2.4s cubic-bezier(.65,0,.35,1) 1.2s}
+  .linha li{position:relative;padding-right:14px}
+  .linha li i{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px var(--tb);font:900 14px 'Archivo',sans-serif;font-style:normal;color:var(--dn);position:relative;z-index:1}
+  .linha li.alm i{box-shadow:inset 0 0 0 4px var(--ta)}
+  .linha li b{display:block;margin-top:18px;font:800 22px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .linha li span{display:block;margin-top:6px;font:500 17px/1.35 'Archivo',sans-serif;color:#4A5A9A}
+  .linha .nota{position:absolute;left:44px;right:44px;bottom:30px;display:flex;gap:16px}
+  .linha .nota span{padding:10px 18px;border-radius:99px;background:var(--dc);font:700 16px 'Archivo',sans-serif;color:var(--dn)}
+  .linha .nota span b{color:var(--tb)}
+
+  /* T8 · o evento em tela cheia, com o card do reel */
+  .tk-ev .tk-cheia::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,24,90,.92) 0%,rgba(6,24,90,.7) 38%,rgba(6,24,90,.05) 70%);pointer-events:none}
+  .ev-t{position:absolute;left:120px;top:140px;width:760px;z-index:2;color:#fff}
+  .ev-t .d-olho{color:var(--dy)}
+  .ev-t .d-h2{color:#fff;font-size:72px}
+  .ev-t .d-txt{color:rgba(255,255,255,.9);font-size:24px}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .chips span{padding:14px 22px;border-radius:99px;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.28);font:800 20px 'Archivo',sans-serif;color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .chips span b{color:var(--dy)}
+  .ev-strip{position:absolute;left:120px;bottom:90px;z-index:2;display:flex;gap:16px}
+  .ev-strip img{width:220px;height:150px;object-fit:cover;border-radius:20px;border:4px solid #fff;box-shadow:0 20px 40px rgba(0,0,30,.4)}
+  .ev-strip img:nth-child(1){rotate:-3deg}.ev-strip img:nth-child(2){rotate:2deg;translate:0 -10px}.ev-strip img:nth-child(3){rotate:-1deg}
+  .rc{position:absolute;right:200px;bottom:90px;z-index:2;width:420px;border-radius:32px;background:#fff;box-shadow:0 40px 80px rgba(0,0,40,.45);overflow:hidden}
+  .rc-h{display:flex;align-items:center;gap:12px;padding:18px 22px}
+  .rc-h span{width:40px;height:40px;border-radius:50%;background:var(--tb);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ta)}
+  .rc-h span img{width:30px}
+  .rc-h b{display:block;font:800 16px 'Archivo',sans-serif;color:#111}
+  .rc-h small{display:block;font:500 13px 'Archivo',sans-serif;color:#6b7280}
+  .rc-h em{margin-left:auto;font:800 12px 'Archivo',sans-serif;font-style:normal;letter-spacing:.14em;color:#fff;background:linear-gradient(135deg,#F58529,#DD2A7B,#8134AF);padding:6px 10px;border-radius:99px}
+  .rc-n{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#EEF1F7;border-top:1px solid #EEF1F7}
+  .rc-n div{background:#fff;padding:18px 22px}
+  .rc-n b{display:block;font:900 38px/1 'Archivo',sans-serif;color:var(--dn);letter-spacing:-.01em}
+  .rc-n small{display:block;margin-top:6px;font:600 14px 'Archivo',sans-serif;color:#5B6690}
+  .rc-f{padding:14px 22px;font:600 14px 'Archivo',sans-serif;color:#5B6690;background:#F7F9FD}
+  .rc-f b{color:var(--tb)}
+
+  /* T9 · indicadores de 2025: números grandes e barras com a meta */
+  .tk-ind .cartao{background:var(--dc)}
+  .tk-ind .topo{position:absolute;left:100px;top:84px;right:172px}
+  .kpis{position:absolute;left:100px;top:300px;width:470px;display:grid;gap:18px}
+  .kpi{border-radius:32px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:26px 32px;display:flex;align-items:baseline;gap:18px}
+  .kpi b{font:900 76px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--tb);letter-spacing:-.02em}
+  .kpi span{font:700 20px/1.25 'Archivo',sans-serif;color:var(--dn)}
+  .kpi span small{display:block;font:600 15px 'Archivo',sans-serif;color:#5B6690;margin-top:4px}
+  .kpi.g{background:var(--dn)}.kpi.g b{color:var(--dy)}.kpi.g span{color:#fff}.kpi.g span small{color:rgba(255,255,255,.7)}
+  .dims{position:absolute;left:620px;right:172px;top:300px;bottom:70px;border-radius:40px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:38px 48px}
+  .dims>small{display:block;font:900 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--dn)}
+  .dims ul{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:20px;position:relative}
+  .dims li{display:grid;grid-template-columns:310px 1fr 90px;align-items:center;gap:20px}
+  .dims li span{font:800 20px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .dims li span small{display:block;font:500 15px 'Archivo',sans-serif;color:#5B6690;margin-top:3px}
+  .dims li i{position:relative;height:30px;border-radius:99px;background:#EEF2FB}
+  .dims li i b{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:99px;background:var(--tb);transition:width .3s}
+  .sl.on .dims li i b{width:var(--w);transition:width 1.4s cubic-bezier(.22,1,.36,1) calc(var(--k)*.12s + 1s)}
+  .dims li.baixa i b{background:var(--ta)}
+  .dims li strong{font:900 32px 'Archivo',sans-serif;color:var(--dn);text-align:right;font-variant-numeric:tabular-nums}
+  .dims li i::after{content:'';position:absolute;left:80%;top:-10px;bottom:-10px;border-left:3px dashed var(--dn);opacity:.55}
+  .dims .meta{position:absolute;left:calc(310px + 20px + (100% - 310px - 90px - 40px)*.8);top:-30px;transform:translateX(-50%);font:900 13px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dn);white-space:nowrap}
+  .dims .obs{position:absolute;left:48px;right:48px;bottom:30px;padding:16px 22px;border-radius:20px;background:#FFF6DD;font:600 17px/1.4 'Archivo',sans-serif;color:#6B4E00}
+  .dims .obs b{font-weight:900}
+
+  /* T10 · comentários: nota em estrelas e balões com o que os professores disseram */
+  .tk-com .cartao{background:var(--ds)}
+  .nota-c{position:absolute;left:100px;top:96px;width:520px;color:#fff}
+  .nota-c .d-olho{color:var(--dy)}
+  .nota-c .d-h2{color:#fff;font-size:50px}
+  .nota-c .big{display:flex;align-items:center;gap:22px;margin-top:6px}
+  .nota-c .big b{font:900 120px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:var(--dy)}
+  .nota-c .estrelas{color:var(--dy);font-size:46px}
+  .nota-c .big small{display:block;font:600 17px 'Archivo',sans-serif;color:rgba(255,255,255,.8);margin-top:8px;letter-spacing:0}
+  .dist{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:10px}
+  .dist li{display:grid;grid-template-columns:70px 1fr 54px;align-items:center;gap:14px;font:800 17px 'Archivo',sans-serif;color:#fff}
+  .dist li i{height:14px;border-radius:99px;background:rgba(255,255,255,.15);overflow:hidden}
+  .dist li i b{display:block;height:100%;width:0;border-radius:99px;background:var(--dy);transition:width .3s}
+  .sl.on .dist li i b{width:var(--w);transition:width 1.2s cubic-bezier(.22,1,.36,1) calc(var(--k)*.1s + 1.2s)}
+  .dist li strong{text-align:right;font-variant-numeric:tabular-nums}
+  .nota-c .dest{margin-top:26px;padding:18px 22px;border-radius:22px;background:rgba(255,255,255,.12);font:600 19px/1.4 'Archivo',sans-serif}
+  .nota-c .dest b{color:var(--dy);font-weight:900}
+  .baloes{position:absolute;left:680px;right:72px;top:0;bottom:0;display:flex;gap:22px;padding:0 50px 0 10px;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+  .bl-col{flex:1;overflow:hidden}
+  .bl-tr{display:flex;flex-direction:column;gap:26px;animation:dsobe 60s linear infinite paused}
+  .bl-col.c1 .bl-tr{animation-name:ddesce;animation-duration:68s}
+  .sl.on .bl-tr{animation-play-state:running}
+  .bq{position:relative;margin:0;padding:26px 28px 22px;border-radius:30px;background:#fff;box-shadow:0 20px 40px rgba(0,10,60,.3)}
+  .bq::after{content:'';position:absolute;left:34px;bottom:-14px;border:14px solid transparent;border-top-color:#fff;border-bottom:0;border-left-width:0}
+  .bl-col.c1 .bq{background:var(--dy)}.bl-col.c1 .bq::after{border-top-color:var(--dy);left:auto;right:34px;border-left-width:14px;border-right-width:0}
+  .bq p{margin:0;font:700 22px/1.4 'Archivo',sans-serif;color:var(--dn)}
+  .bq small{display:flex;align-items:center;gap:8px;margin-top:14px;font:800 13px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6690}
+  .bq small::before{content:'';width:22px;height:3px;border-radius:9px;background:var(--ta)}
+  .bl-col.c1 .bq small{color:#6B4E00}.bl-col.c1 .bq small::before{background:var(--tb)}
+
+  /* T11 · investimento */
+  .tk-inv .cartao{background:var(--dc)}
+  .tk-inv .topo-c{position:absolute;left:100px;top:84px;right:172px}
+  .tk-inv .topo-c .d-txt{margin-top:10px}
+  .tk-inv .inv-h{background:var(--tb)}
+  .tk-inv .inv-h>b span{color:var(--dy)}
+  .tk-inv .inv-h .dias .tot{background:var(--dy)}
+  .tk-inv .inv-h .dias .po b{font-size:24px}
+  .tk-inv .inv-h .dias .po span{font-size:16px}
+  .itl{position:absolute;left:1000px;right:172px;top:290px;bottom:70px;border-radius:40px;background:#fff;box-shadow:0 18px 40px rgba(10,44,140,.08);padding:34px 40px}
+  .itl>small{display:block;font:900 14px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dn)}
+  .itl ul{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:20px}
+  .itl li{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:baseline}
+  .itl li span{font:700 19px 'Archivo',sans-serif;color:var(--dn)}
+  .itl li strong{font:800 19px 'Archivo',sans-serif;color:var(--dn);font-variant-numeric:tabular-nums}
+  .itl li i{grid-column:1/-1;height:10px;border-radius:99px;background:#EEF2FB;overflow:hidden}
+  .itl li i b{display:block;height:100%;width:0;border-radius:99px;background:var(--tb);transition:width .3s}
+  .itl li.ali i b{background:var(--ta)}
+  .sl.on .itl li i b{width:var(--w);transition:width 1.2s cubic-bezier(.22,1,.36,1) calc(var(--k)*.1s + 1s)}
+
+  /* T12 · perspectivas 2027 */
+  .tk .ano27{font:900 120px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--dy);margin:4px 0 18px}
+  .tk .d-tagc .d-lista{gap:14px;margin-top:4px}
+  .tk .d-tagc .d-lista li{background:rgba(255,255,255,.12);box-shadow:none;color:#fff;font-size:21px;padding:18px 22px}
+
   /* ===== Bloco · Programas de Premiação (identidade do Nota 1000: azul-marinho, rosa e os anéis coloridos) ===== */
   .pr{--dn:#163A6B;--dy:#E3E41A;--dc:#F3F5FB;--ds:#14295A;--dk:#E5176D;--pc:#69C9E0;--pp:#634EA0;--po:#EF4B2A;--mb:#0B1E8C;--mg:#E8B84A;background:#0E1F47}
   .lombada.pz{background:linear-gradient(#634EA0 0 20%,#69C9E0 20% 40%,#E3E41A 40% 60%,#E5176D 60% 80%,#EF4B2A 80%)}
@@ -1409,6 +1647,237 @@
     </div>
   </section>
 
+
+  <!-- ===================== Bloco · Talk & Learn (workshop de Língua Inglesa) ===================== -->
+  <!-- Entra pela logo do Talk & Learn (faixa da capa ou slide 5); ao final, → volta ao slide 5 com a frente de Formação aberta. -->
+  <section class="sl d tk d-abre tk-abre" data-bloco="talk" aria-label="Talk &amp; Learn · Workshop de Língua Inglesa">
+    <img class="d-logo" src="assets/talk/logo-balao.png" alt="Talk &amp; Learn · English Workshop">
+    <img class="d-letter" src="assets/talk/talk-talk.png" alt="Talk, talk, talk. Who's there? Learn">
+    <div class="d-card">
+      <img class="marca" src="assets/talk/logo-balao-azul.png" alt="">
+      <div class="d-olho">Workshop de Língua Inglesa</div>
+      <p class="lead">Formação continuada para os professores de inglês da rede estadual.</p>
+      <p class="d-txt">O <b>Talk &amp; Learn</b> é um workshop de formação continuada voltado aos professores de Língua Inglesa da Rede Estadual da Paraíba, com o objetivo de fortalecer as práticas pedagógicas e ampliar as possibilidades de ensino e aprendizagem do idioma. A iniciativa promove o aprimoramento profissional por meio de atividades que estimulam o uso de <b>metodologias ativas</b>, a reflexão sobre a prática docente e a renovação das estratégias de ensino, contribuindo para uma educação linguística mais dinâmica e significativa.</p>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk" data-bloco="talk" aria-label="Público-alvo">
+    <div class="tk-cheia">
+      <div class="foto"><img src="assets/talk/f-capa.jpg" alt="Professores de inglês lotam o auditório do Talk &amp; Learn" style="object-position:50% 45%"></div>
+      <div class="d-tagc e" style="--d:.5;top:110px;bottom:110px;left:110px;width:600px">
+        <img class="simb" src="assets/talk/logo-amarelo.png" alt="">
+        <div class="d-olho">01 · Público-alvo</div>
+        <h2 class="d-h2">Professores de Língua Inglesa da rede estadual</h2>
+        <p class="d-txt">Em 2025, a edição reuniu os professores da <b>1ª GRE (João Pessoa)</b> e da <b>16ª GRE (Santa Rita)</b>: 107 credenciados num dia inteiro de formação.</p>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk d-obj tk-obj" data-bloco="talk" aria-label="Objetivo">
+    <div class="cartao">
+      <div class="texto">
+        <div class="d-olho e" style="--d:.3">02 · Objetivo</div>
+        <h2 class="d-h2 e" style="--d:.4">Falar, praticar e levar para a sala de aula</h2>
+        <p class="d-obj-p e" style="--d:.55">Fortalecer as <mark>práticas pedagógicas</mark> dos professores de inglês, com <mark>metodologias ativas</mark>, <mark>reflexão sobre a prática</mark> e a <mark>renovação das estratégias</mark> de ensino do idioma.</p>
+      </div>
+      <div class="foto d-fade">
+        <img src="assets/talk/f-palestra.jpg" alt="Conversa no palco do Talk &amp; Learn" style="object-position:50% 40%">
+        <img src="assets/talk/f-oficina2.jpg" alt="Professores participando de oficina">
+        <img src="assets/talk/f-gerente.jpg" alt="Fala na abertura do workshop" style="object-position:50% 35%">
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-plan" data-bloco="talk" aria-label="Planejamento">
+    <div class="cartao">
+      <div class="esq">
+        <div class="d-olho e" style="--d:.3">03 · Planejamento</div>
+        <h2 class="d-h2 e" style="--d:.4">Como o workshop é planejado</h2>
+        <p class="d-txt e" style="--d:.5">Duas frentes conversando o tempo todo: o conteúdo e a operação do evento.</p>
+        <div class="quem e" style="--d:.6"><span class="qp"><i>PED</i>Pedagógico</span><span class="ql"><i>LOG</i>Logístico</span></div>
+      </div>
+      <div class="chat e" style="--d:.45">
+        <div class="chat-t"><img src="assets/talk/logo-balao-azul.png" alt=""><div><b>Equipe Talk &amp; Learn · GEFDP</b><small>● planejando a edição</small></div></div>
+        <div class="msg p" style="--k:0"><small>Pedagógico</small><b>Definir o tema central e a programação</b></div>
+        <div class="msg p" style="--k:1"><small>Pedagógico</small><b>Convidar formadores da rede e de universidades</b></div>
+        <div class="msg l" style="--k:2"><small>Logístico</small><b>Ofícios às GREs e convocação dos professores</b></div>
+        <div class="msg l" style="--k:3"><small>Logístico</small><b>Local, equipamentos, coffee break e almoço</b></div>
+        <div class="msg p" style="--k:4"><small>Pedagógico</small><b>Materiais com a identidade do workshop</b></div>
+        <div class="msg l" style="--k:5"><small>Logístico</small><b>Credenciamento no dia e avaliação depois</b></div>
+        <div class="digita" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-met" data-bloco="talk" aria-label="Como a formação acontece">
+    <div class="cartao">
+      <div class="esq">
+        <div class="d-olho e" style="--d:.3">04 · Como acontece</div>
+        <h2 class="d-h2 e" style="--d:.4">Um dia de conversa e prática</h2>
+        <ul class="pontos">
+          <li class="e" style="--d:.55">Palestras em formato de conversa</li>
+          <li class="e" style="--d:.65">Oficinas mão na massa</li>
+          <li class="e" style="--d:.75">Tecnologia e IA no ensino</li>
+          <li class="e" style="--d:.85">Troca entre professores</li>
+        </ul>
+      </div>
+      <div class="cels">
+        <div class="cel a" aria-hidden="true"><div><div class="sto ve"><img src="assets/talk/f-palco.jpg" alt="" style="object-position:72% 50%"><div class="cel-leg"><small>Palco</small>Talk show com formadores</div></div><div class="cel-top"><span><img src="assets/talk/logo-balao-azul.png" alt=""></span><div><b>talk.and.learn</b><br><small>English Workshop · 2025</small></div></div><span class="reel">REELS</span><div class="cel-ac" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div></div></div>
+        <div class="cel m" aria-hidden="true"><div><div class="sto ve"><img src="assets/talk/f-oficina.jpg" alt="" style="object-position:45% 50%"><div class="cel-leg"><small>Oficinas</small>Mão na massa com novas estratégias</div></div><div class="sto"><img src="assets/talk/f-palestra.jpg" alt="" style="object-position:60% 50%"><div class="cel-leg"><small>Palestras</small>Conversas no palco, em inglês</div></div><div class="sto"><img src="assets/talk/f-oficina3.jpg" alt="" style="object-position:50% 50%"><div class="cel-leg"><small>Tecnologia</small>IA e ferramentas digitais na aula</div></div><div class="sto"><img src="assets/talk/f-oficina2.jpg" alt="" style="object-position:40% 50%"><div class="cel-leg"><small>Troca</small>Professores aprendendo juntos</div></div><div class="barras"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div class="cel-top"><span><img src="assets/talk/logo-balao-azul.png" alt=""></span><div><b>talk.and.learn</b><br><small>English Workshop · 2025</small></div></div><div class="cel-ac" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div></div></div>
+        <div class="cel b" aria-hidden="true"><div><div class="sto ve"><img src="assets/talk/f-parceria.jpg" alt="" style="object-position:50% 50%"><div class="cel-leg"><small>Parceria</small>Formadores e equipe GEFDP</div></div><div class="cel-top"><span><img src="assets/talk/logo-balao-azul.png" alt=""></span><div><b>talk.and.learn</b><br><small>English Workshop · 2025</small></div></div><span class="reel">REELS</span><div class="cel-ac" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-.6 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg></div></div></div>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-mat" data-bloco="talk" aria-label="Materiais produzidos">
+    <div class="cartao">
+      <div class="topo"><div class="d-olho">05 · Materiais produzidos</div><h2 class="d-h2 e" style="--d:.2">A identidade vai junto com o professor</h2></div>
+      <div class="bento">
+        <figure class="g1 e" style="--d:.35"><img src="assets/talk/m-camisa.jpg" alt=""><figcaption>Camiseta</figcaption></figure>
+        <figure class="e" style="--d:.45"><img src="assets/talk/m-bolsa.jpg" alt=""><figcaption>Ecobag</figcaption></figure>
+        <figure class="e" style="--d:.55"><img src="assets/talk/m-bloco.jpg" alt=""><figcaption>Bloco de anotações</figcaption></figure>
+        <figure class="g4 e" style="--d:.65"><img src="assets/talk/m-cracha.jpg" alt=""><figcaption>Crachá</figcaption></figure>
+        <figure class="e" style="--d:.75"><img src="assets/talk/m-pasta.jpg" alt=""><figcaption>Pasta</figcaption></figure>
+        <figure class="e" style="--d:.85"><img src="assets/talk/m-garrafa.jpg" alt="" style="object-position:50% 45%"><figcaption>Squeeze</figcaption></figure>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-quando" data-bloco="talk" aria-label="Quando acontece">
+    <div class="cartao">
+      <div class="topo">
+        <div class="d-olho e" style="--d:.3">06 · Quando acontece</div>
+        <h2 class="d-h2 e" style="--d:.4">Em julho, num dia de workshop</h2>
+      </div>
+      <div class="cal-meses e" style="--d:.5"><span class="mes" style="--m:0">JAN</span><span class="mes" style="--m:1">FEV</span><span class="mes" style="--m:2">MAR</span><span class="mes" style="--m:3">ABR</span><span class="mes" style="--m:4">MAI</span><span class="mes" style="--m:5">JUN</span><span class="mes p" style="--m:6">JUL</span><span class="mes" style="--m:7">AGO</span><span class="mes" style="--m:8">SET</span><span class="mes" style="--m:9">OUT</span><span class="mes" style="--m:10">NOV</span><span class="mes" style="--m:11">DEZ</span></div>
+      <div class="dia">
+        <div class="dia-c e" style="--d:.65"><small>Edição 2025</small><b>10<span>de julho</span></b><p>Workshop presencial de um dia, com 8 horas de formação.</p><img class="bal-d" src="assets/talk/logo-branca.png" alt=""></div>
+        <div class="linha e" style="--d:.8">
+          <small>Como é o dia</small>
+          <ol>
+            <li><i>8h</i><b>Credenciamento</b><span>e abertura</span></li>
+            <li><i>9h</i><b>Palestras</b><span>conversas no palco</span></li>
+            <li class="alm"><i>12h</i><b>Almoço</b><span>e integração</span></li>
+            <li><i>13h30</i><b>Oficinas</b><span>práticas em sala</span></li>
+            <li><i>16h30</i><b>Encerramento</b><span>e avaliação</span></li>
+          </ol>
+          <div class="nota"><span><b>8 horas</b> de formação</span><span><b>Presencial</b></span><span>Em 2026: <b>8 de julho</b></span></div>
+        </div>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-ev" data-bloco="talk" aria-label="O evento">
+    <div class="tk-cheia">
+      <div class="foto"><img src="assets/talk/f-evento.jpg" alt="Telão do Talk &amp; Learn e conversa no palco" style="object-position:50% 50%"></div>
+      <div class="ev-t">
+        <div class="d-olho e" style="--d:.5">07 · O evento</div>
+        <h2 class="d-h2 e" style="--d:.6">Um dia para o professor de inglês</h2>
+        <p class="d-txt e" style="--d:.7">O workshop valoriza quem ensina o idioma na rede, dá espaço para a troca entre colegas e devolve à escola professores com novas ideias para a sala de aula.</p>
+        <div class="chips e" style="--d:.85"><span><b>107</b> credenciados</span><span><b>8h</b> de formação</span><span>1ª e 16ª GRE</span></div>
+      </div>
+      <div class="ev-strip e" style="--d:1.1"><img src="assets/talk/f-oficina.jpg" alt=""><img src="assets/talk/f-fechamento.jpg" alt=""><img src="assets/talk/f-parceria.jpg" alt=""></div>
+      <div class="rc e" style="--d:1.3">
+        <div class="rc-h"><span><img src="assets/talk/logo-balao.png" alt=""></span><div><b>Reel do evento</b><small>Resultado em 24 horas</small></div><em>INSTAGRAM</em></div>
+        <div class="rc-n"><div><b>4.003</b><small>visualizações</small></div><div><b>2.344</b><small>contas alcançadas</small></div><div><b>146</b><small>curtidas</small></div><div><b>18</b><small>comentários</small></div></div>
+        <div class="rc-f"><b>40,9%</b> do alcance veio de quem ainda não seguia a página</div>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-ind" data-bloco="talk" aria-label="Indicadores de 2025">
+    <div class="cartao">
+      <div class="topo">
+        <div class="d-olho e" style="--d:.3">08 · Indicadores · 2025</div>
+        <h2 class="d-h2 e" style="--d:.4">Formação bem avaliada pelos professores</h2>
+      </div>
+      <div class="kpis">
+        <div class="kpi e" style="--d:.5"><b>107</b><span>professores credenciados<small>1ª e 16ª GRE</small></span></div>
+        <div class="kpi e" style="--d:.6"><b>67</b><span>avaliações respondidas<small>formulário pós-evento</small></span></div>
+        <div class="kpi g e" style="--d:.7"><b>8,49</b><span>média geral<small>acima da meta de 8,0</small></span></div>
+      </div>
+      <div class="dims e" style="--d:.6">
+        <small>Média por dimensão · de 0 a 10</small>
+        <ul>
+          <span class="meta">Meta 8,0</span>
+          <li style="--w:97.5%;--k:0"><span>Formadores<small>domínio, clareza e abertura</small></span><i><b></b></i><strong>9,75</strong></li>
+          <li style="--w:94.6%;--k:1"><span>Qualidade da formação<small>avaliação geral do participante</small></span><i><b></b></i><strong>9,46</strong></li>
+          <li style="--w:94.3%;--k:2"><span>Conteúdos e metodologias<small>relevância e prática</small></span><i><b></b></i><strong>9,43</strong></li>
+          <li class="baixa" style="--w:62.8%;--k:3"><span>Logística<small>ambiente e alimentação</small></span><i><b></b></i><strong>6,28</strong></li>
+        </ul>
+        <p class="obs"><b>Ponto de atenção:</b> a alimentação (3,67) puxou a logística para baixo; é a prioridade de melhoria.</p>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-com" data-bloco="talk" aria-label="O que os professores disseram">
+    <div class="cartao">
+      <div class="nota-c">
+        <div class="d-olho e" style="--d:.3">09 · O que os professores disseram</div>
+        <h2 class="d-h2 e" style="--d:.4">Who's there? Quem participou aprovou</h2>
+        <div class="big e" style="--d:.55"><b>9,46</b><div><span class="estrelas" style="--n:94.6%" aria-hidden="true"><span class="vaz">★★★★★</span><span class="che">★★★★★</span></span><small>nota média para a qualidade da formação</small></div></div>
+        <ul class="dist e" style="--d:.7"><li style="--w:100.0%;--k:0"><span>nota 10</span><i><b></b></i><strong>46</strong></li><li style="--w:23.9%;--k:1"><span>nota 9</span><i><b></b></i><strong>11</strong></li><li style="--w:15.2%;--k:2"><span>nota 8</span><i><b></b></i><strong>7</strong></li><li style="--w:4.3%;--k:3"><span>nota 7</span><i><b></b></i><strong>2</strong></li><li style="--w:2.2%;--k:4"><span>nota 5</span><i><b></b></i><strong>1</strong></li></ul>
+        <p class="dest e" style="--d:.85"><b>85%</b> dos 67 professores que avaliaram deram nota 9 ou 10.</p>
+      </div>
+      <div class="baloes" aria-label="Comentários positivos dos professores"><div class="bl-col c0"><div class="bl-tr"><figure class="bq"><p>“Abordagem dinâmica, clara e inspiradora, tempo produtivo e desenvolvimento de atividades de grande valia para a nossa prática.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“Temas bastante pertinentes para a nossa realidade e principalmente mão na massa.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“O tema sobre IA foi muito relevante pra época em que estamos. Aprendemos com a mão na massa, o que foi muito proveitoso.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“Propostas voltadas diretamente às práticas em salas de aula.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“Troca de conhecimento com amigos e colegas professores.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“O evento nos faz refletir sobre ferramentas que podem ser usadas para aulas mais dinâmicas.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Abordagem dinâmica, clara e inspiradora, tempo produtivo e desenvolvimento de atividades de grande valia para a nossa prática.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Temas bastante pertinentes para a nossa realidade e principalmente mão na massa.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“O tema sobre IA foi muito relevante pra época em que estamos. Aprendemos com a mão na massa, o que foi muito proveitoso.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Propostas voltadas diretamente às práticas em salas de aula.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Troca de conhecimento com amigos e colegas professores.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“O evento nos faz refletir sobre ferramentas que podem ser usadas para aulas mais dinâmicas.”</p><small>Professor(a) participante</small></figure></div></div><div class="bl-col c1"><div class="bl-tr"><figure class="bq"><p>“Atividades práticas foram um ponto forte.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“Os formadores são maravilhosos, de excelência mesmo.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“Hands on activities are always welcome!”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“A formação foi muito boa, espero que seja ofertada mais vezes.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“Formadores atenciosos, tópicos interessantes, lugar com infraestrutura adequada.”</p><small>Professor(a) participante</small></figure><figure class="bq"><p>“A equipe dos formadores, a metodologia usada por eles e a troca de experiências com os demais professores.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Atividades práticas foram um ponto forte.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Os formadores são maravilhosos, de excelência mesmo.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Hands on activities are always welcome!”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“A formação foi muito boa, espero que seja ofertada mais vezes.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“Formadores atenciosos, tópicos interessantes, lugar com infraestrutura adequada.”</p><small>Professor(a) participante</small></figure><figure class="bq" aria-hidden="true"><p>“A equipe dos formadores, a metodologia usada por eles e a troca de experiências com os demais professores.”</p><small>Professor(a) participante</small></figure></div></div></div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk tk-inv" data-bloco="talk" aria-label="Investimento de 2025: R$ 19.281,90">
+    <div class="cartao">
+      <div class="topo-c">
+        <div class="d-olho e" style="--d:.3">10 · Investimento</div>
+        <h2 class="d-h2 e" style="--d:.4">Quanto custa o workshop</h2>
+        <p class="d-txt e" style="--d:.5">Resumo financeiro · recursos estaduais (SEE-PB)</p>
+      </div>
+      <div class="inv-h e" style="--d:.55">
+        <small>Investimento total · 2025</small>
+        <b><span>R$</span>19.281,90</b>
+        <p>Valor de <strong>todo o workshop</strong>: um dia de formação presencial, com materiais e alimentação para os professores.</p>
+        <div class="dias">
+          <div class="po"><b>1 dia</b><span>de workshop</span></div>
+          <div class="op">·</div>
+          <div class="po"><b>8 horas</b><span>de formação</span></div>
+          <div class="op">·</div>
+          <div class="po"><b>107</b><span>credenciados</span></div>
+        </div>
+        <p class="inv-dia">Em média, <strong>R$ 180</strong> por professor credenciado.</p>
+      </div>
+      <div class="itl e" style="--d:.75">
+        <small>Para onde foi o recurso</small>
+        <ul><li style="--w:100.0%;--k:0"><span>Squeezes personalizados (500 mL)</span><strong>R$ 7.500,00</strong><i><b></b></i></li><li class="ali" style="--w:49.1%;--k:1"><span>Alimentação: coffee break e almoço</span><strong>R$ 3.679,00</strong><i><b></b></i></li><li style="--w:45.0%;--k:2"><span>Camisetas personalizadas</span><strong>R$ 3.375,00</strong><i><b></b></i></li><li style="--w:36.4%;--k:3"><span>Blocos de anotações com caneta</span><strong>R$ 2.727,50</strong><i><b></b></i></li><li style="--w:26.3%;--k:4"><span>Ecobags personalizadas</span><strong>R$ 1.970,00</strong><i><b></b></i></li><li style="--w:0.4%;--k:5"><span>Crachás com cordão</span><strong>R$ 30,40</strong><i><b></b></i></li></ul>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sl d tk" data-bloco="talk" aria-label="Perspectivas para 2027">
+    <div class="tk-cheia">
+      <div class="foto"><img src="assets/talk/f-fechamento.jpg" alt="Equipe e formadores do Talk &amp; Learn reunidos no palco" style="object-position:50% 40%"></div>
+      <div class="d-tagc e" style="--d:.5;top:90px;bottom:90px;left:110px;width:640px">
+        <img class="simb" src="assets/talk/logo-amarelo.png" alt="">
+        <div class="d-olho">11 · Perspectivas</div>
+        <div class="ano27">2027</div>
+        <ol class="d-lista">
+          <li><i>1</i>Levar o workshop a mais GREs, com edição no interior</li>
+          <li><i>2</i>Melhorar a logística, a começar pela alimentação</li>
+          <li><i>3</i>Ampliar as oficinas práticas e os projetos exitosos da rede</li>
+        </ol>
+      </div>
+      <div class="lombada tl" aria-hidden="true"><img src="assets/talk/logo-amarelo.png" alt=""></div>
+    </div>
+  </section>
+
   <div class="navs" id="navs"><button type="button" id="auto" aria-label="Apresentação automática" aria-pressed="false" hidden><svg class="pl" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg><svg class="pa" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg><svg class="an" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/></svg></button><button type="button" id="ant" aria-label="Slide anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span id="cont">02 / 05</span><button type="button" id="prox" aria-label="Próximo slide"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
 </div>
 
@@ -1439,7 +1908,7 @@
   // e zoom na logo e no lema; depois tudo congela num zoom leve e um toque (ou tecla) abre o painel.
   (function () {
     var stage = document.getElementById('stage'), intro = document.getElementById('intro');
-    if (location.hash === '#menu' || /^#(s\d+|(diretores|premios)(-\d+)?)$/.test(location.hash) || matchMedia('(prefers-reduced-motion: reduce)').matches) { intro.remove(); return; }
+    if (location.hash === '#menu' || /^#(s\d+|(diretores|premios|talk)(-\d+)?)$/.test(location.hash) || matchMedia('(prefers-reduced-motion: reduce)').matches) { intro.remove(); return; }
     var ic = function (k, cor) { var f = F[k], m = Math.max(f[0], f[1]); return '<svg viewBox="' + (f[0] - m) / 2 + ' ' + (f[1] - m) / 2 + ' ' + m + ' ' + m + '"><path d="' + f[2] + '" fill="' + cor + '"/></svg>'; };
     var ger = 'GERÊNCIA EXECUTIVA DE<br>FORMAÇÃO E DESENVOLVIMENTO<br>DOS PROFISSIONAIS DE EDUCAÇÃO';
     var seq = [['#0F89FF', 'balao', '#5F00D0'], ['#9966F7', 'capelo', '#FCEAE2'], ['#5F00D0', 'livro', '#F78BDB'], ['#9966F7', 'txt'], ['#F78BDB', 'balao', '#5F00D0'], ['#0F89FF', null], ['#5F00D0', 'capelo', '#9966F7'], ['#9966F7', 'nome'], ['#0F89FF', 'faixas', '#FCEAE2'], ['#5F00D0', 'seta', '#F78BDB']];
@@ -1475,7 +1944,7 @@
 
   // Logos dos programas: os que já têm apresentação própria abrem o arquivo; os que já têm bloco nesta apresentação entram nele.
   var PRONTOS = { transforma: 1, nota: 1, jornada: 1, antes: 1, ieg: 1 };
-  var BLOCO_DE = { diretores: 'diretores', nota: 'premios' }, NOME = { diretores: 'Diretores', premios: 'Prêmios' };
+  var BLOCO_DE = { diretores: 'diretores', nota: 'premios', talk: 'talk' }, NOME = { diretores: 'Diretores', premios: 'Prêmios', talk: 'Talk & Learn' };
   var stage = document.getElementById('stage'), iniciar = document.getElementById('iniciar');
   var progs = [].slice.call(document.querySelectorAll('.prog:not([tabindex="-1"])'));
   document.querySelectorAll('.prog, .tile').forEach(function (b) {
@@ -1691,6 +2160,18 @@
   bAuto.addEventListener('click', function () { autoOn ? autoPara() : autoLiga(); bAuto.blur(); });
   // A tela pode apagar e voltar: refaz a trava para não dormir durante a exposição.
   document.addEventListener('visibilitychange', function () { if (autoOn && document.visibilityState === 'visible' && navigator.wakeLock) navigator.wakeLock.request('screen').then(function (w) { trava = w; }).catch(function () {}); });
+
+  // Talk & Learn · como acontece: o celular do meio passa as fotos como stories, com a barrinha correndo.
+  (function () {
+    var sl = document.querySelector('.tk-met'), stos = [].slice.call(sl.querySelectorAll('.cel.m .sto')), bs = [].slice.call(sl.querySelectorAll('.cel.m .barras b')), i = 0, t, MS = 4200;
+    function pos() {
+      stos.forEach(function (s, k) { s.classList.toggle('ve', k === i); });
+      bs.forEach(function (b, k) { b.style.transition = 'none'; b.style.width = k < i ? '100%' : '0'; });
+      var b = bs[i]; b.offsetWidth; b.style.transition = 'width ' + MS + 'ms linear'; b.style.width = '100%';
+    }
+    function gira() { clearTimeout(t); t = setTimeout(function () { if (atual !== sl) return; i = (i + 1) % stos.length; pos(); gira(); }, MS); }
+    sl.addEventListener('entra', function () { i = 0; pos(); gira(); });
+  })();
 
   iniciar.addEventListener('click', function (e) { e.preventDefault(); go(1); });
   // Atalhos diretos: index.html#s2, #s3… (slides do início), #diretores e #premios (bloco do programa; #premios-3 abre no 3º slide).
