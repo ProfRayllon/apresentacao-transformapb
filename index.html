@@ -1067,7 +1067,7 @@
         <figure data-g="GEDPE"><img src="assets/diretores/f-gedpe.jpg" alt="Representante da GEDPE na formação" style="object-position:40% 40%"><figcaption>GEDPE</figcaption></figure>
       </div>
       <div class="carr" aria-hidden="true">
-        <div class="carr-t"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%" data-rosto="820 400 330"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%" data-rosto="395 310 260"><img src="assets/diretores/f-img9759.jpg" alt="" style="object-position:45% 50%" data-rosto="130 232 160"><img src="assets/diretores/f-autoridades2.jpg" alt="" style="object-position:50% 35%"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%"></div>
+        <div class="carr-t"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%" data-rosto="395 310 260" data-rep="1"><img src="assets/diretores/f-img9759.jpg" alt="" style="object-position:45% 50%" data-rosto="130 232 160" data-rep="2"><img src="assets/diretores/f-autoridades2.jpg" alt="" style="object-position:50% 35%"><img src="assets/diretores/f-fala-mesa.jpg" alt="" style="object-position:40% 40%" data-rosto="820 400 330" data-rep="0"><img src="assets/diretores/f-autoridades.jpg" alt="" style="object-position:30% 50%"></div>
         <span class="carr-tag">Autoridades estaduais na formação</span>
       </div>
       <div class="lombada dy" aria-hidden="true"><img src="assets/diretores/logo-h-navy.png" alt=""></div>
@@ -1574,7 +1574,7 @@
     }
     function marca(k) { lis.forEach(function (l, j) { l.classList.toggle('ag', j === k); }); }
     function voa(k) {
-      var img = imgs[k], li = lis[k]; if (!img || !li || !img.dataset.rosto) return marca(-1);
+      var img = imgs[k], li = img && lis[+img.dataset.rep]; if (!img || !li || !img.dataset.rosto) return marca(-1);
       var r = img.dataset.rosto.split(' ').map(Number), cw = carr.offsetWidth, ch = carr.offsetHeight,
         nw = img.naturalWidth, nh = img.naturalHeight; if (!nw) return;
       var esc = Math.max(cw / nw, ch / nh), op = getComputedStyle(img).objectPosition.split(' ').map(parseFloat),
@@ -1585,7 +1585,7 @@
       var c = document.createElement('div'); c.className = 'rosto-voa'; c.innerHTML = '<img src="' + alvo.querySelector('img').src + '" alt="">';
       Object.assign(c.style, de); cart.appendChild(c);
       c.animate([Object.assign({ opacity: 0, transform: 'scale(.6)' }, de), Object.assign({ opacity: 1, transform: 'scale(1.08)', offset: .25 }, de), Object.assign({ opacity: 1, transform: 'scale(1)' }, ate)],
-        { duration: 1500, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'both' }).onfinish = function () { li.classList.add('tem'); marca(k); c.remove(); };
+        { duration: 1500, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'both' }).onfinish = function () { li.classList.add('tem'); marca(lis.indexOf(li)); c.remove(); };
     }
     function para() { clearTimeout(t); ativo = false; ir(0, true); lis.forEach(function (l) { l.classList.remove('tem', 'ag'); }); cart.querySelectorAll('.rosto-voa').forEach(function (c) { c.remove(); }); }
     function passa() {
