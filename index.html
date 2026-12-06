@@ -820,14 +820,13 @@
   .fi-abre .d-card .lombada b{color:var(--dn);font-weight:800}
 
   /* F2 · público-alvo: foto em tela cheia, card com os cargos */
-  .fi .d-tagc.pa{top:auto;bottom:90px;left:90px;width:780px;padding:52px 60px 56px;background:#C6E4FB;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;box-shadow:0 40px 90px rgba(4,30,70,.45)}
-  .fi .d-tagc.pa .fi-lock{--lh:104px;margin:0 0 28px}
-  .fi .d-tagc.pa .d-olho{color:var(--ds)}
-  .fi .d-tagc.pa .d-h2{color:var(--dn);font-size:56px}
-  .fi .d-tagc.pa .d-txt{color:#0E2C6B;font-size:22px}
-  .fi .d-tagc.pa .d-txt b{color:var(--dn)}
-  .cargos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-  .cargos span{padding:11px 18px;border-radius:12px;background:#fff;font:700 18px 'Archivo',sans-serif;color:var(--dn)}
+  .fi .d-tagc.pv{top:90px;bottom:90px;left:110px;width:660px}
+  .fi .d-tagc.pv .fi-lock{--lh:118px;margin-bottom:auto}
+  .fi .d-tagc.pv .d-h2{font-size:52px;margin-bottom:18px}
+  .fi .d-tagc.pv .d-txt{font-size:20px;line-height:1.5}
+  .pv-l{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px}
+  .pv-l li{display:flex;align-items:center;gap:18px;padding:15px 20px;border-radius:18px;background:rgba(255,255,255,.12);font:700 21px 'Archivo',sans-serif;color:#fff}
+  .pv-l li::before{content:'';flex:none;width:22px;height:22px;border-radius:6px;background:var(--c)}
   .cargos span b{color:var(--fr);font-weight:900;margin-right:5px}
 
   /* F3 · objetivo: direto, com os destaques em azul-céu e as fotos em arco */
@@ -1308,17 +1307,17 @@
   .voo{position:absolute;z-index:60;object-fit:contain;pointer-events:none}
 
   /* Navegação discreta (some na capa) */
-  .navs{position:absolute;right:120px;bottom:30px;display:flex;align-items:center;gap:14px;z-index:5;opacity:0;pointer-events:none;transition:opacity .6s}
-  .navs.vis{opacity:.6;pointer-events:auto}.navs:hover{opacity:1}
-  .navs button{width:40px;height:40px;border-radius:50%;border:2px solid rgba(252,234,226,.4);background:none;color:var(--creme);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+  .navs{position:absolute;right:120px;bottom:34px;display:flex;align-items:center;gap:10px;z-index:5;opacity:0;pointer-events:none;transition:opacity .6s}
+  .navs.vis{opacity:.45;pointer-events:auto}.navs:hover{opacity:1}
+  .navs button{width:32px;height:32px;border-radius:50%;border:1.5px solid rgba(252,234,226,.4);background:none;color:var(--creme);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
   .navs button:hover,.navs button:focus-visible{background:var(--creme);color:var(--navy);outline:none}
-  .navs span{font:700 14px 'Archivo',sans-serif;letter-spacing:.24em;color:var(--creme);min-width:74px;text-align:center;white-space:nowrap}
+  .navs span{font:600 11px 'Archivo',sans-serif;letter-spacing:.2em;color:var(--creme);min-width:74px;text-align:center;white-space:nowrap}
   .navs.claro button{border-color:rgba(22,58,107,.35);color:#163A6B}.navs.claro span{color:#163A6B}
   .navs.claro button:hover,.navs.claro button:focus-visible{background:#163A6B;color:#fff}
   /* Prêmios: botão de apresentação automática (com anel que marca o tempo do slide) */
   .navs #auto{position:relative;margin-right:10px}.navs #auto[hidden]{display:none}
   .navs #auto .pa,.navs.auto #auto .pl{display:none}.navs.auto #auto .pa{display:block}
-  .navs #auto .an{position:absolute;inset:-2px;width:40px;height:40px;rotate:-90deg;pointer-events:none;opacity:0}
+  .navs #auto .an{position:absolute;inset:-1.5px;width:32px;height:32px;rotate:-90deg;pointer-events:none;opacity:0}
   .navs.auto #auto .an{opacity:1}.navs.auto{opacity:.85}
   .navs #auto .an circle{fill:none;stroke:#E5176D;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:119.4}
 
@@ -2222,12 +2221,18 @@
   <section class="sl d fi" data-bloco="inicial" aria-label="Público-alvo">
     <div class="tk-cheia">
       <div class="foto"><img src="assets/inicial/f-capa.jpg" alt="Gerentes regionais e equipes técnicas reunidos no auditório, com as ecobags do Antes que Aconteça" style="object-position:50% 40%"></div>
-      <div class="d-tagc pa e" style="--d:.5">
-        <div class="fi-lock" role="img" aria-label="Formação Inicial das Gerências Regionais de Educação · Consolidar conquistas, ampliar avanços"><img class="lg" src="assets/inicial/logo-cor-azul.png" alt=""><img class="lt" src="assets/inicial/lettering-azul.png" alt=""></div>
+      <div class="d-tagc pv e" style="--d:.5">
+        <div class="fi-lock" role="img" aria-label="Formação Inicial das Gerências Regionais de Educação · Consolidar conquistas, ampliar avanços"><img class="lg" src="assets/inicial/logo-branca.png" alt=""><img class="lt" src="assets/inicial/lettering.png" alt=""></div>
         <div class="d-olho">01 · Público-alvo</div>
-        <h2 class="d-h2">Quem conduz a rede em cada região</h2>
-        <p class="d-txt">Gerentes regionais e equipes técnicas das <b>16 Gerências Regionais de Educação</b>: quem articula as políticas da Secretaria e acompanha, de perto, as escolas do seu território.</p>
-        <div class="cargos"><span><b>16</b>gerentes regionais</span><span>assessores técnicos</span><span>chefes do NUDEA</span><span>chefes do NUDPE</span><span>NUTCI</span></div>
+        <h2 class="d-h2">Gestão regional da rede estadual</h2>
+        <p class="d-txt">As equipes das <b>16 Gerências Regionais de Educação</b>, responsáveis por articular as políticas da Secretaria e acompanhar as escolas de cada território.</p>
+        <ul class="pv-l">
+          <li style="--c:var(--fr)">Gerentes regionais</li>
+          <li style="--c:var(--fa)">Assessores técnicos</li>
+          <li style="--c:var(--fv)">Chefes do NUDEA</li>
+          <li style="--c:var(--fc)">Chefes do NUDPE</li>
+          <li style="--c:var(--fo)">NUTCI</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -2415,7 +2420,7 @@
     <div class="tk-cheia">
       <div class="foto"><img src="assets/inicial/f-final.jpg" alt="Participantes da formação reunidos no auditório, com as ecobags levantadas" style="object-position:50% 40%"></div>
       <div class="d-tagc e" style="--d:.5;top:90px;bottom:90px;left:110px;width:660px">
-        <div class="fi-lock" role="img" aria-label="Formação Inicial das Gerências Regionais de Educação · Consolidar conquistas, ampliar avanços"><img class="lg" src="assets/inicial/logo-cor.png" alt=""><img class="lt" src="assets/inicial/lettering.png" alt=""></div>
+        <div class="fi-lock" role="img" aria-label="Formação Inicial das Gerências Regionais de Educação · Consolidar conquistas, ampliar avanços"><img class="lg" src="assets/inicial/logo-branca.png" alt=""><img class="lt" src="assets/inicial/lettering.png" alt=""></div>
         <div class="d-olho">11 · Perspectivas</div>
         <div class="ano27">2027</div>
         <ol class="d-lista">
@@ -2428,7 +2433,7 @@
     </div>
   </section>
 
-  <div class="navs" id="navs"><button type="button" id="auto" aria-label="Apresentação automática" aria-pressed="false" hidden><svg class="pl" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg><svg class="pa" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg><svg class="an" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/></svg></button><button type="button" id="ant" aria-label="Slide anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span id="cont">02 / 05</span><button type="button" id="prox" aria-label="Próximo slide"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="navs" id="navs"><button type="button" id="auto" aria-label="Apresentação automática" aria-pressed="false" hidden><svg class="pl" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg><svg class="pa" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg><svg class="an" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/></svg></button><button type="button" id="ant" aria-label="Slide anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span id="cont">02 / 05</span><button type="button" id="prox" aria-label="Próximo slide"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
 </div>
 
 <script>
