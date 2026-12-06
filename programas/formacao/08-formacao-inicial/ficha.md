@@ -4,7 +4,7 @@
 |---|---|
 | **Frente** | Formação |
 | **Status** | ☑ Institucionalizado · ☐ Aguardando autorização · ☐ Em desenvolvimento (2027) |
-| **Logo** | `assets/programas/formacao-inicial.png` (menu) · `assets/inicial/` (bloco: logo-branca.png e lettering.png gerados do BOLSA.ai) |
+| **Logo** | `assets/programas/formacao-inicial.png` (menu) · `assets/inicial/` (bloco: logo-cor.png e logo-cor-azul.png, a logo real com o desenho e o nome, e lettering.png / lettering-azul.png, gerados do BOLSA.ai). A logo anda sempre com o lettering "Consolidar conquistas, ampliar avanços" |
 | **Apresentação atual** | bloco `inicial` no index.html (`index.html#inicial`) |
 | **Responsável na GEFDP** | |
 | **Público** | Gerentes regionais e equipes técnicas das 16 GREs (assessores técnicos, chefes do NUDEA, do NUDPE e do NUTCI) |
@@ -17,7 +17,7 @@ Formação de início de ano que alinha as equipes das 16 Gerências Regionais d
 
 Roteiro do bloco (12 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"; cada slide com um layout próprio e mais fotos das equipes regionais):
 
-1. **Abertura** (estilo do portfólio): a logo oficial (tirada do BOLSA.ai) voa do menu ao centro e se acomoda no alto, à esquerda, sobre o lettering "Consolidar Conquistas, Ampliar Avanços" da arte; card azul-claro com a marca em azul, o texto padrão do programa e a faixa branca "Eixo I — Formação que impacta"
+1. **Abertura** (estilo do portfólio): a logo oficial colorida (tirada do BOLSA.ai) voa do menu ao centro e se acomoda no alto, à esquerda, sobre o lettering "Consolidar Conquistas, Ampliar Avanços" da arte; card azul-claro com a logo e o lettering juntos, o texto padrão do programa e a faixa branca "Eixo I — Formação que impacta"
 2. **01 · Público-alvo** (foto em tela cheia, card azul-claro compacto embaixo, à esquerda): quem conduz a rede em cada região; cargos em etiquetas (16 gerentes regionais, assessores técnicos, NUDEA, NUDPE, NUTCI)
 3. **02 · Objetivo** (fundo branco): "Começar o ano letivo alinhados", direto; destaques em azul-céu que se preenchem um a um; três fotos em arco
 4. **03 · Como se organiza** (tela cheia): lista em cinco passos (pauta com a Secretaria → convocação das 16 GREs → dois dias → avaliação diária → certificado e volta à regional); à direita, contadores 16 GREs e 223 municípios e o mapa da Paraíba com as 16 sedes em pontos azuis cintilantes
