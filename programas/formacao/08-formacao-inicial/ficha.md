@@ -15,7 +15,7 @@ Formação de início de ano que alinha as equipes das 16 Gerências Regionais d
 
 ## Conteúdo
 
-Roteiro do bloco (13 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"; cada slide com um layout próprio e mais fotos das equipes regionais):
+Roteiro do bloco (12 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"; cada slide com um layout próprio e mais fotos das equipes regionais):
 
 1. **Abertura** (estilo do portfólio): a logo oficial colorida (tirada do BOLSA.ai) voa do menu ao centro e se acomoda no alto, à esquerda, sobre o lettering "Consolidar Conquistas, Ampliar Avanços" da arte; card azul-claro com a logo e o lettering juntos, o texto padrão do programa e a faixa branca "Eixo I — Formação que impacta"
 2. **01 · Público-alvo** (foto em tela cheia, card vertical escuro como o de 2027, com a logo branca e o lettering): "Gestão regional da rede estadual", texto curto e a lista de quem participa (gerentes regionais, assessores técnicos, chefes do NUDEA, chefes do NUDPE, NUTCI)
@@ -26,10 +26,9 @@ Roteiro do bloco (13 slides, edição 2026; identidade da formação: azul-céu 
 7. **06 · Materiais produzidos** (fundo branco): camiseta, ecobag, bloco, garrafa térmica, pasta e canetas
 8. **07 · Participação** (foto dos gerentes regionais em tela cheia, um passo só): "16/16 gerências regionais alcançadas", com as 16 GREs acendendo
 9. **08 · Avaliação** (um slide em dois passos, fotos passando à esquerda): primeiro a avaliação da participação, "Toda a rede regional presente": 100% das GREs (16 de 16) e o gráfico de rosca dos 75 profissionais por perfil (16 gerentes, 24 assessores, 12 NUDEA, 12 NUDPE, 11 outras funções); depois a avaliação do evento: satisfação 9,25 (85% com nota 9 ou 10), médias por dimensão e 100% temas relevantes, 100% diretrizes claras, 98% integração
-10. **09 · Da formação para as escolas** (fundo marinho): 93% preparados para orientar e monitorar as escolas, 97% com encaminhamentos práticos; os encaminhamentos mais citados nas respostas abertas (RPP 11, portaria de lotação 8, quadros, comunicação, metas…) e três frases de quem volta para a regional
-11. **10 · Nas palavras das regionais:** colagem de fotos das equipes e comentários coloridos (pontos fortes citados, sem nomes) e os três temas mais votados
-12. **11 · Investimento:** R$ 16.372,80 e R$ 218 por participante; os custos em quadrados da marca, cada um do tamanho do que custou
-13. **12 · Perspectivas 2027** (tela cheia): manter a formação e os encontros periódicos, aprimorar a comunicação Secretaria → GREs → escolas, consolidar o acompanhamento e os dados, pontualidade e apoio à hospedagem
+10. **09 · Nas palavras das regionais:** colagem de fotos das equipes e comentários coloridos (pontos fortes citados, sem nomes) e os três temas mais votados
+11. **10 · Investimento:** R$ 16.372,80 e R$ 218 por participante; os custos em quadrados da marca, cada um do tamanho do que custou
+12. **11 · Perspectivas 2027** (tela cheia): manter a formação e os encontros periódicos, aprimorar a comunicação Secretaria → GREs → escolas, consolidar o acompanhamento e os dados, pontualidade e apoio à hospedagem
 
 Fontes: painel "Formação - Inicial das Gerências Regionais de Educação.pdf" (credenciamento e avaliação), planilha de avaliação (60 respostas; só agregados e comentários sem nome), roteiros dos dias 1 e 2, Roteiro_Formacao_GREs_Atualizado.docx e Financeiro_Formacao_de_Gerentes_Regionais.docx. As planilhas de credenciados e de avaliação têm CPFs, nomes e e-mails e não saem desta pasta.
 
