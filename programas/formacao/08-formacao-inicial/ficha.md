@@ -15,22 +15,20 @@ Formação de início de ano que alinha as equipes das 16 Gerências Regionais d
 
 ## Conteúdo
 
-Roteiro do bloco (15 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"):
+Roteiro do bloco (12 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"; cada slide com um layout próprio e mais fotos das equipes regionais):
 
 1. **Abertura** (estilo do portfólio): a logo oficial (tirada do BOLSA.ai) voa do menu ao centro e se acomoda no alto, à esquerda, sobre o lettering "Consolidar Conquistas, Ampliar Avanços" da arte; card azul-claro com a marca em azul, o texto padrão do programa e a faixa branca "Eixo I — Formação que impacta"
 2. **01 · Público-alvo** (foto em tela cheia, card azul-claro compacto embaixo, à esquerda): quem conduz a rede em cada região; cargos em etiquetas (16 gerentes regionais, assessores técnicos, NUDEA, NUDPE, NUTCI)
-3. **02 · Território:** mapa da Paraíba com as sedes das 16 GREs, que acendem uma a uma, e o contador até 16 ("de 16 GREs com equipe na formação"); à esquerda, a cadeia Secretaria → 16 GREs → escolas
-4. **03 · Objetivo:** "Começar o ano letivo alinhados", com destaques nas cores da marca e fotos passando
-5. **04 · Como se organiza:** fluxo em seis passos (pauta com as gerências → convocação das 16 GREs → credenciamento → dois dias de formação → avaliação ao fim de cada dia → certificado no dia seguinte) e a faixa "cada GRE leva as diretrizes às suas escolas"
-6. **05 · Programação · Dia 1 (9/2)** e **6b. Dia 2 (11/2)**: dois slides de tela cheia ligados pela linha do tempo (a passagem empurra para o lado); cada fala com a sigla da gerência
-7. **06 · Como acontece:** exposições dialogadas, apresentações das gerências, dúvidas e alinhamentos, oficina do NUDPE; fotos em pé passando, estilo shorts
-8. **07 · Materiais produzidos** (fundo branco): camiseta, ecobag, bloco, garrafa térmica, pasta e canetas
-9. **08 · Quem esteve na sala:** mural de fotos presas no painel e os números (84 inscritos, 75 credenciados, 16 gerentes regionais)
-10. **09 · Resultados** (um slide em dois passos): primeiro a participação (grade das 16 GREs acendendo, 100% dos gerentes regionais; 89% de credenciamento, 75 de 84; composição: 16 gerentes, 24 assessores, 12 NUDEA, 12 NUDPE); depois a avaliação (satisfação geral 9,25, 85% com nota 9 ou 10; temas 9,73, alinhamento 9,52, estrutura 9,42, materiais 9,23)
-11. **10 · O que volta para a regional:** mosaico de seis quadrados: 100% temas relevantes, 100% diretrizes e metas claras, 98% integração entre áreas, 97% encaminhamentos práticos, 93% preparados para orientar as escolas, 90% nota máxima aos formadores
-12. **11 · Nas palavras das regionais:** temas mais votados (RPP 30, Antes que Aconteça 28, calendário de formações 26, GEGEP 25, SEGEP 24) e pontos fortes citados, numa coluna que sobe, sem nomes
-13. **12 · Investimento:** R$ 16.372,80 (alimentação, painel de LED, garrafas, kit do cursista, camisetas, ecobags), cerca de R$ 218 por credenciado
-14. **13 · Perspectivas 2027** (tela cheia): manter a formação e os encontros periódicos, aprimorar a comunicação Secretaria → GREs → escolas, consolidar o acompanhamento e os dados, pontualidade e apoio à hospedagem
+3. **02 · Objetivo** (fundo branco): "Começar o ano letivo alinhados", direto; destaques em azul-céu que se preenchem um a um; três fotos em arco
+4. **03 · Como se organiza** (tela cheia): lista em cinco passos (pauta com a Secretaria → convocação das 16 GREs → dois dias → avaliação diária → certificado e volta à regional); à direita, contadores 16 GREs e 223 municípios e o mapa da Paraíba com as 16 sedes em pontos azuis cintilantes
+5. **04 · Programação** (continua o anterior: a passagem empurra para o lado): Dia 1 e Dia 2 em dois cards objetivos, com a sigla de cada gerência; à direita, carrossel de fotos em pé, estilo shorts
+6. **05 · Materiais produzidos** (fundo branco): camiseta, ecobag, bloco, garrafa térmica, pasta e canetas
+7. **06 · Participação** (um slide em dois passos, foto dos gerentes regionais em tela cheia): primeiro "16/16 gerências regionais alcançadas", com as 16 GREs acendendo; depois abre o painel "quem participou": 75 participantes e o perfil (16 gerentes, 24 assessores, 12 NUDEA, 12 NUDPE, 11 outras funções) com fotos das equipes
+8. **07 · Avaliação:** fotos passando à esquerda; satisfação 9,25 (85% com nota 9 ou 10), médias por dimensão e 100% temas relevantes, 100% diretrizes claras, 98% integração
+9. **08 · Da formação para as escolas** (fundo marinho): 93% preparados para orientar e monitorar as escolas, 97% com encaminhamentos práticos; os encaminhamentos mais citados nas respostas abertas (RPP 11, portaria de lotação 8, quadros, comunicação, metas…) e três frases de quem volta para a regional
+10. **09 · Nas palavras das regionais:** colagem de fotos das equipes e comentários coloridos (pontos fortes citados, sem nomes) e os três temas mais votados
+11. **10 · Investimento:** R$ 16.372,80 e R$ 218 por participante; os custos em quadrados da marca, cada um do tamanho do que custou
+12. **11 · Perspectivas 2027** (tela cheia): manter a formação e os encontros periódicos, aprimorar a comunicação Secretaria → GREs → escolas, consolidar o acompanhamento e os dados, pontualidade e apoio à hospedagem
 
 Fontes: painel "Formação - Inicial das Gerências Regionais de Educação.pdf" (credenciamento e avaliação), planilha de avaliação (60 respostas; só agregados e comentários sem nome), roteiros dos dias 1 e 2, Roteiro_Formacao_GREs_Atualizado.docx e Financeiro_Formacao_de_Gerentes_Regionais.docx. As planilhas de credenciados e de avaliação têm CPFs, nomes e e-mails e não saem desta pasta.
 
@@ -38,7 +36,7 @@ Fontes: painel "Formação - Inicial das Gerências Regionais de Educação.pdf"
 
 - [ ] Local do evento: o painel diz ESPEP Mangabeira; o roteiro atualizado e as fotos falam em Sebrae (o slide não cita o local)
 - [ ] Data do dia 2: release diz 10/02; roteiro e painel dizem 11/02 (o slide usa 11/02)
-- [ ] Composição dos 75 credenciados: 16 + 24 + 12 + 12 = 64; confirmar os outros 11 (NUTCI, SEE e outros)
+- [ ] Composição dos 75 participantes: 16 + 24 + 12 + 12 = 64; o slide mostra os outros 11 como "outras funções · NUTCI, SEE e outros": confirmar
 - [ ] A 16ª GRE não aparece entre as respostas da avaliação (15 GREs e a SEE responderam)
 - [ ] Dados da edição de 2025, para comparar
 - [ ] Responsável na GEFDP
