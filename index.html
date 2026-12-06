@@ -915,6 +915,12 @@
   .mo-d{position:absolute;right:40px;top:36px;z-index:3;display:flex;gap:8px}
   .mo-d i{width:9px;height:9px;border-radius:9px;background:rgba(255,255,255,.5);transition:width .4s,background .4s}
   .mo-d i.at{width:30px;background:#fff}
+  .fi-aut .pg-t{width:740px}
+  .fi-aut .d-h2{font-size:54px}
+  .fi-aut .mo-f{left:900px;top:200px;bottom:200px}
+  .fi-aut .tg>span small{font-size:10px}
+  .au-l li{transition:box-shadow .5s,translate .5s}
+  .au-l li.ag{translate:12px 0;box-shadow:0 0 0 3px var(--c),0 18px 36px rgba(8,54,95,.14)}
   .au-l{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:18px}
   .au-l li{display:flex;align-items:center;gap:22px;padding:16px 26px 16px 16px;border-radius:26px;background:#fff;box-shadow:0 14px 30px rgba(8,54,95,.08)}
   .au-l i{flex:none;width:84px;height:84px;border-radius:50%;overflow:hidden;background:var(--c);box-shadow:0 0 0 4px #fff,0 0 0 7px var(--c);font:900 26px 'Archivo',sans-serif;font-style:normal;color:#fff;display:flex;align-items:center;justify-content:center}
@@ -2332,18 +2338,19 @@
       <h2 class="d-h2 e" style="--d:.4">Participação de autoridades no evento</h2>
       <p class="d-txt e" style="--d:.5">A presença do Governo do Estado e do Senado dá peso institucional à formação e mostra a <b>força política do programa</b>.</p>
       <ul class="au-l">
-        <li class="e" style="--d:.65;--c:var(--fa)"><i><img src="assets/diretores/r-wilson.jpg" alt=""></i><span><small>Secretário de Estado da Educação à época</small><b>Wilson Filho</b><em>Hoje deputado</em></span></li>
-        <li class="e" style="--d:.75;--c:var(--fr)"><i><img src="assets/diretores/r-edilson.jpg" alt=""></i><span><small>Secretário Executivo de Gestão Pedagógica</small><b>Edilson de Amorim</b><em>SEGEP</em></span></li>
-        <li class="e" style="--d:.85;--c:var(--fo)"><i>DR</i><span><small>Senadora da República</small><b>Daniella Ribeiro</b><em>Programa Antes que Aconteça</em></span></li>
+        <li class="e" style="--d:.65;--c:var(--fa)" data-p="wilson"><i><img src="assets/inicial/a-wilson.jpg" alt=""></i><span><small>Secretário de Estado da Educação da Paraíba · 2025</small><b>Wilson Filho</b></span></li>
+        <li class="e" style="--d:.75;--c:var(--fr)" data-p="edilson"><i><img src="assets/inicial/a-edilson.jpg" alt=""></i><span><small>Secretário Executivo de Gestão Pedagógica</small><b>Edilson de Amorim</b></span></li>
+        <li class="e" style="--d:.85;--c:var(--fo)" data-p="daniella"><i><img src="assets/inicial/a-daniella.jpg" alt=""></i><span><small>Senadora da República pela Paraíba</small><b>Daniella Ribeiro</b><em>Idealizadora e coordenadora nacional do programa Antes que Aconteça</em></span></li>
       </ul>
     </div>
     <div class="mo-f mo e" style="--d:.5" data-ms="5000">
+      <figure><img src="assets/inicial/f-politica.jpg" alt="Wilson Filho, Daniella Ribeiro e Edilson de Amorim com a equipe da formação" style="object-position:70% 50%"><span class="tg esq" data-p="wilson" style="--x:27.6%;--y:34%;--c:var(--fa)"><span>Wilson Filho<small>Secretário de Educação</small></span></span><span class="tg" data-p="daniella" style="--x:42.6%;--y:50%;--c:var(--fo)"><span>Daniella Ribeiro<small>Senadora</small></span></span><span class="tg esq" data-p="edilson" style="--x:88.1%;--y:56%;--c:var(--fr)"><span>Edilson de Amorim<small>SEGEP</small></span></span><figcaption><small>Presença política</small>Governo do Estado e Senado na formação</figcaption></figure>
       <figure><img src="assets/inicial/f-palco.jpg" alt="" style="object-position:50% 50%"><figcaption><small>Autoridades</small>Autoridades no palco da formação</figcaption></figure>
-      <figure><img src="assets/inicial/f-evento.jpg" alt="" style="object-position:50% 40%"><span class="tg pend" style="--x:22%;--y:66%"><span>Nome<small>Cargo</small></span></span><figcaption><small>Autoridades</small>Na primeira fila, ao lado das regionais</figcaption></figure>
-      <figure><img src="assets/inicial/f-car3.jpg" alt="" style="object-position:50% 30%"><span class="tg pend" style="--x:42%;--y:64%"><span>Nome<small>Cargo</small></span></span><figcaption><small>Autoridades</small>O Antes que Aconteça na formação</figcaption></figure>
-      <figure><img src="assets/inicial/f-gerente.jpg" alt="" style="object-position:50% 35%"><span class="tg pend" style="--x:16%;--y:64%"><span>Nome<small>Cargo</small></span></span><figcaption><small>Autoridades</small>Secretaria e parceiros com as regionais</figcaption></figure>
-      <figure><img src="assets/inicial/f-executivas.jpg" alt="" style="object-position:50% 40%"><span class="tg pend" style="--x:42%;--y:64%"><span>Nome<small>Cargo</small></span></span><figcaption><small>Autoridades</small>Autoridades e gerências executivas</figcaption></figure>
-      <div class="mo-d" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <figure><img src="assets/inicial/f-evento.jpg" alt="" style="object-position:50% 40%"><figcaption><small>Autoridades</small>Na primeira fila, ao lado das regionais</figcaption></figure>
+      <figure><img src="assets/inicial/f-car3.jpg" alt="" style="object-position:50% 30%"><figcaption><small>Autoridades</small>O Antes que Aconteça na formação</figcaption></figure>
+      <figure><img src="assets/inicial/f-gerente.jpg" alt="" style="object-position:50% 35%"><figcaption><small>Autoridades</small>Secretaria e parceiros com as regionais</figcaption></figure>
+      <figure><img src="assets/inicial/f-executivas.jpg" alt="" style="object-position:50% 40%"><figcaption><small>Autoridades</small>Autoridades e gerências executivas</figcaption></figure>
+      <div class="mo-d" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
   </section>
 
@@ -2666,7 +2673,7 @@
     var sec = m.closest('.sl'), fs = m.querySelectorAll('figure'), ls = sec.querySelectorAll('.mo-l li'), ds = m.querySelectorAll('.mo-d i'), ms = +m.dataset.ms || 5000, i = 0, t;
     sec.style.setProperty('--ms', ms + 'ms');
     function marca(lista, n) { [].forEach.call(lista, function (x, k) { x.classList.toggle('at', k === n); }); }
-    function ir(n) { i = (n + fs.length) % fs.length; marca(fs, i); marca(ls, -1); ls[i] && ls[i].offsetWidth; marca(ls, i); marca(ds, i); }
+    function ir(n) { i = (n + fs.length) % fs.length; marca(fs, i); marca(ls, -1); ls[i] && ls[i].offsetWidth; marca(ls, i); marca(ds, i); [].forEach.call(sec.querySelectorAll('.au-l li'), function (li) { li.classList.toggle('ag', !!fs[i].querySelector('.tg[data-p="' + li.dataset.p + '"]')); }); }
     function roda() { clearInterval(t); t = setInterval(function () { if (sec.classList.contains('on')) ir(i + 1); }, ms); }
     sec.addEventListener('entra', function () { ir(0); roda(); });
     [].forEach.call(ls, function (li, k) { li.addEventListener('click', function () { ir(k); roda(); }); });
