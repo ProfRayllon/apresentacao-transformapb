@@ -951,8 +951,8 @@
   .pa-big>span{font:900 60px/1 'Archivo',sans-serif;color:#7FD9FF;margin:0 30px 2px 6px}
   .pa-big>div{padding-bottom:6px;font:500 20px/1.4 'Archivo',sans-serif;color:rgba(255,255,255,.85)}
   .pa-big strong{display:block;font:900 38px/1.05 'Archivo',sans-serif;color:#fff;margin-bottom:8px}
-  .g16b{display:flex;gap:8px;margin-top:28px}
-  .g16b i{width:44px;height:34px;border-radius:9px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font:900 14px 'Archivo',sans-serif;font-style:normal;color:rgba(255,255,255,.5);transition:background .3s,box-shadow .3s,color .3s}
+  .g16b{display:flex;gap:10px;margin-top:30px}
+  .g16b i{width:58px;height:44px;border-radius:11px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font:900 19px 'Archivo',sans-serif;font-style:normal;color:rgba(255,255,255,.5);transition:background .3s,box-shadow .3s,color .3s}
   .sl.on .g16b i{background:var(--fa);color:#fff;box-shadow:0 0 18px rgba(127,217,255,.75);transition:background .4s ease calc(var(--k)*.1s + 1.3s),box-shadow .4s ease calc(var(--k)*.1s + 1.3s),color .4s ease calc(var(--k)*.1s + 1.3s)}
   .pa1 .passos-t{left:auto;right:0;bottom:12px}
   .fi-par .passos-t i{background:rgba(255,255,255,.3)}
@@ -1343,18 +1343,19 @@
   .voo{position:absolute;z-index:60;object-fit:contain;pointer-events:none}
 
   /* Navegação discreta (some na capa) */
-  .navs{position:absolute;right:120px;bottom:34px;display:flex;align-items:center;gap:10px;z-index:5;opacity:0;pointer-events:none;transition:opacity .6s}
-  .navs.vis{opacity:.38;pointer-events:auto}.navs:hover{opacity:1}
-  .navs button{width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(252,234,226,.4);background:none;color:var(--creme);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+  .navs{position:absolute;right:120px;bottom:30px;display:flex;align-items:center;gap:12px;z-index:5;opacity:0;pointer-events:none;transition:opacity .6s}
+  .navs.vis{opacity:.5;pointer-events:auto}.navs:hover{opacity:1}
+  .navs button{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(252,234,226,.4);background:none;color:var(--creme);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
   .navs button:hover,.navs button:focus-visible{background:var(--creme);color:var(--navy);outline:none}
-  .navs span{font:600 10px 'Archivo',sans-serif;letter-spacing:.18em;color:var(--creme);min-width:74px;text-align:center;white-space:nowrap}
+  .navs span{font:600 13px 'Archivo',sans-serif;letter-spacing:.16em;color:var(--creme);min-width:96px;text-align:center;white-space:nowrap}
   .navs.claro button{border-color:rgba(22,58,107,.35);color:#163A6B}.navs.claro span{color:#163A6B}
   .navs.claro button:hover,.navs.claro button:focus-visible{background:#163A6B;color:#fff}
   /* Prêmios: botão de apresentação automática (com anel que marca o tempo do slide) */
   .navs #auto{position:relative;margin-right:10px}.navs #auto[hidden]{display:none}
   .navs #auto .pa,.navs.auto #auto .pl{display:none}.navs.auto #auto .pa{display:block}
-  .navs #auto .an{position:absolute;inset:-1.5px;width:26px;height:26px;rotate:-90deg;pointer-events:none;opacity:0}
-  .navs.auto #auto .an{opacity:1}.navs.auto{opacity:.85}
+  .navs #auto .an{position:absolute;inset:-1.5px;width:34px;height:34px;rotate:-90deg;pointer-events:none;opacity:0}
+  .navs.auto #auto .an{opacity:1}
+  .navs button svg{width:15px;height:15px}.navs #auto svg:not(.an){width:13px;height:13px}.navs.auto{opacity:.85}
   .navs #auto .an circle{fill:none;stroke:#E5176D;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:119.4}
 
   @keyframes sobe{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
