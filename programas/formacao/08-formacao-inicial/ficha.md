@@ -15,20 +15,21 @@ Formação de início de ano que alinha as equipes das 16 Gerências Regionais d
 
 ## Conteúdo
 
-Roteiro do bloco (12 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"; cada slide com um layout próprio e mais fotos das equipes regionais):
+Roteiro do bloco (13 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"; cada slide com um layout próprio e mais fotos das equipes regionais):
 
 1. **Abertura** (estilo do portfólio): a logo oficial colorida (tirada do BOLSA.ai) voa do menu ao centro e se acomoda no alto, à esquerda, sobre o lettering "Consolidar Conquistas, Ampliar Avanços" da arte; card azul-claro com a logo e o lettering juntos, o texto padrão do programa e a faixa branca "Eixo I — Formação que impacta"
 2. **01 · Público-alvo** (foto em tela cheia, card vertical escuro como o de 2027, com a logo branca e o lettering): "Gestão regional da rede estadual", texto curto e a lista de quem participa (gerentes regionais, assessores técnicos, chefes do NUDEA, chefes do NUDPE, NUTCI)
 3. **02 · Objetivo** (fundo branco): "Começar o ano letivo alinhados", direto; destaques em azul-céu que se preenchem um a um; três fotos em arco
 4. **03 · Como se organiza** (tela cheia): lista em cinco passos (pauta com a Secretaria → convocação das 16 GREs → dois dias → avaliação diária → certificado e volta à regional); à direita, contadores 16 GREs e 223 municípios e o mapa da Paraíba com as 16 sedes em pontos azuis cintilantes
-5. **04 · Programação** (continua o anterior: a passagem empurra para o lado): Dia 1 e Dia 2 em dois cards objetivos, com a sigla de cada gerência; à direita, carrossel de fotos em pé, estilo shorts
-6. **05 · Materiais produzidos** (fundo branco): camiseta, ecobag, bloco, garrafa térmica, pasta e canetas
-7. **06 · Participação** (um slide em dois passos, foto dos gerentes regionais em tela cheia): primeiro "16/16 gerências regionais alcançadas", com as 16 GREs acendendo; depois abre o painel "quem participou": 75 participantes e o perfil (16 gerentes, 24 assessores, 12 NUDEA, 12 NUDPE, 11 outras funções) com fotos das equipes
-8. **07 · Avaliação:** fotos passando à esquerda; satisfação 9,25 (85% com nota 9 ou 10), médias por dimensão e 100% temas relevantes, 100% diretrizes claras, 98% integração
-9. **08 · Da formação para as escolas** (fundo marinho): 93% preparados para orientar e monitorar as escolas, 97% com encaminhamentos práticos; os encaminhamentos mais citados nas respostas abertas (RPP 11, portaria de lotação 8, quadros, comunicação, metas…) e três frases de quem volta para a regional
-10. **09 · Nas palavras das regionais:** colagem de fotos das equipes e comentários coloridos (pontos fortes citados, sem nomes) e os três temas mais votados
-11. **10 · Investimento:** R$ 16.372,80 e R$ 218 por participante; os custos em quadrados da marca, cada um do tamanho do que custou
-12. **11 · Perspectivas 2027** (tela cheia): manter a formação e os encontros periódicos, aprimorar a comunicação Secretaria → GREs → escolas, consolidar o acompanhamento e os dados, pontualidade e apoio à hospedagem
+5. **04 · Programação** (continua o anterior: a passagem empurra para o lado): "Construída com toda a Secretaria"; a programação é feita em conjunto com as gerências executivas, sem separar por dia. À esquerda, os oito momentos principais com a sigla de cada gerência; cada momento acende junto com o seu registro à direita, onde bolinhas com o nome identificam os participantes (fotos e nomes a inserir)
+6. **05 · Autoridades** (continua o anterior, empurrando para o lado): "Participação de autoridades no evento", com Wilson Filho (secretário de Educação à época, hoje deputado), Edilson de Amorim (SEGEP) e a senadora Daniella Ribeiro (Antes que Aconteça); à direita, as fotos passam e, a partir da segunda, bolinhas com o nome identificam quem é quem (posições e nomes a preencher)
+7. **06 · Materiais produzidos** (fundo branco): camiseta, ecobag, bloco, garrafa térmica, pasta e canetas
+8. **07 · Participação** (um slide em dois passos, foto dos gerentes regionais em tela cheia): primeiro "16/16 gerências regionais alcançadas", com as 16 GREs acendendo; depois abre o painel "quem participou": 75 participantes e o perfil (16 gerentes, 24 assessores, 12 NUDEA, 12 NUDPE, 11 outras funções) com fotos das equipes
+9. **08 · Avaliação:** fotos passando à esquerda; satisfação 9,25 (85% com nota 9 ou 10), médias por dimensão e 100% temas relevantes, 100% diretrizes claras, 98% integração
+10. **09 · Da formação para as escolas** (fundo marinho): 93% preparados para orientar e monitorar as escolas, 97% com encaminhamentos práticos; os encaminhamentos mais citados nas respostas abertas (RPP 11, portaria de lotação 8, quadros, comunicação, metas…) e três frases de quem volta para a regional
+11. **10 · Nas palavras das regionais:** colagem de fotos das equipes e comentários coloridos (pontos fortes citados, sem nomes) e os três temas mais votados
+12. **11 · Investimento:** R$ 16.372,80 e R$ 218 por participante; os custos em quadrados da marca, cada um do tamanho do que custou
+13. **12 · Perspectivas 2027** (tela cheia): manter a formação e os encontros periódicos, aprimorar a comunicação Secretaria → GREs → escolas, consolidar o acompanhamento e os dados, pontualidade e apoio à hospedagem
 
 Fontes: painel "Formação - Inicial das Gerências Regionais de Educação.pdf" (credenciamento e avaliação), planilha de avaliação (60 respostas; só agregados e comentários sem nome), roteiros dos dias 1 e 2, Roteiro_Formacao_GREs_Atualizado.docx e Financeiro_Formacao_de_Gerentes_Regionais.docx. As planilhas de credenciados e de avaliação têm CPFs, nomes e e-mails e não saem desta pasta.
 
@@ -39,4 +40,6 @@ Fontes: painel "Formação - Inicial das Gerências Regionais de Educação.pdf"
 - [ ] Composição dos 75 participantes: 16 + 24 + 12 + 12 = 64; o slide mostra os outros 11 como "outras funções · NUTCI, SEE e outros": confirmar
 - [ ] A 16ª GRE não aparece entre as respostas da avaliação (15 GREs e a SEE responderam)
 - [ ] Dados da edição de 2025, para comparar
+- [ ] Slide 5: fotos de cada momento da programação e os nomes de quem aparece nelas
+- [ ] Slide 6: confirmar a senadora (Daniella Ribeiro) e o cargo atual de Wilson Filho; marcar nas fotos onde está cada autoridade
 - [ ] Responsável na GEFDP
