@@ -19,7 +19,7 @@ Roteiro do bloco (12 slides; identidade quente do workshop: magenta, ameixa, ver
 
 1. **Abertura** (estilo do portfólio): a logo voa do menu ao centro e se acomoda à esquerda, com "¡El español se mueve en la red!"; card creme com a logo magenta, o texto padrão (cita a Lei Estadual nº 11.191/2018) e a lateral "Eixo I — Formação que impacta"
 2. **01 · Público-alvo** (foto da plateia em tela cheia, card ameixa): professores de espanhol das 16 GREs e estudantes de Letras-Espanhol da UFCG
-3. **02 · Objetivo** (fundo creme): "Pôr o ensino de espanhol em movimento", destaques em magenta, a Lei 11.191/2018 em texto simples (sem card) e um álbum de polaroids tortas, com fitinha e legenda em espanhol: a de cima sai voando e volta para o fundo da pilha
+3. **02 · Objetivo** (fundo creme): "Pôr o ensino de espanhol em movimento", destaques em magenta, a Lei 11.191/2018 em texto simples (sem card) e fotos em pé estilo shorts: a principal na frente, uma de cada lado atrás, barrinhas de progresso no alto e legenda em espanhol; a cada 3,6 s passam para a esquerda
 4. **03 · Planejamento** (tela cheia, empurra para o lado): frentes pedagógica e logística, 12 veículos, 6 GREs do Sertão hospedadas na véspera; mapa da Paraíba com as rotas das 16 regionais andando até Campina Grande
 5. **04 · Quando e onde** (continua o anterior): 19 de março de 2025, quarta-feira, Centro de Formação de Professores de Campina Grande, das 8h às 17h; o dia em cinco momentos (seis oficinas em destaque) e três fotos em pé, estilo stories
 6. **05 · Formadores:** UFPB (Ana Berenice Peres Martorelli, Juliana Freire), UEPB (Eneida Gurgel, Kariny Dias, Juliana Dias) e UFCG (Isis Milreu, Allyson Raonne); a homenagem a Gabriel García Márquez; fotos que se revezam
