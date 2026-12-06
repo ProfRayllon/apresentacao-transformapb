@@ -1140,15 +1140,33 @@
   /* E3 · objetivo: fundo creme, destaques em magenta e as fotos em arco */
   .es-ob{background:var(--dc)}
   .es-ob::before{display:none}
-  .es-ob>.es-blob{left:0;right:auto;bottom:0;width:420px;height:420px;transform:scaleX(-1);opacity:.9}
+  .es-ob>.es-blob{left:0;right:auto;bottom:0;width:320px;height:320px;transform:scaleX(-1);opacity:.9}
   .es-ob .ob-t{width:900px}
   .es-ob .d-h2{font-size:96px;line-height:.98;margin:20px 0 44px;color:var(--dn)}
   .es-ob .d-h2 span{font:italic 900 1em 'Fraunces',Georgia,serif;color:var(--ek)}
   .es-ob .ob-p{color:var(--dn);font-size:32px}
   .es-ob .ob-p mark{background-image:linear-gradient(var(--ek),var(--ek))}
-  .ob-lei{display:flex;flex-direction:column;align-self:flex-start;margin:40px 0 0;padding:16px 24px;border-radius:20px;background:#fff;border-left:6px solid var(--er);font:500 17px 'Archivo',sans-serif;color:#6B3A5C;box-shadow:0 14px 30px rgba(63,15,63,.08)}
-  .ob-lei b{font:900 20px 'Archivo',sans-serif;color:var(--dn);margin-bottom:4px}
-  .es .arco{background:var(--ec)}
+  .ob-lei{display:flex;align-items:center;gap:16px;margin:44px 0 0;font:500 19px 'Archivo',sans-serif;color:#7A4A6A}
+  .ob-lei svg{flex:none;width:84px;height:12px;fill:none;stroke:var(--er);stroke-width:3;stroke-linecap:round}
+  .ob-lei b{font-weight:900;color:var(--dn)}
+  /* álbum: polaroids empilhadas e tortas; a de cima sai voando e volta para o fundo da pilha */
+  .alb{position:absolute;left:1170px;top:150px;width:560px;height:700px}
+  .alb figure{position:absolute;inset:0;margin:0;padding:22px 22px 92px;background:#fff;border-radius:6px;box-shadow:0 24px 50px rgba(63,15,63,.2),0 2px 6px rgba(63,15,63,.12);
+    transform:translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg));opacity:0;transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .6s}
+  .alb figure::before{content:'';position:absolute;left:50%;top:-18px;width:150px;height:40px;margin-left:-75px;background:var(--t);opacity:.75;transform:rotate(-4deg);box-shadow:0 2px 4px rgba(0,0,0,.08)}
+  .alb img{width:100%;height:100%;object-fit:cover;display:block;border-radius:2px}
+  .alb figcaption{position:absolute;left:0;right:0;bottom:24px;text-align:center;font:800 30px 'Archivo',sans-serif;font-stretch:108%;color:var(--dn)}
+  .alb figure[data-p="0"]{--r:-3deg;z-index:6}
+  .alb figure[data-p="1"]{--r:5deg;--x:46px;--y:16px;z-index:5}
+  .alb figure[data-p="2"]{--r:-8deg;--x:-54px;--y:26px;z-index:4}
+  .alb figure[data-p="3"]{--r:9deg;--x:70px;--y:-14px;z-index:3}
+  .alb figure[data-p="4"],.alb figure[data-p="5"]{--r:-1deg;--x:0px;--y:10px;z-index:2}
+  .sl.on .alb figure[data-p]{opacity:1}
+  .sl.on .alb figure[data-p="4"],.sl.on .alb figure[data-p="5"]{opacity:0}
+  .alb figure.sai{--x:820px;--y:-140px;--r:24deg;z-index:7;opacity:0;transition:transform .9s cubic-bezier(.65,0,.35,1),opacity .5s ease .4s}
+  .alb figure.pula{transition:none}
+  .sl:not(.on) .alb figure{--y:120px}
+  .sl.on .alb figure{transition-delay:calc(var(--d,0)*1s)}
 
   /* E4 e E5 · planejamento + quando e onde: dois slides ligados (o avanço empurra para o lado) */
   .es.pano{background:var(--dc);box-shadow:0 0 0 2px var(--dc)}
@@ -2770,13 +2788,9 @@
       <div class="d-olho e" style="--d:.3">02 · Objetivo <em>¿Para qué?</em></div>
       <h2 class="d-h2 e" style="--d:.4">Pôr o ensino de espanhol <span>em movimento</span></h2>
       <p class="ob-p e" style="--d:.55">Fortalecer as <mark style="--k:0">práticas pedagógicas</mark> de quem ensina espanhol na rede, com <mark style="--k:1">metodologias ativas</mark>, <mark style="--k:2">cultura e literatura</mark> hispânicas e a <mark style="--k:3">troca de experiências</mark> entre colegas de todo o estado.</p>
-      <p class="ob-lei e" style="--d:.8"><b>Lei Estadual nº 11.191/2018</b>oferta da Língua Espanhola na rede estadual</p>
+      <p class="ob-lei e" style="--d:.8"><svg viewBox="0 0 84 12" aria-hidden="true"><path d="M2 6q5-5 10 0t10 0 10 0 10 0 10 0 10 0 10 0 10 0"/></svg><span><b>Lei Estadual nº 11.191/2018</b> · oferta da Língua Espanhola na rede estadual</span></p>
     </div>
-    <div class="arcos" aria-hidden="true">
-      <figure class="arco" style="--k:0;--x:0px;--h:600px;--b:250px"><img src="assets/espanhol/f-palestra2.jpg" alt="" style="object-position:45% 50%"></figure>
-      <figure class="arco" style="--k:1;--x:262px;--h:760px;--b:160px"><img src="assets/espanhol/f-frida.jpg" alt="" style="object-position:38% 50%"></figure>
-      <figure class="arco" style="--k:2;--x:524px;--h:560px;--b:310px"><img src="assets/espanhol/f-plateia3.jpg" alt="" style="object-position:30% 50%"></figure>
-    </div>
+    <div class="alb" aria-hidden="true"><figure style="--t:var(--ek)"><img src="assets/espanhol/f-frida.jpg" alt="" style="object-position:40% 50%"><figcaption>¡Bienvenidos!</figcaption></figure><figure style="--t:var(--eo)"><img src="assets/espanhol/f-plateia3.jpg" alt="" style="object-position:30% 50%"><figcaption>Profes en acción</figcaption></figure><figure style="--t:var(--er)"><img src="assets/espanhol/f-palestra2.jpg" alt="" style="object-position:45% 50%"><figcaption>La palabra circula</figcaption></figure><figure style="--t:var(--ec)"><img src="assets/espanhol/v-shot2.jpg" alt="" style="object-position:50% 35%"><figcaption>Arte y cultura</figcaption></figure><figure style="--t:var(--ep)"><img src="assets/espanhol/f-grupo.jpg" alt="" style="object-position:50% 40%"><figcaption>Juntos en el escenario</figcaption></figure><figure style="--t:var(--eo)"><img src="assets/espanhol/f-plateia1.jpg" alt="" style="object-position:40% 50%"><figcaption>Aprender entre colegas</figcaption></figure></div>
   </section>
 
   <section class="sl d es pano es-pl" data-bloco="espanhol" data-pano="esplan" aria-label="Planejamento: todo o estado até Campina Grande">
@@ -3155,6 +3169,18 @@
     sec.addEventListener('entra', function () { ir(0); roda(); });
     [].forEach.call(ls, function (li, k) { li.addEventListener('click', function () { ir(k); roda(); }); });
     ir(0);
+  });
+  // Álbum (Español en Movimiento · objetivo): a polaroid de cima sai voando e volta para o fundo da pilha.
+  [].forEach.call(document.querySelectorAll('.alb'), function (al) {
+    var sec = al.closest('.sl'), fs = [].slice.call(al.children), n = fs.length, cur = 0, t;
+    function pos(ent) { fs.forEach(function (f, k) { var q = (k - cur + n) % n; f.dataset.p = q; f.style.setProperty('--d', ent ? (n - q) * .12 + .3 : 0); }); }
+    function vira() {
+      var topo = fs[cur]; topo.classList.add('sai');
+      setTimeout(function () { topo.classList.add('pula'); topo.classList.remove('sai'); cur = (cur + 1) % n; pos(); topo.offsetWidth; topo.classList.remove('pula'); }, 950);
+    }
+    function roda() { clearInterval(t); t = setInterval(function () { if (sec.classList.contains('on')) vira(); }, 3600); }
+    sec.addEventListener('entra', function () { cur = 0; fs.forEach(function (f) { f.classList.remove('sai'); }); pos(true); setTimeout(function () { pos(); }, 1600); roda(); });
+    pos(true);
   });
   // Slides com dois passos (.dois): voltando de um slide adiante, entram já no segundo passo.
   // Participação (Formação Inicial): no segundo passo o painel claro cobre o canto da navegação, que fica escura.
