@@ -1000,23 +1000,20 @@
   .pt-pf>div:last-child{flex:1}
   .pt-g svg{display:block;rotate:-90deg}
   .pt-g circle{fill:none;stroke-width:30}
-  .pt-c{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center}
-  .pt-c b{font:900 54px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em}
-  .pt-c span{margin-top:4px;font:800 13px 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase}
   .pt-d{position:relative;flex:none;width:240px;height:240px}
   .pt-d svg{width:100%;height:100%}
   .pt-d circle{stroke:var(--c);stroke-dasharray:0 100;stroke-dashoffset:var(--o)}
-  .sl.on.fi-res .pt-d circle{stroke-dasharray:var(--p) calc(100 - var(--p));transition:stroke-dasharray .8s cubic-bezier(.22,1,.36,1) calc(var(--k)*.4s + 1.6s)}
+  .sl.on.fi-res .pt-d circle{stroke-dasharray:var(--p) calc(100 - var(--p));transition:stroke-dasharray 1.3s cubic-bezier(.22,1,.36,1) 1.5s}
+  .pt-d svg{opacity:0;scale:.82;transition:opacity .3s,scale .3s}
+  .sl.on.fi-res .pt-d svg{opacity:1;scale:1;transition:opacity .6s ease 1.4s,scale 1.3s cubic-bezier(.22,1,.36,1) 1.4s}
   .pt-l li{opacity:0;translate:-20px 0;transition:opacity .3s,translate .3s}
-  .sl.on.fi-res .pt-l li{opacity:1;translate:none;transition:opacity .5s ease calc(var(--k)*.4s + 1.75s),translate .7s cubic-bezier(.22,1,.36,1) calc(var(--k)*.4s + 1.75s)}
+  .sl.on.fi-res .pt-l li{opacity:1;translate:none;transition:opacity .6s ease 1.7s,translate .8s cubic-bezier(.22,1,.36,1) 1.7s}
   .pt-big{display:flex;align-items:center;gap:30px}
   .pt-big>b{font:900 128px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.04em;color:var(--fa);font-variant-numeric:tabular-nums}
   .pt-big p{margin:0;font:600 21px/1.35 'Archivo',sans-serif;color:#3D5F86}
   .pt-big strong{display:block;margin-bottom:4px;font:900 32px/1.15 'Archivo',sans-serif;color:var(--dn)}
   .pt-h{margin:30px 0 0;padding-top:26px;border-top:2px solid #CFE3F1;font:900 34px 'Archivo',sans-serif;color:var(--dn)}
   .pt-h b{color:var(--fr);font-variant-numeric:tabular-nums}
-  .pt-d .pt-c{inset:0;text-align:center}
-  .pt-d .pt-c span{color:var(--dn)}
   .pt-pf small{display:block;font:900 13px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--dn)}
   .pt-l{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
   .pt-l li{display:flex;align-items:center;gap:14px;font:600 18px/1.25 'Archivo',sans-serif;color:var(--dn)}
@@ -2392,7 +2389,7 @@
           <div class="pt-g">
             <div class="pt-big"><b><span data-v="100" data-ms="1800">100</span>%</b><p><strong>das gerências regionais</strong>16 de 16 GREs na formação,<br>do Litoral ao Sertão</p></div>
             <h3 class="pt-h"><b data-v="75" data-ms="1800">75</b> participantes</h3>
-            <div class="pt-pf"><div class="pt-d"><svg viewBox="0 0 200 200" aria-hidden="true"><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fa);--p:20.53;--o:0.00;--k:0"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fr);--p:31.20;--o:-21.33;--k:1"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fv);--p:15.20;--o:-53.33;--k:2"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fo);--p:15.20;--o:-69.33;--k:3"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fl);--p:13.87;--o:-85.33;--k:4"/></svg><div class="pt-c"><span>por<br>perfil</span></div></div><div><small>Perfil de quem participou</small><ul class="pt-l"><li style="--c:var(--fa);--k:0"><b>16</b><span>gerentes regionais</span><em>21%</em></li><li style="--c:var(--fr);--k:1"><b>24</b><span>assessores técnicos</span><em>32%</em></li><li style="--c:var(--fv);--k:2"><b>12</b><span>chefes do NUDEA</span><em>16%</em></li><li style="--c:var(--fo);--k:3"><b>12</b><span>chefes do NUDPE</span><em>16%</em></li><li style="--c:var(--fl);--k:4"><b>11</b><span>outras funções · NUTCI, SEE e outros</span><em>15%</em></li></ul></div></div>
+            <div class="pt-pf"><div class="pt-d"><svg viewBox="0 0 200 200" aria-hidden="true"><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fa);--p:20.53;--o:0.00;--k:0"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fr);--p:31.20;--o:-21.33;--k:1"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fv);--p:15.20;--o:-53.33;--k:2"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fo);--p:15.20;--o:-69.33;--k:3"/><circle pathLength="100" r="80" cx="100" cy="100" style="--c:var(--fl);--p:13.87;--o:-85.33;--k:4"/></svg></div><div><small>Perfil de quem participou</small><ul class="pt-l"><li style="--c:var(--fa);--k:0"><b>16</b><span>gerentes regionais</span><em>21%</em></li><li style="--c:var(--fr);--k:1"><b>24</b><span>assessores técnicos</span><em>32%</em></li><li style="--c:var(--fv);--k:2"><b>12</b><span>chefes do NUDEA</span><em>16%</em></li><li style="--c:var(--fo);--k:3"><b>12</b><span>chefes do NUDPE</span><em>16%</em></li><li style="--c:var(--fl);--k:4"><b>11</b><span>outras funções · NUTCI, SEE e outros</span><em>15%</em></li></ul></div></div>
           </div>
           <p class="ast">Credenciados nos dois dias de formação, das 16 gerências regionais.</p>
         </div>
