@@ -1149,20 +1149,16 @@
   .ob-lei{display:flex;align-items:center;gap:16px;margin:44px 0 0;font:500 19px 'Archivo',sans-serif;color:#7A4A6A}
   .ob-lei svg{flex:none;width:84px;height:12px;fill:none;stroke:var(--er);stroke-width:3;stroke-linecap:round}
   .ob-lei b{font-weight:900;color:var(--dn)}
-  /* três fotos em pé passando em loop: a do meio grande e nítida, as dos lados menores e foscas */
-  .alb{position:absolute;left:1228px;top:150px;width:434px;height:772px}
-  .alb figure{position:absolute;inset:0;margin:0;border-radius:30px;overflow:hidden;box-shadow:0 30px 60px rgba(63,15,63,.28);
-    transform:translate(var(--x,0),var(--y,0)) scale(var(--s,1));opacity:0;transition:transform 1s cubic-bezier(.65,0,.35,1),opacity .8s,filter 1s}
+  /* três fotos em pé, do mesmo tamanho, lado a lado, passando em loop para a esquerda */
+  .alb{position:absolute;left:1012px;top:210px;width:834px;height:660px;overflow:hidden;border-radius:28px}
+  .alb .tr{display:flex;gap:18px;height:100%}
+  .alb .tr.anda{transition:transform 1.1s cubic-bezier(.65,0,.35,1);transform:translateX(-284px)}
+  .alb figure{flex:none;width:266px;height:100%;margin:0;border-radius:28px;overflow:hidden;opacity:0;transform:translateY(80px);transition:opacity .8s,transform .9s cubic-bezier(.22,1,.36,1)}
   .alb img{width:100%;height:100%;object-fit:cover;display:block}
-  .alb figure[data-p="0"]{z-index:3}
-  .alb figure[data-p="1"]{--x:250px;--s:.8;z-index:2;filter:blur(3px) saturate(.6) brightness(1.08)}
-  .alb figure[data-p="2"]{--x:-250px;--s:.8;z-index:2;filter:blur(3px) saturate(.6) brightness(1.08)}
-  .sl.on .alb figure[data-p="0"]{opacity:1}
-  .sl.on .alb figure[data-p="1"],.sl.on .alb figure[data-p="2"]{opacity:.5}
-  .sl.on .alb figure.sai{--x:-420px;--s:.6;opacity:0;z-index:1}
-  .alb figure.pula{transition:none;--x:420px;--s:.6;opacity:0 !important;z-index:1}
-  .sl:not(.on) .alb figure{--y:120px}
-  .sl.on .alb figure{transition-delay:calc(var(--d,0)*1s)}
+  .sl.on .alb figure{opacity:1;transform:none}
+  .sl.on .alb figure:nth-child(1){transition-delay:.4s}
+  .sl.on .alb figure:nth-child(2){transition-delay:.55s}
+  .sl.on .alb figure:nth-child(3){transition-delay:.7s}
 
   /* E4 e E5 · planejamento + quando e onde: dois slides ligados (o avanço empurra para o lado) */
   .es.pano{background:var(--dc);box-shadow:0 0 0 2px var(--dc)}
@@ -3166,18 +3162,14 @@
     [].forEach.call(ls, function (li, k) { li.addEventListener('click', function () { ir(k); roda(); }); });
     ir(0);
   });
-  // Fotos em loop (Español en Movimiento · objetivo): três fotos em pé; a da direita vem para o meio e cresce, a do meio vai para a esquerda e fica fosca.
+  // Fotos em loop (Español en Movimiento · objetivo): três fotos do mesmo tamanho, lado a lado, andando uma casa para a esquerda.
   [].forEach.call(document.querySelectorAll('.alb'), function (al) {
-    var sec = al.closest('.sl'), fs = [].slice.call(al.querySelectorAll('figure')), n = fs.length, cur = 0, t;
-    function pos(ent) { fs.forEach(function (f, k) { var q = (k - cur + n) % n; f.dataset.p = q; f.style.setProperty('--d', ent ? (q === 0 ? .6 : .4) : 0); }); }
-    function vira() {
-      var sai = fs[(cur + n - 1) % n]; sai.classList.add('sai');
-      cur = (cur + 1) % n; fs.forEach(function (f) { if (f !== sai) f.dataset.p = (fs.indexOf(f) - cur + n) % n; });
-      setTimeout(function () { sai.classList.add('pula'); sai.classList.remove('sai'); sai.dataset.p = (fs.indexOf(sai) - cur + n) % n; sai.offsetWidth; sai.classList.remove('pula'); }, 700);
-    }
-    function roda() { clearInterval(t); t = setInterval(function () { if (sec.classList.contains('on')) vira(); }, 3200); }
-    sec.addEventListener('entra', function () { cur = 0; fs.forEach(function (f) { f.classList.remove('sai', 'pula'); }); pos(true); setTimeout(function () { pos(); }, 1600); roda(); });
-    pos(true);
+    var sec = al.closest('.sl'), tr = document.createElement('div'), t; tr.className = 'tr';
+    [].slice.call(al.children).forEach(function (f) { tr.appendChild(f); });
+    [].slice.call(tr.children).forEach(function (f) { tr.appendChild(f.cloneNode(true)); });
+    al.appendChild(tr);
+    function anda() { tr.classList.add('anda'); setTimeout(function () { tr.classList.remove('anda'); tr.appendChild(tr.firstElementChild); }, 1150); }
+    sec.addEventListener('entra', function () { clearInterval(t); t = setInterval(function () { if (sec.classList.contains('on')) anda(); }, 3000); });
   });
   // Slides com dois passos (.dois): voltando de um slide adiante, entram já no segundo passo.
   // Participação (Formação Inicial): no segundo passo o painel claro cobre o canto da navegação, que fica escura.
