@@ -805,26 +805,35 @@
   .fi-marca .mk{width:104px;height:104px}
   .fi-marca b{display:block;font:900 30px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:.01em;color:var(--dn)}
   .fi-marca span{display:block;margin-top:6px;font:600 17px/1.25 'Archivo',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--dk)}
-  .lema-fi{margin:0;font:800 34px/1.25 'Archivo',sans-serif;color:#fff}
-  .lema-fi em{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:900;font-size:1.3em;color:var(--dy)}
   .fi-canto{position:absolute;right:84px;top:64px;width:96px;height:96px;z-index:3}
 
   /* F1 · abertura: a logo chega ao centro e se acomoda; o lema entra embaixo */
-  .fi-abre .d-logo{left:770px;top:250px;width:380px;height:470px;object-fit:contain}
-  .fi-abre.on.assentado .d-logo{transform:translate(-560px,-240px) scale(.5)}
-  .fi-abre .d-letter{left:200px;top:480px;width:430px}
-  .fi-abre .d-card{display:flex;flex-direction:column;justify-content:center;padding-top:0}
-  .fi-abre .d-card .d-olho{margin-top:40px}
-  .fi-abre .d-card .lead{font-size:32px}
-  .fi-abre .d-card .d-txt{font-size:21px}
-  .fi-abre .d-card .lombada{width:46px}
+  .fi-abre .d-logo{left:810px;top:337px;width:300px;height:406px;object-fit:contain}
+  .fi-abre.on.assentado .d-logo{transform:translate(-540px,-262px) scale(.42)}
+  .fi-abre .d-letter{left:110px;top:400px;width:620px;height:auto}
+  .fi-abre .d-card{display:flex;flex-direction:column;justify-content:center;padding:0 150px 0 110px;background:#C6E4FB}
+  .fi-abre .fi-marca{gap:26px}
+  .fi-abre .fi-marca .mk{width:112px;height:112px}
+  .fi-abre .fi-marca .mk rect{fill:var(--fa);stroke:#C6E4FB}
+  .fi-abre .fi-marca b{font-size:40px;color:var(--fa)}
+  .fi-abre .fi-marca span{font-size:24px;font-weight:500;letter-spacing:.02em;color:var(--fa)}
+  .fi-abre .d-card .d-txt{margin-top:70px;font-size:23px;line-height:1.62;color:#0E2C6B}
+  .fi-abre .d-card .d-txt b{color:#0E2C6B;font-weight:800}
+  .fi-abre .d-card .lombada{width:46px;background:#fff}
+  .fi-abre .d-card .lombada span{writing-mode:vertical-rl;transform:rotate(180deg);font:600 15px 'Archivo',sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#8A9BB8;white-space:nowrap}
+  .fi-abre .d-card .lombada b{color:var(--dn);font-weight:800}
 
   /* F2 · público-alvo: foto em tela cheia, card com os cargos */
-  .fi .d-tagc.pa{justify-content:center}
-  .fi .d-tagc.pa .mk{width:120px;height:120px;margin-bottom:40px}
+  .fi .d-tagc.pa{top:auto;bottom:90px;left:90px;width:780px;padding:52px 60px 56px;background:#C6E4FB;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;box-shadow:0 40px 90px rgba(4,30,70,.45)}
+  .fi .d-tagc.pa .mk{width:76px;height:76px;margin:0 0 26px}
+  .fi .d-tagc.pa .mk rect{stroke:#C6E4FB}
+  .fi .d-tagc.pa .d-olho{color:var(--ds)}
+  .fi .d-tagc.pa .d-h2{color:var(--dn);font-size:56px}
+  .fi .d-tagc.pa .d-txt{color:#0E2C6B;font-size:22px}
+  .fi .d-tagc.pa .d-txt b{color:var(--dn)}
   .cargos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-  .cargos span{padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.2);font:700 17px 'Archivo',sans-serif;color:#fff}
-  .cargos span b{color:var(--dy);font-weight:900;margin-right:4px}
+  .cargos span{padding:11px 18px;border-radius:12px;background:#fff;font:700 18px 'Archivo',sans-serif;color:var(--dn)}
+  .cargos span b{color:var(--fr);font-weight:900;margin-right:5px}
 
   /* F3 · território: as 16 GREs no mapa, uma a uma; da Secretaria à escola */
   .fi-ter .esq{position:absolute;left:0;top:0;bottom:0;width:690px;padding:90px 40px 0 100px}
@@ -1378,7 +1387,7 @@
       <button class="prog" type="button" data-prog="talk" title="Talk & Learn · Workshop de inglês" style="--h:56px"><img src="assets/programas/talk-learn.png" alt="Talk &amp; Learn · Workshop de inglês"></button>
       <button class="prog" type="button" data-prog="espanhol" title="Español en Movimiento · Workshop de espanhol" style="--h:52px"><img src="assets/programas/espanhol.png" alt="Español en Movimiento · Workshop de espanhol"></button>
       <button class="prog" type="button" data-prog="diretores" title="Formação Continuada de Diretores Escolares" style="--h:62px"><img src="assets/programas/diretores.png" alt="Formação Continuada de Diretores Escolares"></button>
-      <button class="prog" type="button" data-prog="inicial" title="Formação Inicial das Gerências Regionais" style="--h:62px"><img src="assets/programas/formacao-inicial.png" alt="Formação Inicial das Gerências Regionais"></button>
+      <button class="prog" type="button" data-prog="inicial" title="Formação Inicial das Gerências Regionais" style="--h:62px"><img src="assets/programas/formacao-inicial.png?v=2" alt="Formação Inicial das Gerências Regionais"></button>
       <button class="prog" type="button" data-prog="hibrida" title="Educação Híbrida na Paraíba" style="--h:56px"><img src="assets/programas/educacao-hibrida.png" alt="Educação Híbrida na Paraíba"></button>
       <button class="prog" type="button" data-prog="estagio" title="Estágio Docente" style="--h:56px"><img src="assets/programas/estagio-docente.png" alt="Estágio Docente"></button>
       <button class="prog" type="button" data-prog="conexao" title="Conexão Mundo Professores" style="--h:54px"><img src="assets/programas/conexao-mundo.png" alt="Conexão Mundo Professores"></button>
@@ -1390,7 +1399,7 @@
       <button class="prog" type="button" data-prog="talk" title="Talk & Learn · Workshop de inglês" style="--h:56px" tabindex="-1" aria-hidden="true"><img src="assets/programas/talk-learn.png" alt=""></button>
       <button class="prog" type="button" data-prog="espanhol" title="Español en Movimiento · Workshop de espanhol" style="--h:52px" tabindex="-1" aria-hidden="true"><img src="assets/programas/espanhol.png" alt=""></button>
       <button class="prog" type="button" data-prog="diretores" title="Formação Continuada de Diretores Escolares" style="--h:62px" tabindex="-1" aria-hidden="true"><img src="assets/programas/diretores.png" alt=""></button>
-      <button class="prog" type="button" data-prog="inicial" title="Formação Inicial das Gerências Regionais" style="--h:62px" tabindex="-1" aria-hidden="true"><img src="assets/programas/formacao-inicial.png" alt=""></button>
+      <button class="prog" type="button" data-prog="inicial" title="Formação Inicial das Gerências Regionais" style="--h:62px" tabindex="-1" aria-hidden="true"><img src="assets/programas/formacao-inicial.png?v=2" alt=""></button>
       <button class="prog" type="button" data-prog="hibrida" title="Educação Híbrida na Paraíba" style="--h:56px" tabindex="-1" aria-hidden="true"><img src="assets/programas/educacao-hibrida.png" alt=""></button>
       <button class="prog" type="button" data-prog="estagio" title="Estágio Docente" style="--h:56px" tabindex="-1" aria-hidden="true"><img src="assets/programas/estagio-docente.png" alt=""></button>
       <button class="prog" type="button" data-prog="conexao" title="Conexão Mundo Professores" style="--h:54px" tabindex="-1" aria-hidden="true"><img src="assets/programas/conexao-mundo.png" alt=""></button>
@@ -1451,7 +1460,7 @@
           <button class="tile" type="button" data-prog="talk" style="--i:2;--h:64px" tabindex="-1"><img src="assets/programas/talk-learn.png" alt=""><span>Talk &amp; Learn</span></button>
           <button class="tile" type="button" data-prog="espanhol" style="--i:3;--h:60px" tabindex="-1"><img src="assets/programas/espanhol.png" alt=""><span>Español en Movimiento</span></button>
           <button class="tile" type="button" data-prog="diretores" style="--i:4;--h:88px" tabindex="-1"><img src="assets/programas/diretores.png" alt=""><span>Formação de Diretores</span></button>
-          <button class="tile" type="button" data-prog="inicial" style="--i:5;--h:88px" tabindex="-1"><img src="assets/programas/formacao-inicial.png" alt=""><span>Formação Inicial</span></button>
+          <button class="tile" type="button" data-prog="inicial" style="--i:5;--h:88px" tabindex="-1"><img src="assets/programas/formacao-inicial.png?v=2" alt=""><span>Formação Inicial</span></button>
           <button class="tile" type="button" data-prog="estagio" style="--i:6;--h:64px" tabindex="-1"><img src="assets/programas/estagio-docente.png" alt=""><span>Estágio Docente</span></button>
           <button class="tile" type="button" data-prog="conexao" style="--i:7;--h:62px" tabindex="-1"><img src="assets/programas/conexao-mundo.png" alt=""><span>Conexão Mundo</span></button>
           <button class="tile premios" type="button" data-prog="nota" style="--i:8" tabindex="-1" aria-label="Prêmios: Professor Nota 1000, Escola Nota 1000 e Melhores do Ano"><span class="logos"><img src="assets/programas/professor-nota-1000.png" alt="" style="--h:66px"><img src="assets/programas/escola-nota-1000.png" alt="" style="--h:66px"><img src="assets/programas/melhores-do-ano.png" alt="" style="--h:72px"></span><span>Prêmios · Professor Nota 1000 · Escola Nota 1000 · Melhores do Ano</span></button>
@@ -2201,21 +2210,19 @@
   <!-- ===================== Bloco · Formação Inicial das Gerências Regionais de Educação ===================== -->
   <!-- Entra pela logo da Formação Inicial (faixa da capa ou slide 5); ao final, → volta ao slide 5 com a frente de Formação aberta. -->
   <section class="sl d fi d-abre fi-abre" data-bloco="inicial" aria-label="Formação Inicial das Gerências Regionais de Educação">
-    <img class="d-logo" src="assets/programas/formacao-inicial.png" alt="Formação Inicial das Gerências Regionais">
-    <p class="d-letter lema-fi">Consolidar <em>conquistas</em>,<br>ampliar <em>avanços</em></p>
+    <img class="d-logo" src="assets/inicial/logo-branca.png" alt="Formação Inicial das Gerências Regionais de Educação">
+    <img class="d-letter" src="assets/inicial/lettering.png" alt="Consolidar conquistas, ampliar avanços">
     <div class="d-card">
-      <div class="fi-marca"><svg class="mk" viewBox="-3 -3 106 106" aria-hidden="true"><rect x="0" y="0" width="30" height="30" rx="6" fill="#E62470" style="--i:0"/><rect x="0" y="35" width="30" height="30" rx="6" fill="#0697D0" style="--i:1"/><rect x="35" y="35" width="30" height="30" rx="6" fill="#67B032" style="--i:2"/><rect x="0" y="70" width="30" height="30" rx="6" fill="#EE6A52" style="--i:3"/><rect x="35" y="70" width="30" height="30" rx="6" fill="#F09346" style="--i:4"/><rect x="70" y="70" width="30" height="30" rx="6" fill="#A6CC7A" style="--i:5"/></svg><div><b>FORMAÇÃO INICIAL</b><span>das Gerências Regionais<br>de Educação</span></div></div>
-      <div class="d-olho">Formação das 16 GREs</div>
-      <p class="lead">Fortalece as equipes que articulam as políticas educacionais e acompanham sua implementação nos territórios.</p>
-      <p class="d-txt">Reunindo <b>gerentes regionais e equipes técnicas</b>, incluindo núcleos como o NUDEA e o NUDPE, a formação promove o alinhamento de diretrizes pedagógicas e operacionais, o planejamento das ações, o acompanhamento de <b>metas e indicadores</b> e a integração dos fluxos de trabalho entre <b>Secretaria, gerências regionais e escolas</b>. Uma gestão mais articulada e estratégica, conectando as políticas educacionais às necessidades da rede em todas as regiões da Paraíba.</p>
-      <div class="lombada ft" aria-hidden="true"></div>
+      <div class="fi-marca"><svg class="mk" viewBox="-3 -3 106 106" aria-hidden="true"><rect x="0" y="0" width="30" height="30" rx="6" fill="#E62470" style="--i:0"/><rect x="0" y="35" width="30" height="30" rx="6" fill="#0697D0" style="--i:1"/><rect x="35" y="35" width="30" height="30" rx="6" fill="#67B032" style="--i:2"/><rect x="0" y="70" width="30" height="30" rx="6" fill="#EE6A52" style="--i:3"/><rect x="35" y="70" width="30" height="30" rx="6" fill="#F09346" style="--i:4"/><rect x="70" y="70" width="30" height="30" rx="6" fill="#A6CC7A" style="--i:5"/></svg><div><b>FORMAÇÃO INICIAL</b><span>das Gerências Regionais</span></div></div>
+      <p class="d-txt">A <b>Formação das Gerências Regionais de Educação</b> fortalece a atuação das equipes responsáveis por articular as políticas educacionais e acompanhar sua implementação nos territórios. Reunindo gerentes regionais e equipes técnicas, incluindo núcleos como o <b>NUDEA</b> e o <b>NUDPE</b>, as formações promovem o alinhamento de diretrizes pedagógicas e operacionais, o planejamento das ações, o acompanhamento de metas e indicadores e a integração dos fluxos de trabalho entre Secretaria, gerências regionais e escolas. A iniciativa contribui para uma <b>gestão mais articulada e estratégica</b>, conectando as políticas educacionais às necessidades da <b>Rede Estadual em todas as regiões da Paraíba.</b></p>
+      <div class="lombada" aria-hidden="true"><span>Eixo I — <b>Formação que impacta</b></span></div>
     </div>
   </section>
 
   <section class="sl d fi" data-bloco="inicial" aria-label="Público-alvo">
     <div class="tk-cheia">
       <div class="foto"><img src="assets/inicial/f-capa.jpg" alt="Gerentes regionais e equipes técnicas reunidos no auditório, com as ecobags do Antes que Aconteça" style="object-position:50% 40%"></div>
-      <div class="d-tagc pa e" style="--d:.5;top:100px;bottom:100px;left:100px;width:620px">
+      <div class="d-tagc pa e" style="--d:.5">
         <svg class="mk" viewBox="-3 -3 106 106" aria-hidden="true"><rect x="0" y="0" width="30" height="30" rx="6" fill="#E62470" style="--i:0"/><rect x="0" y="35" width="30" height="30" rx="6" fill="#0697D0" style="--i:1"/><rect x="35" y="35" width="30" height="30" rx="6" fill="#67B032" style="--i:2"/><rect x="0" y="70" width="30" height="30" rx="6" fill="#EE6A52" style="--i:3"/><rect x="35" y="70" width="30" height="30" rx="6" fill="#F09346" style="--i:4"/><rect x="70" y="70" width="30" height="30" rx="6" fill="#A6CC7A" style="--i:5"/></svg>
         <div class="d-olho">01 · Público-alvo</div>
         <h2 class="d-h2">Quem conduz a rede em cada região</h2>

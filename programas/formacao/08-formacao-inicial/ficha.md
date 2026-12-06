@@ -4,7 +4,7 @@
 |---|---|
 | **Frente** | Formação |
 | **Status** | ☑ Institucionalizado · ☐ Aguardando autorização · ☐ Em desenvolvimento (2027) |
-| **Logo** | `assets/programas/formacao-inicial.png` (menu) · `assets/inicial/` (bloco) |
+| **Logo** | `assets/programas/formacao-inicial.png` (menu) · `assets/inicial/` (bloco: logo-branca.png e lettering.png gerados do BOLSA.ai) |
 | **Apresentação atual** | bloco `inicial` no index.html (`index.html#inicial`) |
 | **Responsável na GEFDP** | |
 | **Público** | Gerentes regionais e equipes técnicas das 16 GREs (assessores técnicos, chefes do NUDEA, do NUDPE e do NUTCI) |
@@ -17,8 +17,8 @@ Formação de início de ano que alinha as equipes das 16 Gerências Regionais d
 
 Roteiro do bloco (15 slides, edição 2026; identidade da formação: azul-céu e os seis quadrados coloridos em escada, com o lema "Consolidar conquistas, ampliar avanços"):
 
-1. **Abertura:** a logo voa do menu ao centro e se acomoda à esquerda, com o lema; o card traz a marca colorida (os quadrados entram um a um) e o texto padrão do programa
-2. **01 · Público-alvo** (foto em tela cheia): quem conduz a rede em cada região; cargos em etiquetas (16 gerentes regionais, assessores técnicos, NUDEA, NUDPE, NUTCI)
+1. **Abertura** (estilo do portfólio): a logo oficial (tirada do BOLSA.ai) voa do menu ao centro e se acomoda no alto, à esquerda, sobre o lettering "Consolidar Conquistas, Ampliar Avanços" da arte; card azul-claro com a marca em azul, o texto padrão do programa e a faixa branca "Eixo I — Formação que impacta"
+2. **01 · Público-alvo** (foto em tela cheia, card azul-claro compacto embaixo, à esquerda): quem conduz a rede em cada região; cargos em etiquetas (16 gerentes regionais, assessores técnicos, NUDEA, NUDPE, NUTCI)
 3. **02 · Território:** mapa da Paraíba com as sedes das 16 GREs, que acendem uma a uma, e o contador até 16 ("de 16 GREs com equipe na formação"); à esquerda, a cadeia Secretaria → 16 GREs → escolas
 4. **03 · Objetivo:** "Começar o ano letivo alinhados", com destaques nas cores da marca e fotos passando
 5. **04 · Como se organiza:** fluxo em seis passos (pauta com as gerências → convocação das 16 GREs → credenciamento → dois dias de formação → avaliação ao fim de cada dia → certificado no dia seguinte) e a faixa "cada GRE leva as diretrizes às suas escolas"
