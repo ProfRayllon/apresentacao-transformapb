@@ -1149,30 +1149,30 @@
   .ob-lei{display:flex;align-items:center;gap:16px;margin:44px 0 0;font:500 19px 'Archivo',sans-serif;color:#7A4A6A}
   .ob-lei svg{flex:none;width:84px;height:12px;fill:none;stroke:var(--er);stroke-width:3;stroke-linecap:round}
   .ob-lei b{font-weight:900;color:var(--dn)}
-  /* shorts: três vídeos em pé, o principal na frente e os outros dois atrás, dos lados; passam para a esquerda */
-  .alb{position:absolute;left:1250px;top:190px;width:410px;height:728px}
-  .alb figure{position:absolute;inset:0;margin:0;border-radius:30px;overflow:hidden;background:var(--dn);box-shadow:0 30px 60px rgba(63,15,63,.28);
+  /* shorts: celulares em leque, o principal na frente e dois de cada lado, menores; passam para a esquerda */
+  .alb{position:absolute;left:1290px;top:190px;width:340px;height:700px}
+  .alb figure{position:absolute;inset:0;margin:0;border:9px solid #241024;border-radius:44px;overflow:hidden;background:#241024;box-shadow:0 30px 60px rgba(63,15,63,.3);
     transform:translate(var(--x,0),var(--y,0)) scale(var(--s,1));opacity:0;transition:transform .9s cubic-bezier(.65,0,.35,1),opacity .7s,filter .9s}
-  .alb img{width:100%;height:100%;object-fit:cover;display:block}
-  .alb figure::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(40,8,40,.85))}
-  .alb figcaption{position:absolute;left:28px;right:80px;bottom:30px;z-index:2;font:800 32px/1.1 'Archivo',sans-serif;font-stretch:108%;color:#fff}
-  .alb figcaption::before{content:'#EspañolEnMovimiento';display:flex;align-items:center;gap:10px;margin-bottom:12px;font:600 17px 'Archivo',sans-serif;font-stretch:100%;color:rgba(255,241,232,.9)}
-  .alb .ui{position:absolute;right:20px;bottom:34px;z-index:2;display:grid;gap:20px}
+  .alb img{width:100%;height:100%;object-fit:cover;display:block;border-radius:34px}
+  .alb figure::after{content:'';position:absolute;inset:0;border-radius:34px;background:linear-gradient(rgba(40,8,40,.35),transparent 18%,transparent 52%,rgba(40,8,40,.9))}
+  .alb .pb{position:absolute;left:22px;right:22px;top:18px;z-index:2;height:4px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+  .alb .pb::after{content:'';display:block;height:100%;width:0;background:#fff}
+  .alb figure.ag .pb::after{width:100%;transition:width 3.6s linear}
+  .alb .who{position:absolute;left:22px;bottom:118px;z-index:2;display:flex;align-items:center;gap:10px;font:700 17px 'Archivo',sans-serif;color:#fff}
+  .alb .who i{width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:linear-gradient(135deg,var(--ek),var(--eo));display:grid;place-items:center;font:900 15px 'Archivo',sans-serif;font-style:normal}
+  .alb figcaption{position:absolute;left:22px;right:74px;bottom:30px;z-index:2;font:800 27px/1.12 'Archivo',sans-serif;color:#fff}
+  .alb .ui{position:absolute;right:16px;bottom:172px;z-index:2;display:grid;gap:22px}
   .alb .ui svg{width:36px;height:36px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 2px 4px rgba(0,0,0,.3))}
-  .alb .ui svg:first-child{fill:var(--er);stroke:var(--er)}
-  .alb figure .ui,.alb figure figcaption{opacity:0;transition:opacity .5s}
-  .alb figure[data-p="0"] .ui,.alb figure[data-p="0"] figcaption{opacity:1;transition-delay:.5s}
+  .alb figure[data-p="0"] .ui svg:first-child{fill:var(--er);stroke:var(--er)}
   .alb figure[data-p="0"]{z-index:5}
-  .alb figure[data-p="1"]{--x:250px;--s:.76;z-index:4;filter:brightness(.62) saturate(.85)}
-  .alb figure.esq{--x:-250px;--s:.76;z-index:4;filter:brightness(.62) saturate(.85)}
-  .alb figure.fora-e{--x:-430px;--s:.55;z-index:1}
-  .alb figure.fora-d{--x:430px;--s:.55;z-index:1}
-  .sl.on .alb figure[data-p="0"],.sl.on .alb figure[data-p="1"],.sl.on .alb figure.esq{opacity:1}
-  .alb .bar{position:absolute;left:0;right:0;top:-30px;display:flex;gap:6px}
-  .alb .bar i{flex:1;height:5px;border-radius:3px;background:rgba(63,15,63,.15);overflow:hidden}
-  .alb .bar i::after{content:'';display:block;height:100%;width:0;background:var(--ek)}
-  .alb .bar i.ja::after{width:100%}
-  .alb .bar i.ag::after{width:100%;transition:width 3.6s linear}
+  .alb figure[data-p="pd"]{--x:190px;--s:.84;z-index:4;filter:brightness(.82)}
+  .alb figure[data-p="pe"]{--x:-190px;--s:.84;z-index:4;filter:brightness(.82)}
+  .alb figure[data-p="ld"]{--x:305px;--s:.68;z-index:3;filter:brightness(.66)}
+  .alb figure[data-p="le"]{--x:-305px;--s:.68;z-index:3;filter:brightness(.66)}
+  .alb figure[data-p="fe"]{--x:-430px;--s:.5;z-index:1}
+  .alb figure[data-p="fd"]{--x:430px;--s:.5;z-index:1}
+  .sl.on .alb figure:not([data-p="fe"]):not([data-p="fd"]){opacity:1}
+  .alb figure.pula{transition:none}
   .sl:not(.on) .alb figure{--y:120px}
   .sl.on .alb figure{transition-delay:calc(var(--d,0)*1s)}
 
@@ -3178,21 +3178,20 @@
     [].forEach.call(ls, function (li, k) { li.addEventListener('click', function () { ir(k); roda(); }); });
     ir(0);
   });
-  // Shorts (Español en Movimiento · objetivo): o vídeo principal na frente, um de cada lado; a cada 3,6 s passam para a esquerda.
+  // Shorts (Español en Movimiento · objetivo): celulares em leque, o principal na frente; a cada 3,6 s passam para a esquerda.
   [].forEach.call(document.querySelectorAll('.alb'), function (al) {
     var sec = al.closest('.sl'), fs = [].slice.call(al.querySelectorAll('figure')), n = fs.length, cur = 0, t;
-    var UI = '<div class="ui"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4 3 11l7 2 2 7z"/></svg></div>';
-    fs.forEach(function (f) { f.insertAdjacentHTML('beforeend', UI); });
-    var bar = document.createElement('div'); bar.className = 'bar'; bar.innerHTML = new Array(n + 1).join('<i></i>'); al.appendChild(bar);
-    var bs = [].slice.call(bar.children);
+    var EXT = '<span class="pb"></span><span class="who"><i>EM</i>Español en Movimiento</span><div class="ui"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4 3 11l7 2 2 7z"/></svg></div>';
+    fs.forEach(function (f) { f.insertAdjacentHTML('beforeend', EXT); });
+    var NOME = { 0: '0', 1: 'pd', 2: 'ld' }; NOME[n - 1] = 'pe'; NOME[n - 2] = 'le';
     function pos(ent) {
       fs.forEach(function (f, k) {
-        var q = (k - cur + n) % n; f.dataset.p = q;
-        f.classList.toggle('esq', q === n - 1); f.classList.toggle('fora-e', q === n - 2); f.classList.toggle('fora-d', q > 1 && q < n - 2);
-        f.style.setProperty('--d', ent ? (q === 0 ? .55 : .35) : 0);
+        var q = (k - cur + n) % n, p = NOME[q] || 'fe';
+        if (p === 'ld' && f.dataset.p === 'fe') { f.classList.add('pula'); f.dataset.p = 'fd'; f.offsetWidth; f.classList.remove('pula'); }
+        f.dataset.p = p; f.classList.remove('ag');
+        f.style.setProperty('--d', ent ? (q === 0 ? .6 : q === 1 || q === n - 1 ? .45 : .3) : 0);
       });
-      bs.forEach(function (b, k) { b.classList.remove('ag'); b.classList.toggle('ja', k < cur); });
-      bs[cur].offsetWidth; setTimeout(function () { bs[cur].classList.add('ag'); }, 30);
+      var c = fs[cur]; c.offsetWidth; setTimeout(function () { c.classList.add('ag'); }, 40);
     }
     function roda() { clearInterval(t); t = setInterval(function () { if (sec.classList.contains('on')) { cur = (cur + 1) % n; pos(); } }, 3600); }
     sec.addEventListener('entra', function () { cur = 0; pos(true); setTimeout(function () { fs.forEach(function (f) { f.style.setProperty('--d', 0); }); }, 1600); roda(); });
