@@ -1392,17 +1392,37 @@
   .tf-abre .d-card .d-txt{position:relative;margin-top:26px;font-size:23px;line-height:1.62}
   .tf-abre .d-card .d-txt b{color:var(--tv)}
 
-  /* T2 · roteiro: as seis partes, a primeira acesa */
-  .tf-rot .rot-t{position:absolute;left:150px;top:110px}
-  .tf-rot .d-h2{font-size:72px}
-  .rot-l{position:absolute;left:150px;right:150px;top:350px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:22px 40px}
-  .rot-l li{position:relative;display:flex;align-items:center;gap:28px;padding:40px 38px;border-radius:28px;background:rgba(255,255,255,.08);border:2px solid rgba(232,166,255,.22)}
-  .rot-l i{flex:none;font:900 54px/1 'Archivo',sans-serif;font-stretch:125%;font-style:normal;color:rgba(232,166,255,.5)}
-  .rot-l b{display:block;font:800 27px/1.2 'Archivo',sans-serif;color:#fff}
-  .rot-l span{display:block;margin-top:6px;font:400 18px/1.4 'Archivo',sans-serif;color:rgba(246,239,255,.65)}
-  .rot-l li.ag{background:#fff;border-color:#fff;box-shadow:0 30px 60px rgba(30,0,70,.35)}
-  .rot-l li.ag i{color:var(--tp)}.rot-l li.ag b{color:var(--dn)}.rot-l li.ag span{color:#6B4A85}
-  .rot-l em{position:absolute;right:24px;top:-14px;padding:6px 16px;border-radius:20px;background:var(--tp);font:800 13px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:#fff}
+  /* T2 · público-alvo: a capa da campanha (o professor entre "Trans" e "Forma") e a tag ao lado */
+  .tf-pub{background:radial-gradient(ellipse 60% 90% at 55% 42%,#A32BB0 0%,rgba(163,43,176,0) 72%),radial-gradient(ellipse 60% 90% at 0% 75%,#4F1A9E 0%,rgba(79,26,158,0) 75%),#6A1FB0}
+  .tcp{position:absolute;left:0;top:0;width:1920px;height:1080px;transform:translateX(-330px)}
+  .tcp>*{position:absolute}
+  .tcp-t{left:389px;top:517px;width:362px;z-index:2}
+  .tcp-p{left:200px;top:56px;width:1536px;z-index:3}
+  .tcp-f{left:770px;top:517px;width:752px;z-index:5;filter:drop-shadow(0 8px 20px rgba(30,0,60,.38))}
+  .tcp-e{left:1176px;top:645px;width:348px;height:44px;box-sizing:border-box;border:2px solid #FFF1F1;border-radius:999px;display:flex;align-items:center;justify-content:center;font:400 24px 'Archivo',sans-serif;letter-spacing:.3em;color:#FFF1F1;z-index:5}
+  .tcp img{display:block;width:100%}
+  .tcp-g{position:absolute;inset:0;z-index:1;background:url(assets/capa-final/grao.png);mix-blend-mode:overlay;opacity:.2;pointer-events:none}
+  .tcp-t>div,.tcp-f>div{position:relative}
+  .tcp-l{position:absolute;inset:0;background:linear-gradient(105deg,rgba(233,166,255,0) 40%,#E9A6FF 50%,rgba(233,166,255,0) 60%) no-repeat;background-size:300% 100%;background-position:120% 0}
+  .tcp-t .tcp-l{-webkit-mask:url(assets/capa-final/trans-nome.png) center/100% 100% no-repeat;mask:url(assets/capa-final/trans-nome.png) center/100% 100% no-repeat}
+  .tcp-f .tcp-l{-webkit-mask:url(assets/capa-final/forma-nome.png) center/100% 100% no-repeat;mask:url(assets/capa-final/forma-nome.png) center/100% 100% no-repeat}
+  .tcp-p,.tcp-t,.tcp-f,.tcp-e{opacity:0;transition:opacity .4s,translate .4s,scale .4s}
+  .tcp-p{scale:.96;translate:0 60px;transform-origin:50% 100%}
+  .tcp-t{translate:-80px 0}.tcp-f{translate:80px 0}.tcp-e{translate:0 24px}
+  .sl.on .tcp-p{opacity:1;scale:1;translate:none;transition:opacity .9s ease .15s,translate 1.4s cubic-bezier(.22,1,.36,1) .15s,scale 1.4s cubic-bezier(.22,1,.36,1) .15s}
+  .sl.on .tcp-t,.sl.on .tcp-f{opacity:1;translate:none;transition:opacity .9s ease .6s,translate 1.4s cubic-bezier(.22,1,.36,1) .6s}
+  .sl.on .tcp-f{transition-delay:.8s}
+  .sl.on .tcp-e{opacity:1;translate:none;transition:opacity .8s ease 1.1s,translate 1s cubic-bezier(.22,1,.36,1) 1.1s}
+  .sl.on .tcp-t>div{animation:cpE 9s ease-in-out 2s infinite alternate}.sl.on .tcp-f>div{animation:cpD 9s ease-in-out 2s infinite alternate}
+  .sl.on .tcp-l{animation:cpL 7s ease-in-out 2.4s infinite}
+  @keyframes cpE{to{transform:translateX(-16px)}}@keyframes cpD{to{transform:translateX(16px)}}@keyframes cpL{0%{background-position:120% 0}32%,100%{background-position:-20% 0}}
+  .tf .d-tagc{background:rgba(46,8,69,.62);border-color:rgba(232,166,255,.4);z-index:6}
+  .tf .d-tagc .d-olho{color:var(--tl)}.tf .d-tagc .d-olho em{color:#fff}
+  .tf .d-tagc .d-txt{color:rgba(246,239,255,.88)}.tf .d-tagc .d-txt b{color:#fff}
+  .tf .d-tagc.pv{left:auto;right:110px;top:90px;bottom:90px;width:580px}
+  .tf .d-tagc.pv .simb{height:auto;width:380px;margin-bottom:auto}
+  .tf .d-tagc.pv .d-h2{font-size:50px;margin-bottom:18px}
+  .tf .d-tagc.pv .d-txt{font-size:20px;line-height:1.5}
 
   /* T3 · conceito: seis ideias à esquerda; painel violeta com as letras e o trecho do edital */
   .con-t{position:absolute;left:110px;top:100px;width:960px}
@@ -3166,18 +3186,30 @@
     </div>
   </section>
 
-  <section class="sl d tf tf-rot" data-bloco="transforma" aria-label="O Transforma em seis partes">
-    <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
-    <div class="rot-t">
-      <div class="d-olho e" style="--d:.2">Transforma Educação PB · <em>roteiro</em></div>
-      <h2 class="d-h2 e" style="--d:.3">Seis partes para contar o programa</h2>
+  <section class="sl d tf tf-pub" data-bloco="transforma" aria-label="Público-alvo">
+    <div class="tcp-g" aria-hidden="true"></div>
+    <div class="tcp" aria-hidden="true">
+      <div class="tcp-t"><div><img src="assets/capa-final/trans-nome.png" alt=""><div class="tcp-l"></div></div></div>
+      <div class="tcp-p"><img src="assets/capa-final/personagem.png" alt=""></div>
+      <div class="tcp-f"><div><img src="assets/capa-final/forma-nome.png" alt=""><div class="tcp-l"></div></div></div>
+      <div class="tcp-e">EDUCAÇÃO PB</div>
     </div>
-    <ol class="rot-l"><li class="e ag" style="--d:0.45"><i>01</i><div><b>O Transforma Educação PB hoje</b><span>Identidade, relevância, abrangência e estrutura atual</span></div><em>agora</em></li><li class="e" style="--d:0.55"><i>02</i><div><b>2025 · Implementação</b><span>Construção e execução do primeiro ciclo formativo</span></div></li><li class="e" style="--d:0.65"><i>03</i><div><b>2026 · Expansão e consolidação</b><span>Ampliação curricular, tecnológica e operacional</span></div></li><li class="e" style="--d:0.75"><i>04</i><div><b>Evolução comparativa · 2025 × 2026</b><span>Produção, resultados, investimentos e capacidade de atendimento</span></div></li><li class="e" style="--d:0.85"><i>05</i><div><b>Impacto e relevância político-institucional</b><span>Alcance territorial, valorização profissional e fortalecimento da política</span></div></li><li class="e" style="--d:0.95"><i>06</i><div><b>2027 · Perspectivas e autonomia tecnológica</b><span>Continuidade, expansão, investimentos e ambiente virtual próprio</span></div></li></ol>
+    <div class="d-tagc pv e" style="--d:1.2">
+      <img class="simb" src="assets/transforma-roxo-crop.png" alt="Transforma Educação PB">
+      <div class="d-olho">01 · Público-alvo</div>
+      <h2 class="d-h2">Os professores da rede estadual</h2>
+      <p class="d-txt">Os cursos são destinados aos <b>docentes da rede estadual de ensino da Paraíba</b>, de todas as áreas do conhecimento, nas escolas das <b>16 Gerências Regionais</b>, do Litoral ao Sertão.</p>
+      <ul class="pv-l">
+        <li style="--c:var(--tp)">Docentes da rede estadual</li>
+        <li style="--c:var(--tl)">Todas as áreas do conhecimento</li>
+        <li style="--c:#fff">16 GREs, cerca de 600 escolas</li>
+      </ul>
+    </div>
   </section>
 
   <section class="sl d tf tf-con nclaro" data-bloco="transforma" aria-label="Conceito e finalidade">
     <div class="con-t">
-      <div class="d-olho e" style="--d:.3">01 · Conceito e finalidade</div>
+      <div class="d-olho e" style="--d:.3">02 · Conceito e finalidade</div>
       <h2 class="d-h2 e" style="--d:.4">Uma política estadual de <span>formação continuada</span></h2>
       <ul class="con-l"><li class="e" style="--d:0.60"><i><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></i><div><b>Política estadual</b><span>de formação continuada da rede</span></div></li><li class="e" style="--d:0.70"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 4 2 4 5"/></svg></i><div><b>Democratização</b><span>do acesso à formação</span></div></li><li class="e" style="--d:0.80"><i><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10 8.5v4l3.5-2z"/></svg></i><div><b>Tecnologias educacionais</b><span>a serviço do ensino e da aprendizagem</span></div></li><li class="e" style="--d:0.90"><i><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></i><div><b>Larga escala</b><span>atendimento a toda a rede, ao mesmo tempo</span></div></li><li class="e" style="--d:1.00"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></i><div><b>Alinhamento</b><span>às políticas educacionais da Secretaria</span></div></li><li class="e" style="--d:1.10"><i><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg></i><div><b>Valorização</b><span>dos profissionais da educação</span></div></li></ul>
     </div>
@@ -3190,7 +3222,7 @@
   <section class="sl d tf pano tf-vid" data-bloco="transforma" data-pano="tfplat" aria-label="Formação em plataformas digitais: videoaulas">
     <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
     <div class="vid-t">
-      <div class="d-olho e" style="--d:.3">02 · Como chega ao professor</div>
+      <div class="d-olho e" style="--d:.3">03 · Como chega ao professor</div>
       <h2 class="d-h2 e" style="--d:.4">Formação em <span>plataformas digitais</span></h2>
       <p class="d-txt e" style="--d:.55">Cada curso é feito de <b>videoaulas</b> gravadas por professores formadores, com materiais e atividades no ambiente virtual. O profissional estuda <b>no seu tempo, de onde estiver</b>, sem sair da escola.</p>
       <ul class="vid-c e" style="--d:.7"><li>Videoaulas</li><li>Materiais</li><li>Atividades</li><li>Tutoria</li></ul>
@@ -3205,7 +3237,7 @@
   <section class="sl d tf pano tf-ava" data-bloco="transforma" data-pano="tfplat" aria-label="O ambiente virtual de aprendizagem">
     <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
     <div class="ava-t">
-      <div class="d-olho e" style="--d:.3">02 · Como chega ao professor</div>
+      <div class="d-olho e" style="--d:.3">03 · Como chega ao professor</div>
       <h2 class="d-h2 e" style="--d:.4">Tudo num <span>ambiente virtual</span></h2>
       <p class="d-txt e" style="--d:.55">Hoje os cursos estão no ambiente virtual da <b>RIEH</b>, a Rede de Inovação para Educação Híbrida. Ali o cursista encontra as suas turmas, assiste às aulas, faz as atividades e acompanha o próprio progresso.</p>
       <ol class="ava-l e" style="--d:.7"><li data-i="0"><i>1</i>Meus cursos</li><li data-i="1"><i>2</i>A turma</li><li data-i="2"><i>3</i>A aula</li></ol>
@@ -3219,7 +3251,7 @@
 
   <section class="sl d tf tf-dim conta nclaro" data-bloco="transforma" aria-label="Dimensão e abrangência estadual">
     <div class="dim-t">
-      <div class="d-olho e" style="--d:.3">03 · Dimensão e abrangência</div>
+      <div class="d-olho e" style="--d:.3">04 · Dimensão e abrangência</div>
       <h2 class="d-h2 e" style="--d:.4">Do Litoral ao Sertão, <span>a rede inteira</span></h2>
       <div class="dim-n">
         <div class="e" style="--d:.6"><b><span data-v="16" data-ms="1800">16</span></b><span>Gerências Regionais</span></div>
@@ -3236,7 +3268,7 @@
 
   <section class="sl d tf tf-est nclaro" data-bloco="transforma" aria-label="Estrutura organizacional">
     <div class="est-t">
-      <div class="d-olho e" style="--d:.3">04 · Estrutura organizacional</div>
+      <div class="d-olho e" style="--d:.3">05 · Estrutura organizacional</div>
       <h2 class="d-h2 e" style="--d:.4">Uma equipe para <span>cada etapa</span></h2>
     </div>
     <div class="est-c e" style="--d:.55">
@@ -3251,7 +3283,7 @@
   <section class="sl d tf tf-pro" data-bloco="transforma" aria-label="Processo metodológico">
     <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
     <div class="pro-t">
-      <div class="d-olho e" style="--d:.3">05 · Processo metodológico</div>
+      <div class="d-olho e" style="--d:.3">06 · Processo metodológico</div>
       <h2 class="d-h2 e" style="--d:.4">Do planejamento ao resultado, <span>um ciclo</span></h2>
     </div>
     <div class="pro-f">
