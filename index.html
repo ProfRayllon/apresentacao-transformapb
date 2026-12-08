@@ -1973,6 +1973,11 @@
   .navs.claro button{border-color:rgba(22,58,107,.35);color:#163A6B}.navs.claro span{color:#163A6B}
   .navs.claro button:hover,.navs.claro button:focus-visible{background:#163A6B;color:#fff}
   /* Prêmios: botão de apresentação automática (com anel que marca o tempo do slide) */
+  .navs #antiga{display:flex;align-items:center;gap:8px;margin-right:14px;padding:0 16px;height:34px;border-radius:17px;border:1.5px solid rgba(252,234,226,.4);font:600 13px 'Archivo',sans-serif;letter-spacing:.06em;color:var(--creme);text-decoration:none;white-space:nowrap}
+  .navs #antiga[hidden]{display:none}
+  .navs #antiga svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .navs #antiga:hover,.navs #antiga:focus-visible{background:var(--creme);color:var(--navy);outline:none}
+  .navs.claro #antiga{border-color:rgba(22,58,107,.35);color:#163A6B}.navs.claro #antiga:hover{background:#163A6B;color:#fff}
   .navs #auto{position:relative;margin-right:10px}.navs #auto[hidden]{display:none}
   .navs #auto .pa,.navs.auto #auto .pl{display:none}.navs.auto #auto .pa{display:block}
   .navs #auto .an{position:absolute;inset:-1.5px;width:34px;height:34px;rotate:-90deg;pointer-events:none;opacity:0}
@@ -3528,7 +3533,7 @@
     </div>
   </section>
 
-  <div class="navs" id="navs"><button type="button" id="auto" aria-label="Apresentação automática" aria-pressed="false" hidden><svg class="pl" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg><svg class="pa" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg><svg class="an" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/></svg></button><button type="button" id="ant" aria-label="Slide anterior"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span id="cont">02 / 05</span><button type="button" id="prox" aria-label="Próximo slide"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="navs" id="navs"><a id="antiga" href="Transforma%20Educacao%20PB%202026.dc.html?v=32" target="_blank" rel="noopener" title="Abre a apresentação anterior do Transforma numa nova aba" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Apresentação anterior</a><button type="button" id="auto" aria-label="Apresentação automática" aria-pressed="false" hidden><svg class="pl" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg><svg class="pa" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg><svg class="an" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/></svg></button><button type="button" id="ant" aria-label="Slide anterior"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span id="cont">02 / 05</span><button type="button" id="prox" aria-label="Próximo slide"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
 </div>
 
 <script>
@@ -3615,6 +3620,7 @@
     if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
     if (atual.dataset.pano && atual.dataset.pano === el.dataset.pano) panorama(atual, el);
     atual.classList.remove('on'); el.classList.add('on'); atual = el;
+    document.getElementById('antiga').hidden = el.dataset.bloco !== 'transforma';
     navs.classList.toggle('vis', el !== TR.main[0]); navs.classList.toggle('claro', (el.classList.contains('pano') && !el.classList.contains('tf')) || el.classList.contains('nclaro'));
     document.getElementById('cont').textContent = (trilho !== 'main' ? NOME[trilho] + ' · ' : '') + ('0' + (cur + 1)).slice(-2) + ' / ' + ('0' + L.length).slice(-2);
     el.dispatchEvent(new Event('entra'));
