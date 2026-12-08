@@ -24,7 +24,7 @@ Política estadual de formação continuada dos profissionais da educação da r
 
 Identidade do programa: violeta `#6A0AC4`, rosa `#EE2280`, lilás `#E8A6FF` e ameixa; as letras "cinéticas" da arte (Archivo em larguras e pesos diferentes) mudam devagar de largura e de peso. Nesta parte não entram o sistema nem os cursos.
 
-1. **Abertura** (estilo do portfólio): a logo voa do menu ao centro e se acomoda no alto, à esquerda, sobre "Formar quem educa, em toda a Paraíba"; card lilás com a logo ameixa, o texto do que é o programa (base: item 1.2 do edital) e a lateral "Eixo I — Formação que impacta"; letras cinéticas em volta
+1. **Abertura** (estilo do portfólio, fundo violeta granulado com brilhos azul e rosa): a logo voa do menu ao centro e se acomoda no alto, à esquerda; embaixo dela, a diagramação original das letras (`materiais/COMPLEMENTO_3`, em branco com o "a" rosa, em `assets/transforma/diagramacao.png`); card lilás com a logo ameixa, "Formar quem educa, em toda a Paraíba", o texto do que é o programa (base: item 1.2 do edital) e a lateral "Eixo I — Formação que impacta"
 2. **Roteiro:** as seis partes da apresentação, com a primeira acesa ("agora")
 3. **01 · Conceito e finalidade** (fundo claro): política estadual, democratização do acesso, tecnologias educacionais, larga escala, alinhamento às políticas da Secretaria, valorização dos profissionais; painel violeta com as letras e o trecho do edital (item 1.2)
 4. **02 · Formação em plataformas digitais** (empurra para o lado): os primeiros 15 s de uma videoaula (Legislação Educacional), sem som, com botão para ligar o som

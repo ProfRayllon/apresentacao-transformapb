@@ -1380,15 +1380,16 @@
   .tf .lombada b{color:#fff;font-weight:800}
 
   /* T1 · abertura: a logo chega ao centro e se acomoda; o card lilás explica o programa */
+  .tf-abre{background:radial-gradient(900px 700px at 8% 100%,rgba(46,40,220,.75),transparent 70%),radial-gradient(800px 600px at 100% 0%,rgba(238,34,128,.28),transparent 70%),radial-gradient(700px 600px at 30% 10%,rgba(150,40,240,.6),transparent 70%),#5A08B4}
+  .tf-grao{position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -.25'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)'/%3E%3C/svg%3E")}
   .tf-abre .d-logo{left:410px;top:452px;width:1100px;height:193px;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(30,0,70,.4))}
-  .tf-abre.on.assentado .d-logo{transform:translate(-575px,-240px) scale(.56)}
-  .tf-abre .d-letter{left:110px;top:420px;width:620px}
-  .tf-abre .d-letter span{display:block;font:800 16px 'Archivo',sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--tl)}
-  .tf-abre .d-letter b{display:block;margin-top:16px;font:900 56px/1.04 'Archivo',sans-serif;font-stretch:115%;color:#fff}
+  .tf-abre.on.assentado .d-logo{transform:translate(-520px,-360px) scale(.6)}
+  .tf-diag{position:absolute;left:118px;top:300px;height:690px;width:auto;opacity:0;translate:0 40px;filter:drop-shadow(0 20px 40px rgba(30,0,70,.35));transition:opacity .4s,translate .4s}
+  .tf-abre.assentado .tf-diag{opacity:1;translate:none;transition:opacity 1s ease .8s,translate 1.3s cubic-bezier(.22,1,.36,1) .8s}
   .tf-abre .d-card{display:flex;flex-direction:column;justify-content:center;padding:0 150px 0 100px;background:var(--dc);box-shadow:0 50px 110px rgba(30,0,70,.5)}
-  .tf-abre .d-card .tf-a{right:40px;bottom:-60px;opacity:.95}
   .tf-abre .d-card .marca{height:auto;width:560px;position:relative}
-  .tf-abre .d-card .d-txt{position:relative;margin-top:50px;font-size:23px;line-height:1.62}
+  .tf-abre .d-card .lead{margin:56px 0 0;font:900 40px/1.1 'Archivo',sans-serif;font-stretch:112%;color:var(--tp);text-wrap:balance}
+  .tf-abre .d-card .d-txt{position:relative;margin-top:26px;font-size:23px;line-height:1.62}
   .tf-abre .d-card .d-txt b{color:var(--tv)}
 
   /* T2 · roteiro: as seis partes, a primeira acesa */
@@ -3154,12 +3155,12 @@
 
     <!-- ===== Bloco · Transforma Educação PB · parte 1: o que é ===== -->
   <section class="sl d tf d-abre tf-abre" data-bloco="transforma" aria-label="Transforma Educação PB">
-    <div class="tf-k " aria-hidden="true"><span class="l" style="left:-30px;top:-150px;font-size:380px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="w o" style="left:300px;top:-200px;font-size:360px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="w" style="left:560px;top:-190px;font-size:330px;--w0:100%;--w1:125%;--g0:900;--g1:800;--t:8s;--k:2">S</span><span class="l" style="left:860px;top:-120px;font-size:300px;--w0:62%;--w1:62%;--g0:300;--g1:500;--t:10s;--k:3">/</span><span class="w" style="left:1060px;top:-200px;font-size:330px;--w0:125%;--w1:80%;--g0:900;--g1:900;--t:9s;--k:4">n</span><span class="w" style="left:1420px;top:-150px;font-size:320px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:5">t</span><span class="w o" style="left:1640px;top:-230px;font-size:330px;--w0:125%;--w1:100%;--g0:300;--g1:100;--t:10s;--k:6">o</span><span class="p" style="left:-40px;top:690px;font-size:420px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:8s;--k:9">a</span><span class="w" style="left:330px;top:880px;font-size:300px;--w0:125%;--w1:90%;--g0:900;--g1:900;--t:9s;--k:10">n</span><span class="l o" style="left:560px;top:900px;font-size:300px;--w0:62%;--w1:80%;--g0:100;--g1:300;--t:11s;--k:11">m</span><span class="w" style="left:840px;top:920px;font-size:300px;--w0:62%;--w1:62%;--g0:200;--g1:100;--t:12s;--k:12">T</span><span class="w" style="left:1040px;top:930px;font-size:300px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:8s;--k:13">a</span><span class="w" style="left:1300px;top:900px;font-size:320px;--w0:100%;--w1:125%;--g0:900;--g1:700;--t:9s;--k:14">S</span><span class="l" style="left:1560px;top:930px;font-size:300px;--w0:100%;--w1:62%;--g0:900;--g1:700;--t:10s;--k:15">f</span><span class="l" style="left:1720px;top:700px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:16">m</span></div>
+    <div class="tf-grao" aria-hidden="true"></div>
     <img class="d-logo" src="assets/transforma-roxo-crop.png" alt="Transforma Educação PB 2026">
-    <div class="d-letter"><span>Formação continuada · rede estadual</span><b>Formar quem educa, em toda a Paraíba</b></div>
+    <img class="tf-diag" src="assets/transforma/diagramacao.png" alt="" aria-hidden="true">
     <div class="d-card">
-      <span class="tf-a" aria-hidden="true">a</span>
       <img class="marca" src="assets/transforma-rosa-crop.png" alt="">
+      <p class="lead">Formar quem educa, em toda a Paraíba</p>
       <p class="d-txt">O <b>Transforma Educação PB</b> é a política estadual de formação continuada dos profissionais da educação da Paraíba, conduzida pela GEFDP. Organiza-se em <b>cursos por áreas do conhecimento e formações de caráter geral</b>, com base na BNCC, em trilhas formativas interdisciplinares e transversais. Por meio de <b>plataformas digitais</b>, com videoaulas, ambiente virtual e tutoria, chega a professores de todas as regionais, com foco no fortalecimento das práticas pedagógicas.</p>
       <div class="lombada tf-lb" aria-hidden="true"><span>Eixo I — <b>Formação que impacta</b></span></div>
     </div>
