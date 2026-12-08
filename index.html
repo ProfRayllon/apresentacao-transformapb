@@ -1438,21 +1438,26 @@
   .tf-obj .foto::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 45%,transparent 45%,rgba(106,10,196,.9) 100%);mix-blend-mode:color;pointer-events:none}
   .tf-obj .fonte{position:absolute;left:100px;bottom:70px;font:700 14px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9A7FB5}
 
-  /* T3 · conceito: seis ideias à esquerda; painel violeta com as letras e o trecho do edital */
-  .con-t{position:absolute;left:110px;top:100px;width:960px}
-  .tf-con .d-h2{font-size:70px;margin-bottom:56px}
-  .con-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  .con-l li{display:flex;align-items:center;gap:22px;padding:36px 28px;border-radius:26px;background:#fff;box-shadow:0 14px 34px rgba(46,8,69,.07)}
-  .con-l i{flex:none;width:62px;height:62px;border-radius:20px;background:var(--tv);display:flex;align-items:center;justify-content:center}
-  .con-l li:nth-child(3n+2) i{background:var(--tp)}.con-l li:nth-child(3n) i{background:var(--dn)}
-  .con-l svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .con-l b{display:block;font:800 24px/1.2 'Archivo',sans-serif;color:var(--dn)}
-  .con-l span{display:block;margin-top:4px;font:400 18px/1.35 'Archivo',sans-serif;color:#6B4A85}
-  .con-p{position:absolute;left:1150px;top:56px;right:56px;bottom:56px;border-radius:48px;background:var(--tv);overflow:hidden}
-  .con-p blockquote{position:absolute;left:56px;right:56px;bottom:56px;margin:0;padding:36px 38px;border-radius:30px;background:rgba(46,8,69,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:2px solid rgba(232,166,255,.3)}
-  .con-p p{margin:0;font:500 25px/1.45 'Archivo',sans-serif;color:#fff}
-  .con-p p b{font-weight:800;color:var(--tl)}
-  .con-p cite{display:block;margin-top:18px;font:600 14px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:rgba(232,166,255,.8)}
+  /* T4 · política estadual: card branco, texto centralizado e o fluxo das seis ideias numa linha que se acende */
+  .tf-con .cartao{background:#fff}
+  .con-c{position:absolute;left:150px;right:196px;top:110px;text-align:center}
+  .con-c .d-olho{color:var(--tv)}
+  .con-c .d-h2{color:var(--dn);font-size:66px;margin:22px 0 30px}
+  .con-c .d-h2 span{color:var(--tp)}
+  .con-c p{margin:0 auto;max-width:1060px;font:400 25px/1.55 'Archivo',sans-serif;color:#3A1458}
+  .con-c p b{font-weight:800;color:var(--tv)}
+  .con-f{position:absolute;left:70px;right:116px;top:570px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr)}
+  .con-f::before,.con-f::after{content:'';position:absolute;left:calc(100%/12);right:calc(100%/12);top:47px;height:4px;border-radius:4px;background:#EDE3F8}
+  .con-f::after{background:linear-gradient(90deg,var(--tv),var(--tp));transform:scaleX(0);transform-origin:0 50%;transition:transform .3s}
+  .sl.on .con-f::after{transform:none;transition:transform 2.6s cubic-bezier(.65,0,.35,1) .9s}
+  .con-f li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 14px}
+  .con-f i{position:relative;z-index:1;width:98px;height:98px;border-radius:50%;background:#fff;border:3px solid var(--tv);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px #fff}
+  .con-f li:nth-child(even) i{border-color:var(--tp)}
+  .con-f svg{width:40px;height:40px;fill:none;stroke:var(--tv);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .con-f li:nth-child(even) svg{stroke:var(--tp)}
+  .con-f em{position:absolute;top:-12px;right:calc(50% - 60px);width:32px;height:32px;border-radius:50%;background:var(--dn);font:900 14px/32px 'Archivo',sans-serif;font-style:normal;color:#fff}
+  .con-f b{display:block;margin-top:30px;font:800 23px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .con-f span{display:block;margin-top:10px;font:400 18px/1.4 'Archivo',sans-serif;color:#6B4A85}
 
   /* T4 · videoaulas: o trecho do vídeo numa tela grande; o som liga no botão */
   .vid-t{position:absolute;left:110px;top:150px;width:560px}
@@ -3234,15 +3239,15 @@
     </div>
   </section>
 
-  <section class="sl d tf tf-con nclaro" data-bloco="transforma" aria-label="Conceito e finalidade">
-    <div class="con-t">
-      <div class="d-olho e" style="--d:.3">03 · Conceito e finalidade</div>
-      <h2 class="d-h2 e" style="--d:.4">Uma política estadual de <span>formação continuada</span></h2>
-      <ul class="con-l"><li class="e" style="--d:0.60"><i><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></i><div><b>Política estadual</b><span>de formação continuada da rede</span></div></li><li class="e" style="--d:0.70"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 4 2 4 5"/></svg></i><div><b>Democratização</b><span>do acesso à formação</span></div></li><li class="e" style="--d:0.80"><i><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10 8.5v4l3.5-2z"/></svg></i><div><b>Tecnologias educacionais</b><span>a serviço do ensino e da aprendizagem</span></div></li><li class="e" style="--d:0.90"><i><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></i><div><b>Larga escala</b><span>atendimento a toda a rede, ao mesmo tempo</span></div></li><li class="e" style="--d:1.00"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></i><div><b>Alinhamento</b><span>às políticas educacionais da Secretaria</span></div></li><li class="e" style="--d:1.10"><i><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg></i><div><b>Valorização</b><span>dos profissionais da educação</span></div></li></ul>
-    </div>
-    <div class="con-p">
-      <div class="tf-k " aria-hidden="true"><span class="l" style="left:-40px;top:-110px;font-size:420px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="w o" style="left:330px;top:-60px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="w" style="left:-60px;top:330px;font-size:330px;--w0:125%;--w1:110%;--g0:900;--g1:900;--t:10s;--k:2">R</span><span class="p" style="left:330px;top:560px;font-size:420px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:8s;--k:3">a</span><span class="l" style="left:250px;top:330px;font-size:260px;--w0:62%;--w1:62%;--g0:300;--g1:500;--t:10s;--k:4">/</span><span class="w" style="left:-30px;top:780px;font-size:330px;--w0:125%;--w1:80%;--g0:900;--g1:900;--t:9s;--k:5">n</span><span class="l" style="left:440px;top:860px;font-size:300px;--w0:100%;--w1:125%;--g0:900;--g1:700;--t:9s;--k:6">S</span></div>
-      <blockquote class="e" style="--d:.9"><p>“Cursos por áreas do conhecimento e formações de caráter geral, destinados aos docentes da rede estadual, <b>com foco no fortalecimento das práticas pedagógicas</b>.”</p><cite>Edital SEE-PB/ParaíbaTEC nº 004/2026 · item 1.2</cite></blockquote>
+  <section class="sl d tf tf-con nclaro" data-bloco="transforma" aria-label="Política estadual de formação continuada">
+    <div class="cartao">
+      <div class="con-c">
+        <div class="d-olho e" style="--d:.3">03 · Por que uma política estadual</div>
+        <h2 class="d-h2 e" style="--d:.4">Formação continuada como <span>política pública</span></h2>
+        <p class="e" style="--d:.55">Mais do que uma oferta de cursos, o Transforma é uma <b>política de Estado</b>: uma mesma proposta formativa, alinhada às prioridades da Secretaria, que chega a <b>todos os professores da rede</b> por meio da tecnologia e valoriza quem está na sala de aula.</p>
+      </div>
+      <ul class="con-f"><li class="e" style="--d:0.90"><i><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><em>1</em></i><b>Política estadual</b><span>uma proposta única para toda a rede</span></li><li class="e" style="--d:1.35"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 4 2 4 5"/></svg><em>2</em></i><b>Democratização</b><span>acesso à formação em todas as regionais</span></li><li class="e" style="--d:1.80"><i><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10 8.5v4l3.5-2z"/></svg><em>3</em></i><b>Tecnologias educacionais</b><span>videoaulas, ambiente virtual e tutoria</span></li><li class="e" style="--d:2.25"><i><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><em>4</em></i><b>Larga escala</b><span>toda a rede formada ao mesmo tempo</span></li><li class="e" style="--d:2.70"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><em>5</em></i><b>Alinhamento</b><span>às políticas educacionais da Secretaria</span></li><li class="e" style="--d:3.15"><i><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg><em>6</em></i><b>Valorização</b><span>dos profissionais da educação</span></li></ul>
+      <div class="lombada tf-lb" aria-hidden="true"><span>Eixo I — <b>Formação que impacta</b></span></div>
     </div>
   </section>
 
