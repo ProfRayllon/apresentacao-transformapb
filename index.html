@@ -1624,9 +1624,9 @@
 
   /* T6 · alcance: o número sobe enquanto as regionais acendem no mapa, do Sertão ao Litoral */
   .tf-alc{background:radial-gradient(900px 700px at 100% 100%,rgba(46,40,220,.55),transparent 70%),radial-gradient(800px 600px at 0% 0%,rgba(238,34,128,.22),transparent 70%),#5A08B4}
-  .alc-t{position:absolute;left:110px;top:230px;width:720px}
-  .alc-t .d-h2{font-size:72px;margin:0;white-space:nowrap}
-  .alc-n{margin:56px 0 0;font:900 168px/.9 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}
+  .alc-t{position:absolute;left:140px;top:170px;width:720px}
+  .alc-t .d-h2{font-size:72px;line-height:1.02;margin:26px 0 0;white-space:nowrap}
+  .alc-n{margin:44px 0 0;font:900 168px/.9 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}
   .alc-c{margin:26px 0 0;font:400 32px/1.3 'Archivo',sans-serif;color:rgba(246,239,255,.86)}
   .alc-c b{display:block;font-weight:800;color:var(--tl)}
   .alc-g{display:flex;align-items:center;gap:14px;margin:44px 0 0;font:500 22px 'Archivo',sans-serif;color:rgba(246,239,255,.75)}
@@ -1645,24 +1645,144 @@
   @keyframes alcOnda{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
   .alc-m text{font:800 18px 'Archivo',sans-serif;fill:#fff;text-anchor:middle}
 
-  /* T6b · cursos: os oito cursos nos três eixos formativos */
-  .cur-t{position:absolute;left:110px;right:110px;top:110px;display:flex;align-items:flex-end;justify-content:space-between}
-  .tf-cur .d-h2{font-size:72px;margin:0}
-  .cur-h{display:flex;gap:18px}
-  .cur-h p{margin:0;padding:18px 26px;border-radius:24px;background:#fff;box-shadow:0 10px 26px rgba(46,8,69,.07);font:500 17px 'Archivo',sans-serif;color:#6B4A85}
-  .cur-h b{display:block;font:900 40px/1.05 'Archivo',sans-serif;font-stretch:115%;color:var(--tv)}
-  .cur-h p+p b{color:var(--tp)}
-  .cur-g{position:absolute;left:110px;right:110px;top:300px;bottom:120px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
-  .cur-e{display:flex;flex-direction:column;padding:38px 36px 32px;border-radius:40px;color:#fff}
-  .cur-v{background:var(--tv)}.cur-p{background:var(--tp)}.cur-d{background:var(--dn)}
-  .cur-e>small{font:700 17px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-  .cur-e>b{margin-top:10px;font:900 46px/1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.01em}
-  .cur-e ul{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
-  .cur-e li{display:flex;align-items:center;gap:16px;padding:10px 18px 10px 10px;border-radius:20px;background:rgba(255,255,255,.12);font:700 20px/1.25 'Archivo',sans-serif}
-  .cur-e li img{flex:none;width:62px;height:62px;border-radius:16px;object-fit:cover;object-position:50% 20%}
-  .cur-e li span{flex:1}
-  .cur-e li em{flex:none;font:600 15px 'Archivo',sans-serif;font-style:normal;color:rgba(255,255,255,.7)}
-  .cur-q{margin-top:auto;padding-top:20px;border-top:2px solid rgba(255,255,255,.2);font:800 22px 'Archivo',sans-serif}
+  /* T6 · resultados parciais: abas no alto (alcance, progresso, avaliação) em sete telas */
+  .rp-tab{position:absolute;left:140px;right:140px;top:34px;display:flex;gap:28px;z-index:6}
+  .rp-tab .g{display:flex;flex-direction:column;gap:10px;opacity:.55}
+  .rp-tab .g.at{opacity:1}
+  .rp-tab span{font:700 17px 'Archivo',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#fff}
+  .rp-tab .g>div{display:flex;gap:8px}
+  .rp-tab i{flex:1;height:5px;border-radius:5px;background:rgba(255,255,255,.25);overflow:hidden;position:relative}
+  .rp-tab i.ok{background:rgba(255,255,255,.75)}
+  .rp-tab i.on::after{content:'';position:absolute;inset:0;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
+  .sl.on .rp-tab i.on::after{transform:scaleX(1);transition:transform 1.2s cubic-bezier(.65,0,.35,1) .3s}
+  .tf.nclaro .rp-tab span{color:var(--tv)}
+  .tf.nclaro .rp-tab i{background:rgba(106,10,196,.15)}.tf.nclaro .rp-tab i.ok{background:rgba(106,10,196,.55)}.tf.nclaro .rp-tab i.on::after{background:var(--tv)}
+  .rp-pill{display:inline-block;padding:10px 26px;border:2px solid var(--tl);border-radius:999px;font:600 19px 'Archivo',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--tl)}
+  .tf.nclaro .rp-pill{border-color:var(--tv);color:var(--tv)}
+  /* 0 · capa */
+  .rp-capa{background:linear-gradient(115deg,#3E0B86 0%,#6809C6 60%,#9B4DF0 100%)}
+  .rp-c-t{position:absolute;left:0;right:0;top:110px;text-align:center}
+  .rp-c-t .d-h2{margin:22px 0 0;font-size:118px;line-height:1}
+  .rp-c-t .d-h2 span{color:var(--tl)}
+  .rp-c-f{position:absolute;left:50%;top:330px;width:0;height:0}
+  .rp-c-f .ft{position:absolute;left:-190px;top:0;width:380px;height:380px;border-radius:50%;overflow:hidden;border:7px solid #fff;box-shadow:0 40px 90px rgba(20,0,60,.55)}
+  .rp-c-f .ft img{width:100%;height:100%;object-fit:cover}
+  .rp-c-f>i{position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.28)}
+  .rp-c-f .o1{left:-250px;top:-60px;width:500px;height:500px}.rp-c-f .o2{left:-320px;top:-130px;width:640px;height:640px;border-color:rgba(255,255,255,.14)}
+  .sl.on .rp-c-f>i{animation:rpPul 4s ease-in-out infinite}.sl.on .rp-c-f .o2{animation-delay:.6s}
+  @keyframes rpPul{50%{scale:1.04;opacity:.6}}
+  .rp-c-k{position:absolute;display:flex;align-items:center;gap:20px;padding:22px 32px;border-radius:26px;background:#fff;box-shadow:0 30px 70px rgba(20,0,60,.45)}
+  .rp-c-k.k1{left:200px;top:420px}.rp-c-k.k2{right:220px;top:470px}
+  .sl.on .rp-c-k.k1{animation:rpFl 3.4s ease-in-out 1.6s infinite alternate}.sl.on .rp-c-k.k2{animation:rpFl 3.8s ease-in-out 1.8s infinite alternate-reverse}
+  @keyframes rpFl{to{translate:0 -16px}}
+  .rp-c-k>span{flex:none;width:76px;height:76px;border-radius:50%;background:var(--tp);display:flex;align-items:center;justify-content:center}
+  .rp-c-k svg{width:40px;height:40px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .rp-c-k b{display:flex;flex-direction:column;font:900 60px/1 'Archivo',sans-serif;font-stretch:115%;color:var(--tv)}
+  .rp-c-k small{margin-top:4px;font:500 21px 'Archivo',sans-serif;font-stretch:100%;color:#6B4A85}
+  .rp-c-n{position:absolute;left:0;right:0;top:760px;text-align:center;color:#fff}
+  .rp-c-n b{display:block;font:900 150px/.9 'Archivo',sans-serif;font-stretch:86%;letter-spacing:-.03em}
+  .rp-c-n span{display:block;margin-top:16px;font:500 40px 'Archivo',sans-serif}
+  /* 2 · oferta formativa */
+  .rp-of{background:linear-gradient(115deg,#3E0B86 0%,#6809C6 60%,#9B4DF0 100%)}
+  .rp-of-t{position:absolute;left:140px;top:300px;width:540px}
+  .rp-of-t .d-h2{margin:30px 0 0;font-size:90px;line-height:.98}
+  .rp-of-t .d-h2 span{display:block;color:var(--tl)}
+  .rp-of-n{display:flex;margin-top:50px}
+  .rp-of-n p{margin:0;font:500 24px 'Archivo',sans-serif;color:#fff}
+  .rp-of-n p+p{margin-left:40px;padding-left:40px;border-left:2px solid rgba(255,255,255,.3)}
+  .rp-of-n b{display:block;font:900 130px/1 'Archivo',sans-serif;font-stretch:86%;letter-spacing:-.03em}
+  .rp-of-l{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:12px}
+  .rp-of-l li{display:flex;align-items:center;gap:14px;font:500 24px 'Archivo',sans-serif;color:#fff}
+  .rp-of-l b{font-weight:900}
+  .rp-of-l i{width:16px;height:16px;border-radius:50%}
+  .ex-i i,.ex-i em{background:#fff;color:var(--tv)}.ex-b i,.ex-b em{background:var(--tp);color:#fff}.ex-t i,.ex-t em{background:var(--tl);color:var(--dn)}
+  .rp-of-g{position:absolute;left:770px;right:140px;top:150px;bottom:60px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;gap:16px}
+  .rp-of-g figure{position:relative;margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(20,0,60,.35)}
+  .rp-of-g img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+  .rp-of-g figure::after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(30,4,60,.92))}
+  .rp-of-g em{position:absolute;left:14px;top:14px;z-index:1;padding:6px 14px;border-radius:999px;font:800 14px 'Archivo',sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase}
+  .rp-of-g figcaption{position:absolute;left:18px;right:16px;bottom:18px;z-index:1;font:800 21px/1.2 'Archivo',sans-serif;color:#fff}
+  /* 3 · progresso */
+  .rp-pg-t{position:absolute;left:140px;top:230px;width:820px}
+  .rp-pg-n{margin-top:30px;font:900 230px/.9 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.04em;color:var(--tv)}
+  .rp-pg-n span{color:var(--tp)}
+  .rp-pg-c{margin:18px 0 0;font:800 50px/1.08 'Archivo',sans-serif;font-stretch:110%;color:var(--dn)}
+  .rp-pg-s{margin:22px 0 0;font:400 26px 'Archivo',sans-serif;color:#6B4A85}
+  .rp-pg-k{display:flex;gap:18px;margin-top:40px}
+  .rp-pg-k p{margin:0;flex:1;padding:20px 24px;border-radius:22px;background:#fff;box-shadow:0 10px 26px rgba(46,8,69,.07);font:500 18px/1.3 'Archivo',sans-serif;color:#6B4A85}
+  .rp-pg-k b{display:block;margin-bottom:4px;font:900 40px/1 'Archivo',sans-serif;font-stretch:112%;color:var(--tv)}
+  .rp-pg-k p+p b{color:var(--tp)}
+  .rp-pg-g{position:absolute;right:140px;top:200px;width:700px}
+  .pes{display:grid;grid-template-columns:repeat(10,1fr);gap:14px 10px}
+  .pes i{display:block;opacity:0}
+  .pes svg{display:block;width:100%;height:auto;fill:#E3D2F8}
+  .pes i.ok svg{fill:var(--tv)}
+  .sl.on .pes i{animation:rpPes .35s ease calc(var(--k)*.018s + .6s) both}
+  @keyframes rpPes{from{opacity:0;scale:.4}to{opacity:1;scale:1}}
+  .rp-pg-g p{display:flex;align-items:center;gap:10px;margin:30px 0 0;font:500 21px 'Archivo',sans-serif;color:#6B4A85}
+  .rp-pg-g p b{color:var(--dn);font-weight:900}
+  .rp-pg-g p i{width:14px;height:14px;border-radius:50%;background:#E3D2F8;margin-left:20px}.rp-pg-g p i.ok{background:var(--tv);margin-left:0}
+  /* 4 · conclusão por GRE */
+  .rp-gre-t{position:absolute;left:140px;right:140px;top:130px;display:flex;align-items:flex-end;justify-content:space-between}
+  .rp-gre-t .d-h2{margin:24px 0 0;font-size:72px}
+  .rp-gre-t .d-h2 span{color:var(--tv)}
+  .rp-gre-t p{margin:0;text-align:right;font:400 22px/1.45 'Archivo',sans-serif;color:#6B4A85}
+  .rp-gre-t p b{color:var(--dn)}
+  .rp-gre-b{position:absolute;left:140px;right:140px;top:380px;height:560px;list-style:none;margin:0;padding:0;display:flex;gap:14px;align-items:flex-end;border-bottom:2px solid #E3D2F8}
+  .rp-gre-b li{position:relative;flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+  .rp-gre-b i{display:block;width:100%;height:calc(var(--h)*1%*.86);border-radius:10px 10px 0 0;background:color-mix(in srgb,#3A0A80 calc(var(--t)*100%),#D9C2F5);transform-origin:50% 100%;transform:scaleY(0)}
+  .sl.on .rp-gre-b i{transform:none;transition:transform 1s cubic-bezier(.22,1,.36,1) calc(var(--k)*.06s + .5s)}
+  .rp-gre-b b{margin-bottom:10px;font:800 21px 'Archivo',sans-serif;color:var(--dn);opacity:0}
+  .sl.on .rp-gre-b b{opacity:1;transition:opacity .4s ease calc(var(--k)*.06s + 1.1s)}
+  .rp-gre-b span{position:absolute;top:100%;margin-top:12px;text-align:center;font:800 19px 'Archivo',sans-serif;color:var(--dn)}
+  .rp-gre-b small{display:block;margin-top:3px;font:500 13px/1.15 'Archivo',sans-serif;color:#9A7FB5}
+  /* 5 · voz dos cursistas */
+  .rp-voz{background:linear-gradient(115deg,#3E0B86 0%,#6809C6 60%,#9B4DF0 100%)}
+  .rp-voz-t{position:absolute;left:140px;top:290px;width:760px}
+  .rp-voz-t .d-h2{margin:34px 0 0;font-size:100px;line-height:.98}
+  .rp-voz-t .d-h2 span{display:block;color:var(--tl)}
+  .rp-voz-t>p{margin:30px 0 0;font:400 28px/1.4 'Archivo',sans-serif;color:rgba(255,255,255,.86)}
+  .rp-est{display:flex;gap:22px;margin-top:50px}
+  .rp-est i{position:relative;width:64px;height:64px;opacity:0}
+  .rp-est svg{width:100%;height:100%;fill:#FFC83A}
+  .rp-est .m>svg{fill:rgba(255,255,255,.25)}.rp-est .m em{position:absolute;inset:0;width:60%;overflow:hidden}.rp-est .m em svg{width:64px;height:64px}
+  .sl.on .rp-est i{animation:rpEst .5s cubic-bezier(.34,1.56,.64,1) calc(var(--k)*.15s + .9s) both}
+  @keyframes rpEst{from{opacity:0;scale:.3;rotate:-30deg}to{opacity:1;scale:1;rotate:0deg}}
+  .rp-voz-k{position:absolute;right:140px;top:200px;width:740px;display:grid;gap:26px}
+  .rp-voz-k>div{display:flex;align-items:center;gap:40px;height:300px;padding:0 50px;border-radius:30px;background:#fff;box-shadow:0 30px 70px rgba(20,0,60,.35)}
+  .rp-voz-k b{flex:none;width:360px;white-space:nowrap;font:900 104px/1 'Archivo',sans-serif;font-stretch:86%;letter-spacing:-.03em;color:var(--tv)}
+  .rp-voz-k b em{font-style:normal;color:var(--tp)}
+  .rp-voz-k span{font:500 30px/1.25 'Archivo',sans-serif;color:var(--dn)}
+  /* 6 · painel de indicadores, com fotos passando */
+  .rp-ind-t{position:absolute;left:140px;top:120px}
+  .rp-ind-t .d-h2{margin:24px 0 0;font-size:72px}
+  .rp-ind-t .d-h2 span{color:var(--tv)}
+  .rp-ind-g{position:absolute;left:140px;top:330px;width:1100px;bottom:90px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .rp-ind-c{display:flex;flex-direction:column;padding:32px 30px;border-radius:32px;color:#fff;box-shadow:0 24px 50px rgba(46,8,69,.18)}
+  .rp-ind-c.c1{background:var(--tv)}.rp-ind-c.c2{background:var(--dn)}
+  .rp-ind-c .h{display:flex;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1.5px solid rgba(255,255,255,.2)}
+  .rp-ind-c .h>i{flex:none;width:84px;height:84px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+  .rp-ind-c .h>i svg{width:44px;height:44px;fill:none;stroke:var(--tv);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .rp-ind-c.c2 .h>i svg{stroke:var(--dn)}
+  .rp-ind-c .h b{display:block;font:900 66px/1 'Archivo',sans-serif;font-stretch:112%}
+  .rp-ind-c .h b em{font-style:normal;color:var(--tl)}
+  .rp-ind-c .h strong{display:block;margin-top:6px;font:800 23px 'Archivo',sans-serif}
+  .rp-ind-c .h small{display:block;margin-top:2px;font:500 15px 'Archivo',sans-serif;color:rgba(255,255,255,.7)}
+  .rp-ind-c ul{list-style:none;margin:0;padding:0;flex:1;display:grid;grid-template-columns:1fr;align-content:space-evenly;gap:6px}
+  .rp-ind-c li{display:grid;grid-template-columns:44px 100px 1fr;align-items:center;gap:12px;font:500 18px 'Archivo',sans-serif;color:rgba(255,255,255,.85)}
+  .rp-ind-c li i{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center}
+  .rp-ind-c li svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .rp-ind-c li b{font:900 26px 'Archivo',sans-serif;color:#fff}
+  .rp-car{position:absolute;left:1290px;right:140px;top:130px;bottom:90px;border-radius:32px;overflow:hidden;background:var(--dn);box-shadow:0 30px 70px rgba(46,8,69,.25)}
+  .rp-car figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s}
+  .rp-car figure.on{opacity:1}
+  .rp-car img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;scale:1.08;transition:scale 4s linear}
+  .rp-car figure.on img{scale:1}
+  .rp-car figure::after{content:'';position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(30,4,60,.9))}
+  .rp-car figcaption{position:absolute;left:30px;right:30px;bottom:62px;z-index:1;font:800 28px/1.2 'Archivo',sans-serif;color:#fff}
+  .rp-car .dt{position:absolute;left:30px;bottom:30px;z-index:2;display:flex;gap:8px}
+  .rp-car .dt i{width:10px;height:10px;border-radius:5px;background:rgba(255,255,255,.4);transition:width .4s,background .4s}
+  .rp-car .dt i.on{width:30px;background:#fff}
 
   /* T7 · estrutura: a coordenação geral à esquerda e as sete equipes ligadas a ela */
   .est-t{position:absolute;left:110px;top:100px}
@@ -3480,11 +3600,22 @@
     </div>
   </section>
 
+  <section class="sl d tf rp rp-capa" data-bloco="transforma" aria-label="Resultados parciais">
+    <div class="tf-grao" aria-hidden="true"></div>
+    <div class="rp-tab" aria-hidden="true"><div class="g at" style="flex:3"><span>Alcance</span><div><i class="on"></i><i class=""></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Progresso</span><div><i class=""></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Avaliação</span><div><i class=""></i><i class=""></i></div></div></div>
+    <div class="rp-c-t"><div class="rp-pill e" style="--d:0.2">05 · Programa Transforma</div><h2 class="d-h2 e" style="--d:.35">Resultados <span>parciais</span></h2></div>
+    <div class="rp-c-f" aria-hidden="true"><i class="o1"></i><i class="o2"></i><div class="ft e" style="--d:.5"><img src="assets/resultados-capa.jpg" alt=""></div></div>
+    <div class="rp-c-k k1 e" style="--d:.9"><span><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><b>16<small>Gerências Regionais</small></b></div>
+    <div class="rp-c-k k2 e" style="--d:1.05"><span><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V11l7-5 7 5v10M12 6V2l4 1.5L12 5M9 21v-5h6v5"/></svg></span><b>+600<small>escolas</small></b></div>
+    <div class="rp-c-n"><b class="e" style="--d:.7">Mais de 15 mil</b><span class="e" style="--d:.85">profissionais da educação cadastrados em 2026</span></div>
+  </section>
+
   <section class="sl d tf tf-alc conta" data-bloco="transforma" aria-label="Alcance do Transforma Educação PB">
     <div class="tf-grao" aria-hidden="true"></div>
+    <div class="rp-tab" aria-hidden="true"><div class="g at" style="flex:3"><span>Alcance</span><div><i class="ok"></i><i class="on"></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Progresso</span><div><i class=""></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Avaliação</span><div><i class=""></i><i class=""></i></div></div></div>
     <div class="alc-t">
-      <div class="d-olho e" style="--d:.3">05 · Alcance</div>
-      <h2 class="d-h2 e" style="--d:.4">O Transforma <span>hoje</span></h2>
+      <div class="rp-pill e" style="--d:0.3">Alcance</div>
+      <h2 class="d-h2 e" style="--d:.4">Presente em<br><span>toda a Paraíba</span></h2>
       <div class="alc-n e" style="--d:.55"><span data-v="15610" data-ms="3400">15.610</span></div>
       <p class="alc-c e" style="--d:.7"><b>profissionais da educação</b> cadastrados na formação</p>
       <p class="alc-g e" style="--d:.85"><i></i><span>nas <b>16 Gerências Regionais</b>, do Sertão ao Litoral</span></p>
@@ -3494,20 +3625,64 @@
     </div>
   </section>
 
-  <section class="sl d tf tf-cur conta nclaro" data-bloco="transforma" aria-label="Cursos ofertados">
-    <div class="cur-t">
-      <div>
-        <div class="d-olho e" style="--d:.3">06 · Cursos ofertados</div>
-        <h2 class="d-h2 e" style="--d:.4"><span data-v="8" data-ms="1400">8</span> cursos em <span>3 eixos formativos</span></h2>
-      </div>
-      <div class="cur-h e" style="--d:.55"><p><b>30 h</b>cada curso</p><p><b><span data-v="240" data-ms="1800">240</span> h</b>de formação ofertada</p></div>
+  <section class="sl d tf rp rp-of conta" data-bloco="transforma" aria-label="Oferta formativa">
+    <div class="tf-grao" aria-hidden="true"></div>
+    <div class="rp-tab" aria-hidden="true"><div class="g at" style="flex:3"><span>Alcance</span><div><i class="ok"></i><i class="ok"></i><i class="on"></i></div></div><div class="g" style="flex:2"><span>Progresso</span><div><i class=""></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Avaliação</span><div><i class=""></i><i class=""></i></div></div></div>
+    <div class="rp-of-t">
+      <div class="rp-pill e" style="--d:0.3">Alcance</div>
+      <h2 class="d-h2 e" style="--d:.4">Oferta <span>formativa</span></h2>
+      <div class="rp-of-n e" style="--d:.55"><p><b data-v="8" data-ms="1400">8</b>cursos</p><p><b><span data-v="240" data-ms="1800">240</span>h</b>de formação</p></div>
+      <ul class="rp-of-l e" style="--d:.7"><li class="ex-i"><i></i><b>3</b>Institucional</li><li class="ex-b"><i></i><b>3</b>BNCC</li><li class="ex-t"><i></i><b>2</b>Transversais BNCC</li></ul>
     </div>
-    <div class="cur-g"><div class="cur-e cur-v e" style="--d:0.70"><small>Eixo 01</small><b>Institucional</b><ul><li><img src="assets/shorts/google-for-education.jpg" alt=""><span>Google for Education</span><em>30 h</em></li><li><img src="assets/shorts/legislacao-educacional.jpg" alt=""><span>Legislação Educacional</span><em>30 h</em></li><li><img src="assets/shorts/analise-de-dados.jpg" alt=""><span>Análise de dados e gestão da aprendizagem</span><em>30 h</em></li></ul><span class="cur-q">3 cursos</span></div><div class="cur-e cur-p e" style="--d:0.85"><small>Eixo 02</small><b>BNCC</b><ul><li><img src="assets/shorts/leitura-producao-textual.jpg" alt=""><span>Leitura e Produção Textual</span><em>30 h</em></li><li><img src="assets/shorts/matematica-ciencias-natureza.jpg" alt=""><span>Matemática e Ciências da Natureza</span><em>30 h</em></li><li><img src="assets/shorts/ciencias-humanas.jpg" alt=""><span>Territórios, cultura e identidade no ensino de Ciências Humanas</span><em>30 h</em></li></ul><span class="cur-q">3 cursos</span></div><div class="cur-e cur-d e" style="--d:1.00"><small>Eixo 03</small><b>Transversais BNCC</b><ul><li><img src="assets/shorts/bncc-computacao.jpg" alt=""><span>Computação na prática docente</span><em>30 h</em></li><li><img src="assets/shorts/educacao-inclusiva.jpg" alt=""><span>Educação inclusiva: fundamentos, estratégias e acessibilidade</span><em>30 h</em></li></ul><span class="cur-q">2 cursos</span></div></div>
+    <div class="rp-of-g" aria-hidden="true"><figure class="e ex-i" style="--d:0.50"><img src="assets/shorts/google-for-education.jpg" alt=""><em>Institucional</em><figcaption>Google for Education</figcaption></figure><figure class="e ex-i" style="--d:0.57"><img src="assets/shorts/legislacao-educacional.jpg" alt=""><em>Institucional</em><figcaption>Legislação Educacional</figcaption></figure><figure class="e ex-i" style="--d:0.64"><img src="assets/shorts/analise-de-dados.jpg" alt=""><em>Institucional</em><figcaption>Análise de dados e gestão da aprendizagem</figcaption></figure><figure class="e ex-b" style="--d:0.71"><img src="assets/shorts/leitura-producao-textual.jpg" alt=""><em>BNCC</em><figcaption>Leitura e Produção Textual</figcaption></figure><figure class="e ex-b" style="--d:0.78"><img src="assets/shorts/matematica-ciencias-natureza.jpg" alt=""><em>BNCC</em><figcaption>Matemática e Ciências da Natureza</figcaption></figure><figure class="e ex-b" style="--d:0.85"><img src="assets/shorts/ciencias-humanas.jpg" alt=""><em>BNCC</em><figcaption>Territórios, cultura e identidade no ensino de Ciências Humanas</figcaption></figure><figure class="e ex-t" style="--d:0.92"><img src="assets/shorts/bncc-computacao.jpg" alt=""><em>Transversais BNCC</em><figcaption>Computação na prática docente</figcaption></figure><figure class="e ex-t" style="--d:0.99"><img src="assets/shorts/educacao-inclusiva.jpg" alt=""><em>Transversais BNCC</em><figcaption>Educação inclusiva: fundamentos, estratégias e acessibilidade</figcaption></figure></div>
+  </section>
+
+  <section class="sl d tf rp rp-pg nclaro conta" data-bloco="transforma" aria-label="Progresso: conclusão dos cursos">
+    <div class="rp-tab" aria-hidden="true"><div class="g" style="flex:3"><span>Alcance</span><div><i class="ok"></i><i class="ok"></i><i class="ok"></i></div></div><div class="g at" style="flex:2"><span>Progresso</span><div><i class="on"></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Avaliação</span><div><i class=""></i><i class=""></i></div></div></div>
+    <div class="rp-pg-t">
+      <div class="rp-pill e" style="--d:0.3">Progresso</div>
+      <div class="rp-pg-n e" style="--d:.45">80,1<span>%</span></div>
+      <p class="rp-pg-c e" style="--d:.6">dos inscritos concluíram ao menos um curso</p>
+      <p class="rp-pg-s e" style="--d:.7">Mais de 4 em cada 5 cursistas chegaram até o fim.</p>
+      <div class="rp-pg-k e" style="--d:.85"><p><b><span data-v="63710" data-ms="2200">63.710</span></b>certificados emitidos nos 8 cursos</p><p><b>84,4%</b>dos docentes da rede concluíram ao menos um curso</p></div>
+    </div>
+    <div class="rp-pg-g" aria-hidden="true"><div class="pes"><i class="ok" style="--k:0"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:1"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:2"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:3"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:4"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:5"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:6"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:7"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:8"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:9"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:10"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:11"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:12"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:13"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:14"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:15"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:16"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:17"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:18"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:19"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:20"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:21"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:22"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:23"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:24"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:25"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:26"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:27"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:28"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:29"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:30"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:31"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:32"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:33"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:34"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:35"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:36"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:37"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:38"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:39"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:40"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:41"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:42"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:43"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:44"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:45"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:46"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:47"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:48"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:49"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:50"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:51"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:52"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:53"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:54"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:55"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:56"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:57"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:58"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:59"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:60"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:61"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:62"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:63"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:64"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:65"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:66"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:67"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:68"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:69"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:70"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:71"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:72"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:73"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:74"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:75"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:76"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:77"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:78"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="ok" style="--k:79"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:80"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:81"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:82"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:83"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:84"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:85"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:86"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:87"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:88"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:89"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:90"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:91"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:92"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:93"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:94"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:95"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:96"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:97"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:98"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i><i class="" style="--k:99"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4 22c0-5 3.6-9 8-9s8 4 8 9z"/></svg></i></div><p><i class="ok"></i><b>12.481</b> concluíram <i></i>3.108 ainda não concluíram</p></div>
+  </section>
+
+  <section class="sl d tf rp rp-gre nclaro" data-bloco="transforma" aria-label="Progresso: conclusão por GRE">
+    <div class="rp-tab" aria-hidden="true"><div class="g" style="flex:3"><span>Alcance</span><div><i class="ok"></i><i class="ok"></i><i class="ok"></i></div></div><div class="g at" style="flex:2"><span>Progresso</span><div><i class="ok"></i><i class="on"></i></div></div><div class="g" style="flex:2"><span>Avaliação</span><div><i class=""></i><i class=""></i></div></div></div>
+    <div class="rp-gre-t">
+      <div><div class="rp-pill e" style="--d:0.3">Progresso</div><h2 class="d-h2 e" style="--d:.4">Conclusão <span>por GRE</span></h2></div>
+      <p class="e" style="--d:.55"><b>13ª GRE</b> conclui 99,0% e <b>16ª GRE</b>, 55,7%.<br>Quanto mais escuro o tom, maior a conclusão.</p>
+    </div>
+    <ol class="rp-gre-b" aria-hidden="true"><li style="--h:99.0;--t:1.00;--k:0"><b>99,0</b><i></i><span>13ª<small>Pombal</small></span></li><li style="--h:98.6;--t:0.99;--k:1"><b>98,6</b><i></i><span>10ª<small>Sousa</small></span></li><li style="--h:98.3;--t:0.98;--k:2"><b>98,3</b><i></i><span>5ª<small>Monteiro</small></span></li><li style="--h:97.2;--t:0.96;--k:3"><b>97,2</b><i></i><span>11ª<small>Princesa Isabel</small></span></li><li style="--h:97.1;--t:0.96;--k:4"><b>97,1</b><i></i><span>4ª<small>Cuité</small></span></li><li style="--h:97.0;--t:0.95;--k:5"><b>97,0</b><i></i><span>7ª<small>Itaporanga</small></span></li><li style="--h:96.0;--t:0.93;--k:6"><b>96,0</b><i></i><span>12ª<small>Itabaiana</small></span></li><li style="--h:95.2;--t:0.91;--k:7"><b>95,2</b><i></i><span>9ª<small>Cajazeiras</small></span></li><li style="--h:95.0;--t:0.91;--k:8"><b>95,0</b><i></i><span>8ª<small>Catolé do Rocha</small></span></li><li style="--h:92.3;--t:0.85;--k:9"><b>92,3</b><i></i><span>15ª<small>Queimadas</small></span></li><li style="--h:90.0;--t:0.79;--k:10"><b>90,0</b><i></i><span>6ª<small>Patos</small></span></li><li style="--h:89.5;--t:0.78;--k:11"><b>89,5</b><i></i><span>3ª<small>Campina Grande</small></span></li><li style="--h:86.0;--t:0.70;--k:12"><b>86,0</b><i></i><span>2ª<small>Guarabira</small></span></li><li style="--h:81.7;--t:0.60;--k:13"><b>81,7</b><i></i><span>14ª<small>Mamanguape</small></span></li><li style="--h:74.1;--t:0.42;--k:14"><b>74,1</b><i></i><span>1ª<small>João Pessoa</small></span></li><li style="--h:55.7;--t:0.00;--k:15"><b>55,7</b><i></i><span>16ª<small>Santa Rita</small></span></li></ol>
+  </section>
+
+  <section class="sl d tf rp rp-voz" data-bloco="transforma" aria-label="Avaliação: a voz dos cursistas">
+    <div class="tf-grao" aria-hidden="true"></div>
+    <div class="rp-tab" aria-hidden="true"><div class="g" style="flex:3"><span>Alcance</span><div><i class="ok"></i><i class="ok"></i><i class="ok"></i></div></div><div class="g" style="flex:2"><span>Progresso</span><div><i class="ok"></i><i class="ok"></i></div></div><div class="g at" style="flex:2"><span>Avaliação</span><div><i class="on"></i><i class=""></i></div></div></div>
+    <div class="rp-voz-t">
+      <div class="rp-pill e" style="--d:0.3">Avaliação</div>
+      <h2 class="d-h2 e" style="--d:.4">A voz dos <span>cursistas</span></h2>
+      <p class="e" style="--d:.55">O que os profissionais disseram sobre os cursos do programa.</p>
+      <div class="rp-est" aria-hidden="true"><i style="--k:0"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></i><i style="--k:1"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></i><i style="--k:2"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></i><i style="--k:3"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></i><i class="m" style="--k:4"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><em><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></em></i></div>
+    </div>
+    <div class="rp-voz-k">
+      <div class="e" style="--d:.7"><b>+20 mil</b><span>avaliações respondidas nos cursos</span></div>
+      <div class="e" style="--d:.85"><b>95<em>%</em></b><span>de feedbacks positivos</span></div>
+    </div>
+  </section>
+
+  <section class="sl d tf rp rp-ind nclaro" data-bloco="transforma" aria-label="Avaliação: painel de indicadores">
+    <div class="rp-tab" aria-hidden="true"><div class="g" style="flex:3"><span>Alcance</span><div><i class="ok"></i><i class="ok"></i><i class="ok"></i></div></div><div class="g" style="flex:2"><span>Progresso</span><div><i class="ok"></i><i class="ok"></i></div></div><div class="g at" style="flex:2"><span>Avaliação</span><div><i class="ok"></i><i class="on"></i></div></div></div>
+    <div class="rp-ind-t"><div class="rp-pill e" style="--d:0.3">Avaliação</div><h2 class="d-h2 e" style="--d:.4">Painel de <span>indicadores</span></h2></div>
+    <div class="rp-ind-g"><div class="rp-ind-c c1 e" style="--d:0.5"><div class="h"><i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></i><div><b>91,8<em>%</em></b><strong>Indicadores pedagógicos</strong><small>Conteúdo e prática docente</small></div></div><ul><li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></i><b>99,1%</b>Relevância para a prática</li><li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></i><b>83,7%</b>Alinhado à sala de aula</li><li><i><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></i><b>89,9%</b>Clareza dos temas</li><li><i><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></i><b>92,9%</b>Aprendizagem ativa</li><li><i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></i><b>93,4%</b>Ampliou conhecimento</li></ul></div><div class="rp-ind-c c2 e" style="--d:0.65"><div class="h"><i><svg viewBox="0 0 24 24"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg></i><div><b>93,8<em>%</em></b><strong>Recursos e metodologia</strong><small>Materiais, atividades e orientações</small></div></div><ul><li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg></i><b>92,8%</b>Videoaulas</li><li><i><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 12l2 2 4-4"/></svg></i><b>95,2%</b>Atividades propostas</li><li><i><svg viewBox="0 0 24 24"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg></i><b>94,4%</b>Materiais escritos</li><li><i><svg viewBox="0 0 24 24"><path d="M12 22V12M5 6h11l3 3-3 3H5z"/></svg></i><b>95,0%</b>Clareza das orientações</li><li><i><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg></i><b>91,5%</b>Recursos interativos</li></ul></div></div>
+    <div class="rp-car e" style="--d:.45" aria-hidden="true"><figure class="on"><img src="assets/transforma/retrato1.jpg" alt=""><figcaption>Formação que chega a toda a rede</figcaption></figure><figure><img src="assets/shorts/google-for-education.jpg" alt=""><figcaption>Google for Education</figcaption></figure><figure><img src="assets/transforma/retrato2.jpg" alt=""><figcaption>Professores no centro</figcaption></figure><figure><img src="assets/shorts/leitura-producao-textual.jpg" alt=""><figcaption>Leitura e Produção Textual</figcaption></figure><figure><img src="assets/transforma/retrato3.jpg" alt=""><figcaption>Aprender com a prática</figcaption></figure><figure><img src="assets/shorts/matematica-ciencias-natureza.jpg" alt=""><figcaption>Matemática e Ciências da Natureza</figcaption></figure><figure><img src="assets/transforma/retrato4.jpg" alt=""><figcaption>Valorização de quem ensina</figcaption></figure><div class="dt"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
   </section>
 
   <section class="sl d tf tf-est nclaro" data-bloco="transforma" aria-label="Estrutura organizacional">
     <div class="est-t">
-      <div class="d-olho e" style="--d:.3">07 · Estrutura organizacional</div>
+      <div class="d-olho e" style="--d:.3">06 · Estrutura organizacional</div>
       <h2 class="d-h2 e" style="--d:.4">Uma equipe para <span>cada etapa</span></h2>
     </div>
     <div class="est-c e" style="--d:.55">
@@ -3522,7 +3697,7 @@
   <section class="sl d tf tf-pro" data-bloco="transforma" aria-label="Processo metodológico">
     <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
     <div class="pro-t">
-      <div class="d-olho e" style="--d:.3">08 · Processo metodológico</div>
+      <div class="d-olho e" style="--d:.3">07 · Processo metodológico</div>
       <h2 class="d-h2 e" style="--d:.4">Do planejamento ao resultado, <span>um ciclo</span></h2>
     </div>
     <div class="pro-f">
@@ -3767,6 +3942,13 @@
     sl.addEventListener('entra', function () { val = 0; fase(voltando ? n - 1 : 0); });
     SL.forEach(function (x) { if (x !== sl) x.addEventListener('entra', function () { T.forEach(clearTimeout); v.pause(); }); });
   })();
+  // Transforma · painel de indicadores: as fotos ao lado passam sozinhas, com bolinhas.
+  [].forEach.call(document.querySelectorAll('.rp-car'), function (c) {
+    var sec = c.closest('.sl'), fs = c.querySelectorAll('figure'), ds = c.querySelectorAll('.dt i'), i = 0, t;
+    function ir(k) { i = (k + fs.length) % fs.length; [].forEach.call(fs, function (f, n) { f.classList.toggle('on', n === i); }); [].forEach.call(ds, function (d, n) { d.classList.toggle('on', n === i); }); }
+    sec.addEventListener('entra', function () { ir(0); clearInterval(t); t = setInterval(function () { if (sec.classList.contains('on')) ir(i + 1); }, 3400); });
+    ir(0);
+  });
   // Slides com dois passos (.dois): voltando de um slide adiante, entram já no segundo passo.
   // Participação (Formação Inicial): no segundo passo o painel claro cobre o canto da navegação, que fica escura.
   function navClaro(x) { if (x.classList.contains('fi-par')) navs.classList.toggle('claro', x.classList.contains('passo2')); }
