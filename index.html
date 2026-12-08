@@ -1352,6 +1352,177 @@
   .es .d-tagc .d-lista li{background:rgba(255,255,255,.12);box-shadow:none;color:#fff;font-size:20px;padding:16px 20px}
   .es .d-tagc .d-lista i{background:var(--c);color:#fff;border-radius:12px}
 
+
+  /* ===== Bloco · Transforma Educação PB (identidade do programa: violeta, rosa e lilás; letras de larguras e pesos diferentes) ===== */
+  .tf{--dn:#2E0845;--dy:#EE2280;--dc:#F6EFFF;--dk:#6A0AC4;--tl:#E8A6FF;--tv:#6A0AC4;--tp:#EE2280;background:#6A0AC4;overflow:hidden}
+  .tf.pano{background:#6A0AC4;box-shadow:0 0 0 2px #6A0AC4}
+  .tf .d-olho{color:var(--tl)}
+  .tf .d-olho em{margin-left:8px;font-style:normal;color:#fff}
+  .tf .d-h2{color:#fff}
+  .tf .d-h2 span{color:var(--tp)}
+  .tf.nclaro{background:var(--dc)}
+  .tf.nclaro .d-olho{color:var(--tv)}
+  .tf.nclaro .d-h2{color:var(--dn)}
+  .tf .d-txt{color:#3A1458}
+  /* letras cinéticas: cada uma muda de largura e de peso devagar, como a arte do programa */
+  .tf-k{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+  .tf-k span{position:absolute;font-family:'Archivo',sans-serif;line-height:.8;white-space:nowrap;font-stretch:var(--w0);font-weight:var(--g0);opacity:0;transition:opacity .8s;animation:tfk var(--t) ease-in-out calc(var(--k) * -1.3s) infinite alternate}
+  .sl.on .tf-k span,.sl.pano-mov .tf-k span{opacity:1;transition:opacity 1.2s ease calc(var(--k)*.05s + .2s)}
+  .tf-k .w{color:#fff}.tf-k .l{color:var(--tl)}.tf-k .p{color:var(--tp)}
+  .tf-k .o{color:transparent;-webkit-text-stroke:5px #fff}.tf-k .l.o{-webkit-text-stroke-color:var(--tl)}
+  @keyframes tfk{to{font-stretch:var(--w1);font-weight:var(--g1)}}
+  .tf-k.fundo span{color:rgba(232,166,255,.16)}
+  .tf-k.fundo .o{color:transparent;-webkit-text-stroke:4px rgba(232,166,255,.2)}
+  .tf-a{position:absolute;font:900 420px/.8 'Archivo',sans-serif;font-stretch:125%;color:var(--tp);pointer-events:none;animation:tfa 9s ease-in-out infinite alternate}
+  @keyframes tfa{to{font-stretch:95%}}
+  .lombada.tf-lb{width:46px;background:var(--tv)}
+  .tf .lombada span{writing-mode:vertical-rl;transform:rotate(180deg);font:600 15px 'Archivo',sans-serif;letter-spacing:.28em;text-transform:uppercase;color:rgba(246,239,255,.7);white-space:nowrap}
+  .tf .lombada b{color:#fff;font-weight:800}
+
+  /* T1 · abertura: a logo chega ao centro e se acomoda; o card lilás explica o programa */
+  .tf-abre .d-logo{left:410px;top:452px;width:1100px;height:193px;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(30,0,70,.4))}
+  .tf-abre.on.assentado .d-logo{transform:translate(-575px,-240px) scale(.56)}
+  .tf-abre .d-letter{left:110px;top:420px;width:620px}
+  .tf-abre .d-letter span{display:block;font:800 16px 'Archivo',sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--tl)}
+  .tf-abre .d-letter b{display:block;margin-top:16px;font:900 56px/1.04 'Archivo',sans-serif;font-stretch:115%;color:#fff}
+  .tf-abre .d-card{display:flex;flex-direction:column;justify-content:center;padding:0 150px 0 100px;background:var(--dc);box-shadow:0 50px 110px rgba(30,0,70,.5)}
+  .tf-abre .d-card .tf-a{right:40px;bottom:-60px;opacity:.95}
+  .tf-abre .d-card .marca{height:auto;width:560px;position:relative}
+  .tf-abre .d-card .d-txt{position:relative;margin-top:50px;font-size:23px;line-height:1.62}
+  .tf-abre .d-card .d-txt b{color:var(--tv)}
+
+  /* T2 · roteiro: as seis partes, a primeira acesa */
+  .tf-rot .rot-t{position:absolute;left:150px;top:110px}
+  .tf-rot .d-h2{font-size:72px}
+  .rot-l{position:absolute;left:150px;right:150px;top:350px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:22px 40px}
+  .rot-l li{position:relative;display:flex;align-items:center;gap:28px;padding:40px 38px;border-radius:28px;background:rgba(255,255,255,.08);border:2px solid rgba(232,166,255,.22)}
+  .rot-l i{flex:none;font:900 54px/1 'Archivo',sans-serif;font-stretch:125%;font-style:normal;color:rgba(232,166,255,.5)}
+  .rot-l b{display:block;font:800 27px/1.2 'Archivo',sans-serif;color:#fff}
+  .rot-l span{display:block;margin-top:6px;font:400 18px/1.4 'Archivo',sans-serif;color:rgba(246,239,255,.65)}
+  .rot-l li.ag{background:#fff;border-color:#fff;box-shadow:0 30px 60px rgba(30,0,70,.35)}
+  .rot-l li.ag i{color:var(--tp)}.rot-l li.ag b{color:var(--dn)}.rot-l li.ag span{color:#6B4A85}
+  .rot-l em{position:absolute;right:24px;top:-14px;padding:6px 16px;border-radius:20px;background:var(--tp);font:800 13px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:#fff}
+
+  /* T3 · conceito: seis ideias à esquerda; painel violeta com as letras e o trecho do edital */
+  .con-t{position:absolute;left:110px;top:100px;width:960px}
+  .tf-con .d-h2{font-size:70px;margin-bottom:56px}
+  .con-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .con-l li{display:flex;align-items:center;gap:22px;padding:36px 28px;border-radius:26px;background:#fff;box-shadow:0 14px 34px rgba(46,8,69,.07)}
+  .con-l i{flex:none;width:62px;height:62px;border-radius:20px;background:var(--tv);display:flex;align-items:center;justify-content:center}
+  .con-l li:nth-child(3n+2) i{background:var(--tp)}.con-l li:nth-child(3n) i{background:var(--dn)}
+  .con-l svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .con-l b{display:block;font:800 24px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .con-l span{display:block;margin-top:4px;font:400 18px/1.35 'Archivo',sans-serif;color:#6B4A85}
+  .con-p{position:absolute;left:1150px;top:56px;right:56px;bottom:56px;border-radius:48px;background:var(--tv);overflow:hidden}
+  .con-p blockquote{position:absolute;left:56px;right:56px;bottom:56px;margin:0;padding:36px 38px;border-radius:30px;background:rgba(46,8,69,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:2px solid rgba(232,166,255,.3)}
+  .con-p p{margin:0;font:500 25px/1.45 'Archivo',sans-serif;color:#fff}
+  .con-p p b{font-weight:800;color:var(--tl)}
+  .con-p cite{display:block;margin-top:18px;font:600 14px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:rgba(232,166,255,.8)}
+
+  /* T4 · videoaulas: o trecho do vídeo numa tela grande; o som liga no botão */
+  .vid-t{position:absolute;left:110px;top:150px;width:560px}
+  .tf-vid .d-h2,.tf-ava .d-h2{font-size:66px}
+  .tf-vid .d-txt,.tf-ava .d-txt{color:rgba(246,239,255,.88);font-size:23px}
+  .tf-vid .d-txt b,.tf-ava .d-txt b{color:#fff}
+  .vid-c{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+  .vid-c li{padding:10px 22px;border-radius:30px;border:2px solid rgba(232,166,255,.5);font:700 18px 'Archivo',sans-serif;color:#fff}
+  .vid-f{position:absolute;left:740px;top:170px;width:1080px;height:608px;margin:0;border-radius:32px;overflow:hidden;background:#000;box-shadow:0 40px 90px rgba(20,0,50,.5);outline:10px solid rgba(255,255,255,.12)}
+  .vid-f video{width:100%;height:100%;display:block;object-fit:cover}
+  .vid-f figcaption{position:absolute;left:0;right:0;top:calc(100% + 0px);padding:22px 4px 0;font:600 16px 'Archivo',sans-serif;letter-spacing:.08em;color:rgba(232,166,255,.75)}
+  .tf-vid .vid-f{overflow:visible}.tf-vid .vid-f video{border-radius:32px}
+  .tf-som{position:absolute;right:22px;bottom:22px;width:58px;height:58px;border:0;border-radius:50%;background:rgba(46,8,69,.7);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .tf-som svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .tf-som .on{display:none}.tf-som.ligado .on{display:inline}.tf-som.ligado .off{display:none}
+
+  /* T5 · ambiente virtual: três janelas do AVA; uma de cada vez vem para a frente */
+  .ava-t{position:absolute;left:110px;top:150px;width:560px}
+  .ava-l{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:12px}
+  .ava-l li{display:flex;align-items:center;gap:16px;padding:12px 18px;border-radius:18px;font:700 21px 'Archivo',sans-serif;color:rgba(246,239,255,.6);transition:background .5s,color .5s}
+  .ava-l i{width:34px;height:34px;border-radius:50%;border:2px solid currentColor;display:flex;align-items:center;justify-content:center;font:800 15px 'Archivo',sans-serif;font-style:normal}
+  .ava-l li.on{background:#fff;color:var(--dn)}.ava-l li.on i{background:var(--tp);border-color:var(--tp);color:#fff}
+  .ava-w{position:absolute;left:760px;top:120px;width:1060px;height:800px}
+  .ava-w figure{position:absolute;margin:0;width:840px;height:620px;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(20,0,50,.45);transition:transform 1s cubic-bezier(.65,0,.35,1),filter 1s,opacity .8s;opacity:0}
+  .sl.on .ava-w figure,.sl.pano-mov .ava-w figure{opacity:1}
+  .ava-w .bar{height:44px;display:flex;align-items:center;gap:8px;padding:0 18px;background:#EFE6FA}
+  .ava-w .bar i{width:12px;height:12px;border-radius:50%;background:#CDB6EA}
+  .ava-w .bar i:first-child{background:var(--tp)}
+  .ava-w .bar span{margin-left:16px;padding:5px 16px;border-radius:12px;background:#fff;font:600 14px 'Archivo',sans-serif;color:#6B4A85}
+  .ava-w img{width:100%;height:calc(100% - 44px);object-fit:cover;object-position:50% 0;display:block}
+  .ava-w figure[data-p="0"]{transform:translate(200px,170px);z-index:3}
+  .ava-w figure[data-p="1"]{transform:translate(100px,85px) scale(.96);z-index:2;filter:brightness(.82)}
+  .ava-w figure[data-p="2"]{transform:translate(0,0) scale(.92);z-index:1;filter:brightness(.66)}
+
+  /* T6 · dimensão: quatro números e o mapa com os cadastros de cada regional */
+  .dim-t{position:absolute;left:110px;top:110px;width:720px}
+  .tf-dim .d-h2{font-size:68px;margin-bottom:56px}
+  .dim-n{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .dim-n>div{padding:30px 32px;border-radius:30px;background:#fff;box-shadow:0 14px 34px rgba(46,8,69,.07)}
+  .dim-n b{display:block;font:900 84px/1 'Archivo',sans-serif;font-stretch:120%;color:var(--tv)}
+  .dim-n>div:nth-child(2) b,.dim-n>div:nth-child(3) b{color:var(--tp)}
+  .dim-n b small{font-size:.55em;font-stretch:100%}
+  .dim-n b small:first-child{vertical-align:.25em;margin-right:4px}
+  .dim-n>div>span{display:block;margin-top:12px;font:600 21px/1.3 'Archivo',sans-serif;color:var(--dn)}
+  .dim-m{position:absolute;left:860px;top:150px;width:1000px}
+  .dim-m svg{width:100%;height:auto;display:block;overflow:visible}
+  .dim-m .uf{fill:#E6D6FA;stroke:#fff;stroke-width:3}
+  .dim-m .bo circle{fill:rgba(238,34,128,.55);stroke:#EE2280;stroke-width:2.5}
+  .dim-m .bo{transform:scale(0);opacity:0;transition:transform .4s,opacity .4s}
+  .sl.on .dim-m .bo{transform:none;opacity:1;transition:transform .9s cubic-bezier(.34,1.56,.64,1) calc(var(--k)*.08s + .9s),opacity .5s ease calc(var(--k)*.08s + .9s)}
+  .dim-m text{font:800 19px 'Archivo',sans-serif;fill:#fff;text-anchor:middle}
+  .rk{list-style:none;margin:22px 0 0 40px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+  .rk li{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:30px;background:#fff;box-shadow:0 8px 20px rgba(46,8,69,.06);font:600 17px 'Archivo',sans-serif;color:var(--dn)}
+  .rk i{width:38px;height:38px;border-radius:50%;background:var(--tp);display:flex;align-items:center;justify-content:center;font:800 14px 'Archivo',sans-serif;font-style:normal;color:#fff}
+  .rk b{font-weight:900;color:var(--tp)}
+  .dim-m p{display:flex;align-items:center;gap:14px;margin:30px 0 0 40px;font:500 19px 'Archivo',sans-serif;color:#6B4A85}
+  .dim-m p i{width:22px;height:22px;border-radius:50%;background:rgba(238,34,128,.55);border:2.5px solid #EE2280}
+  .dim-m p b{color:var(--dn)}
+
+  /* T7 · estrutura: a coordenação geral à esquerda e as sete equipes ligadas a ela */
+  .est-t{position:absolute;left:110px;top:100px}
+  .tf-est .d-h2{font-size:68px}
+  .est-c{position:absolute;left:110px;top:300px;width:470px;height:640px;border-radius:40px;background:var(--tv);padding:52px 48px;overflow:hidden;display:flex;flex-direction:column;color:#fff}
+  .est-c .tf-a{right:-50px;top:360px;font-size:380px;color:rgba(238,34,128,.9)}
+  .est-c small{position:relative;font:800 14px 'Archivo',sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--tl)}
+  .est-c>b{position:relative;margin-top:16px;font:900 44px/1.08 'Archivo',sans-serif;font-stretch:110%}
+  .est-c>span.sub{position:relative;margin-top:16px;font:500 19px/1.4 'Archivo',sans-serif;color:rgba(246,239,255,.8)}
+  .est-c p{position:relative;margin:auto 0 0;padding:22px 24px;border-radius:22px;background:#3A0C63;font:500 18px/1.4 'Archivo',sans-serif;color:#fff}
+  .est-c p b{display:block;font:900 56px/1 'Archivo',sans-serif;font-stretch:120%;color:#fff;margin-bottom:6px}
+  .est-f{position:absolute;left:580px;top:270px;width:120px;height:700px;fill:none;stroke:#CDB6EA;stroke-width:3}
+  .est-f path{stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset .3s}
+  .sl.on .est-f path{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease .8s}
+  .est-g{position:absolute;left:700px;right:110px;top:300px;height:640px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:18px 22px}
+  .est-g li{position:relative;padding:22px 28px;border-radius:24px;background:#fff;box-shadow:0 14px 34px rgba(46,8,69,.07);display:flex;flex-direction:column;justify-content:center}
+  .est-g li::before{content:'';position:absolute;left:0;top:22px;bottom:22px;width:6px;border-radius:0 6px 6px 0;background:var(--tv)}
+  .est-g li:nth-child(even)::before{background:var(--tp)}
+  .est-g b{font:800 24px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .est-g span{margin-top:4px;font:400 17px/1.35 'Archivo',sans-serif;color:#6B4A85}
+  .est-g em{align-self:flex-start;margin-top:10px;padding:4px 12px;border-radius:12px;background:#F1E6FD;font:700 14px 'Archivo',sans-serif;font-style:normal;color:var(--tv)}
+  .est-g li.lg{background:none;box-shadow:none;border:2px dashed #CDB6EA;font:500 18px/1.45 'Archivo',sans-serif;color:#6B4A85}
+  .est-g li.lg::before{display:none}
+
+  /* T8 · processo: os sete passos numa linha que se acende, e a volta ao planejamento */
+  .pro-t{position:absolute;left:110px;top:110px}
+  .tf-pro .d-h2{font-size:70px}
+  .pro-f{position:absolute;left:110px;right:110px;top:420px;height:560px}
+  .pro-l{position:absolute;left:0;top:0;width:100%;height:120px;fill:none;stroke-width:4;stroke-linecap:round}
+  .pro-l .base{stroke:rgba(232,166,255,.25)}
+  .pro-l .vai{stroke:var(--tp);stroke-dasharray:1620;stroke-dashoffset:1620}
+  .sl.on .pro-l .vai{stroke-dashoffset:0;transition:stroke-dashoffset 3.6s cubic-bezier(.45,0,.55,1) .8s}
+  .pro-f ol{position:absolute;left:0;right:0;top:0;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr)}
+  .pro-f li{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;opacity:.25;transition:opacity .4s}
+  .sl.on .pro-f li{opacity:1;transition:opacity .6s ease calc(var(--k)*.5s + .9s)}
+  .pro-f i{width:120px;height:120px;border-radius:50%;background:var(--tv);border:4px solid rgba(232,166,255,.4);display:flex;align-items:center;justify-content:center;font:900 52px 'Archivo',sans-serif;font-stretch:120%;font-style:normal;color:#fff;transition:background .4s,border-color .4s}
+  .sl.on .pro-f i{background:#fff;border-color:#fff;color:var(--tv);transition:background .6s ease calc(var(--k)*.5s + .9s),border-color .6s ease calc(var(--k)*.5s + .9s),color .6s ease calc(var(--k)*.5s + .9s)}
+  .pro-f li:last-child i{background:var(--tp);border-color:var(--tp);color:#fff}
+  .sl.on .pro-f li:last-child i{background:var(--tp);border-color:var(--tp);color:#fff}
+  .pro-f b{margin-top:26px;font:800 23px/1.2 'Archivo',sans-serif;color:#fff}
+  .pro-f li span{margin-top:12px;font:400 17px/1.4 'Archivo',sans-serif;color:rgba(246,239,255,.72)}
+  .pro-v{position:absolute;left:0;top:380px;width:100%;height:150px;fill:none;stroke:var(--tl);stroke-width:3;stroke-dasharray:10 10;opacity:0;transition:opacity .4s}
+  .pro-v .pt{stroke-dasharray:none;stroke-linejoin:round}
+  .sl.on .pro-v{opacity:.7;transition:opacity 1s ease 4.4s}
+  .pro-n{position:absolute;left:0;right:0;top:445px;margin:0;text-align:center;font:600 17px 'Archivo',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--tl);opacity:0;transition:opacity .4s}
+  .sl.on .pro-n{opacity:1;transition:opacity 1s ease 4.6s}
+
   /* ===== Bloco · Programas de Premiação (identidade do Nota 1000: azul-marinho, rosa e os anéis coloridos) ===== */
   .pr{--dn:#163A6B;--dy:#E3E41A;--dc:#F3F5FB;--ds:#14295A;--dk:#E5176D;--pc:#69C9E0;--pp:#634EA0;--po:#EF4B2A;--mb:#0B1E8C;--mg:#E8B84A;background:#0E1F47}
   .lombada.pz{background:linear-gradient(#634EA0 0 20%,#69C9E0 20% 40%,#E3E41A 40% 60%,#E5176D 60% 80%,#EF4B2A 80%)}
@@ -2981,6 +3152,115 @@
     </div>
   </section>
 
+    <!-- ===== Bloco · Transforma Educação PB · parte 1: o que é ===== -->
+  <section class="sl d tf d-abre tf-abre" data-bloco="transforma" aria-label="Transforma Educação PB">
+    <div class="tf-k " aria-hidden="true"><span class="l" style="left:-30px;top:-150px;font-size:380px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="w o" style="left:300px;top:-200px;font-size:360px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="w" style="left:560px;top:-190px;font-size:330px;--w0:100%;--w1:125%;--g0:900;--g1:800;--t:8s;--k:2">S</span><span class="l" style="left:860px;top:-120px;font-size:300px;--w0:62%;--w1:62%;--g0:300;--g1:500;--t:10s;--k:3">/</span><span class="w" style="left:1060px;top:-200px;font-size:330px;--w0:125%;--w1:80%;--g0:900;--g1:900;--t:9s;--k:4">n</span><span class="w" style="left:1420px;top:-150px;font-size:320px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:5">t</span><span class="w o" style="left:1640px;top:-230px;font-size:330px;--w0:125%;--w1:100%;--g0:300;--g1:100;--t:10s;--k:6">o</span><span class="p" style="left:-40px;top:690px;font-size:420px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:8s;--k:9">a</span><span class="w" style="left:330px;top:880px;font-size:300px;--w0:125%;--w1:90%;--g0:900;--g1:900;--t:9s;--k:10">n</span><span class="l o" style="left:560px;top:900px;font-size:300px;--w0:62%;--w1:80%;--g0:100;--g1:300;--t:11s;--k:11">m</span><span class="w" style="left:840px;top:920px;font-size:300px;--w0:62%;--w1:62%;--g0:200;--g1:100;--t:12s;--k:12">T</span><span class="w" style="left:1040px;top:930px;font-size:300px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:8s;--k:13">a</span><span class="w" style="left:1300px;top:900px;font-size:320px;--w0:100%;--w1:125%;--g0:900;--g1:700;--t:9s;--k:14">S</span><span class="l" style="left:1560px;top:930px;font-size:300px;--w0:100%;--w1:62%;--g0:900;--g1:700;--t:10s;--k:15">f</span><span class="l" style="left:1720px;top:700px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:16">m</span></div>
+    <img class="d-logo" src="assets/transforma-roxo-crop.png" alt="Transforma Educação PB 2026">
+    <div class="d-letter"><span>Formação continuada · rede estadual</span><b>Formar quem educa, em toda a Paraíba</b></div>
+    <div class="d-card">
+      <span class="tf-a" aria-hidden="true">a</span>
+      <img class="marca" src="assets/transforma-rosa-crop.png" alt="">
+      <p class="d-txt">O <b>Transforma Educação PB</b> é a política estadual de formação continuada dos profissionais da educação da Paraíba, conduzida pela GEFDP. Organiza-se em <b>cursos por áreas do conhecimento e formações de caráter geral</b>, com base na BNCC, em trilhas formativas interdisciplinares e transversais. Por meio de <b>plataformas digitais</b>, com videoaulas, ambiente virtual e tutoria, chega a professores de todas as regionais, com foco no fortalecimento das práticas pedagógicas.</p>
+      <div class="lombada tf-lb" aria-hidden="true"><span>Eixo I — <b>Formação que impacta</b></span></div>
+    </div>
+  </section>
+
+  <section class="sl d tf tf-rot" data-bloco="transforma" aria-label="O Transforma em seis partes">
+    <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
+    <div class="rot-t">
+      <div class="d-olho e" style="--d:.2">Transforma Educação PB · <em>roteiro</em></div>
+      <h2 class="d-h2 e" style="--d:.3">Seis partes para contar o programa</h2>
+    </div>
+    <ol class="rot-l"><li class="e ag" style="--d:0.45"><i>01</i><div><b>O Transforma Educação PB hoje</b><span>Identidade, relevância, abrangência e estrutura atual</span></div><em>agora</em></li><li class="e" style="--d:0.55"><i>02</i><div><b>2025 · Implementação</b><span>Construção e execução do primeiro ciclo formativo</span></div></li><li class="e" style="--d:0.65"><i>03</i><div><b>2026 · Expansão e consolidação</b><span>Ampliação curricular, tecnológica e operacional</span></div></li><li class="e" style="--d:0.75"><i>04</i><div><b>Evolução comparativa · 2025 × 2026</b><span>Produção, resultados, investimentos e capacidade de atendimento</span></div></li><li class="e" style="--d:0.85"><i>05</i><div><b>Impacto e relevância político-institucional</b><span>Alcance territorial, valorização profissional e fortalecimento da política</span></div></li><li class="e" style="--d:0.95"><i>06</i><div><b>2027 · Perspectivas e autonomia tecnológica</b><span>Continuidade, expansão, investimentos e ambiente virtual próprio</span></div></li></ol>
+  </section>
+
+  <section class="sl d tf tf-con nclaro" data-bloco="transforma" aria-label="Conceito e finalidade">
+    <div class="con-t">
+      <div class="d-olho e" style="--d:.3">01 · Conceito e finalidade</div>
+      <h2 class="d-h2 e" style="--d:.4">Uma política estadual de <span>formação continuada</span></h2>
+      <ul class="con-l"><li class="e" style="--d:0.60"><i><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></i><div><b>Política estadual</b><span>de formação continuada da rede</span></div></li><li class="e" style="--d:0.70"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 4 2 4 5"/></svg></i><div><b>Democratização</b><span>do acesso à formação</span></div></li><li class="e" style="--d:0.80"><i><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10 8.5v4l3.5-2z"/></svg></i><div><b>Tecnologias educacionais</b><span>a serviço do ensino e da aprendizagem</span></div></li><li class="e" style="--d:0.90"><i><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></i><div><b>Larga escala</b><span>atendimento a toda a rede, ao mesmo tempo</span></div></li><li class="e" style="--d:1.00"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></i><div><b>Alinhamento</b><span>às políticas educacionais da Secretaria</span></div></li><li class="e" style="--d:1.10"><i><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg></i><div><b>Valorização</b><span>dos profissionais da educação</span></div></li></ul>
+    </div>
+    <div class="con-p">
+      <div class="tf-k " aria-hidden="true"><span class="l" style="left:-40px;top:-110px;font-size:420px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="w o" style="left:330px;top:-60px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="w" style="left:-60px;top:330px;font-size:330px;--w0:125%;--w1:110%;--g0:900;--g1:900;--t:10s;--k:2">R</span><span class="p" style="left:330px;top:560px;font-size:420px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:8s;--k:3">a</span><span class="l" style="left:250px;top:330px;font-size:260px;--w0:62%;--w1:62%;--g0:300;--g1:500;--t:10s;--k:4">/</span><span class="w" style="left:-30px;top:780px;font-size:330px;--w0:125%;--w1:80%;--g0:900;--g1:900;--t:9s;--k:5">n</span><span class="l" style="left:440px;top:860px;font-size:300px;--w0:100%;--w1:125%;--g0:900;--g1:700;--t:9s;--k:6">S</span></div>
+      <blockquote class="e" style="--d:.9"><p>“Cursos por áreas do conhecimento e formações de caráter geral, destinados aos docentes da rede estadual, <b>com foco no fortalecimento das práticas pedagógicas</b>.”</p><cite>Edital SEE-PB/ParaíbaTEC nº 004/2026 · item 1.2</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="sl d tf pano tf-vid" data-bloco="transforma" data-pano="tfplat" aria-label="Formação em plataformas digitais: videoaulas">
+    <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
+    <div class="vid-t">
+      <div class="d-olho e" style="--d:.3">02 · Como chega ao professor</div>
+      <h2 class="d-h2 e" style="--d:.4">Formação em <span>plataformas digitais</span></h2>
+      <p class="d-txt e" style="--d:.55">Cada curso é feito de <b>videoaulas</b> gravadas por professores formadores, com materiais e atividades no ambiente virtual. O profissional estuda <b>no seu tempo, de onde estiver</b>, sem sair da escola.</p>
+      <ul class="vid-c e" style="--d:.7"><li>Videoaulas</li><li>Materiais</li><li>Atividades</li><li>Tutoria</li></ul>
+    </div>
+    <figure class="vid-f e" style="--d:.5">
+      <video muted playsinline loop preload="auto" poster="assets/transforma/videoaula-capa.jpg"><source src="assets/transforma/videoaula.mp4" type="video/mp4"></video>
+      <button class="tf-som" type="button" aria-label="Ligar o som do vídeo"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg></button>
+      <figcaption>Trecho de uma videoaula · curso Legislação Educacional</figcaption>
+    </figure>
+  </section>
+
+  <section class="sl d tf pano tf-ava" data-bloco="transforma" data-pano="tfplat" aria-label="O ambiente virtual de aprendizagem">
+    <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
+    <div class="ava-t">
+      <div class="d-olho e" style="--d:.3">02 · Como chega ao professor</div>
+      <h2 class="d-h2 e" style="--d:.4">Tudo num <span>ambiente virtual</span></h2>
+      <p class="d-txt e" style="--d:.55">Hoje os cursos estão no ambiente virtual da <b>RIEH</b>, a Rede de Inovação para Educação Híbrida. Ali o cursista encontra as suas turmas, assiste às aulas, faz as atividades e acompanha o próprio progresso.</p>
+      <ol class="ava-l e" style="--d:.7"><li data-i="0"><i>1</i>Meus cursos</li><li data-i="1"><i>2</i>A turma</li><li data-i="2"><i>3</i>A aula</li></ol>
+    </div>
+    <div class="ava-w" aria-hidden="true">
+      <figure data-i="0"><div class="bar"><i></i><i></i><i></i><span>Painel · meus cursos</span></div><img src="assets/transforma/ava-painel.jpg" alt="" style="object-position:0 0"></figure>
+      <figure data-i="1"><div class="bar"><i></i><i></i><i></i><span>Turma · conteúdo, progresso e calendário</span></div><img src="assets/transforma/ava-turma.jpg" alt=""></figure>
+      <figure data-i="2"><div class="bar"><i></i><i></i><i></i><span>Aula · videoaula e texto de apoio</span></div><img src="assets/transforma/ava-aula.jpg" alt=""></figure>
+    </div>
+  </section>
+
+  <section class="sl d tf tf-dim conta nclaro" data-bloco="transforma" aria-label="Dimensão e abrangência estadual">
+    <div class="dim-t">
+      <div class="d-olho e" style="--d:.3">03 · Dimensão e abrangência</div>
+      <h2 class="d-h2 e" style="--d:.4">Do Litoral ao Sertão, <span>a rede inteira</span></h2>
+      <div class="dim-n">
+        <div class="e" style="--d:.6"><b><span data-v="16" data-ms="1800">16</span></b><span>Gerências Regionais</span></div>
+        <div class="e" style="--d:.7"><b><small>~</small><span data-v="600" data-ms="2200">600</span></b><span>escolas da rede estadual</span></div>
+        <div class="e" style="--d:.8"><b><span data-v="8" data-ms="1600">8</span></b><span>cursos ofertados em 2026</span></div>
+        <div class="e" style="--d:.9"><b><span data-v="240" data-ms="2200">240</span><small>h</small></b><span>de carga horária ofertada</span></div>
+      </div>
+    </div>
+    <div class="dim-m">
+      <svg viewBox="-20 -60 940 600" role="img" aria-label="Mapa da Paraíba com os cadastros na plataforma por regional"><path class="uf" d="M270.4 333.7 L280.3 328.3 L281.8 322.4 L289.5 310.9 L287.6 305.3 L302.1 303.5 L312.6 303.5 L325.6 287.8 L328.8 288.1 L340.9 284.6 L346.9 284.6 L359.9 292.7 L361.9 297.8 L380.6 303.8 L387.9 308.7 L396.9 314.2 L394.6 321.1 L403.3 330.6 L394.3 335.4 L394.1 335.5 L382.0 340.0 L373.2 344.1 L362.9 353.3 L355.1 367.1 L363.5 381.4 L365.9 385.7 L368.5 392.3 L365.5 400.1 L361.3 404.8 L350.7 406.2 L344.7 421.6 L334.8 428.4 L330.0 435.3 L320.6 438.6 L322.9 445.7 L333.9 442.4 L350.2 444.2 L363.6 449.7 L366.1 455.8 L364.1 462.1 L367.4 470.5 L367.3 478.9 L363.7 489.3 L371.3 490.0 L372.1 498.1 L381.3 510.2 L390.8 511.2 L395.3 516.5 L402.0 519.6 L410.3 518.7 L412.0 513.7 L420.7 508.2 L431.3 501.2 L448.1 493.7 L470.9 485.9 L469.3 482.5 L484.1 475.7 L478.4 466.4 L484.1 463.4 L484.3 447.3 L487.8 438.8 L496.8 435.8 L497.0 428.6 L505.0 427.9 L517.8 433.2 L525.4 431.3 L529.2 424.5 L529.1 410.9 L536.1 407.1 L558.1 406.6 L566.9 411.9 L569.0 403.9 L577.5 396.5 L585.0 401.0 L597.8 401.1 L610.9 400.4 L621.7 407.0 L625.8 407.6 L639.4 402.4 L649.6 402.2 L653.5 397.0 L666.1 393.2 L674.2 391.1 L695.6 380.5 L699.1 382.7 L710.1 377.6 L712.8 373.3 L720.0 370.5 L726.3 373.0 L733.7 369.3 L735.7 360.0 L731.4 354.6 L739.4 339.1 L741.0 332.5 L751.1 325.6 L754.7 329.5 L770.9 323.1 L775.5 318.4 L777.7 316.9 L789.7 310.6 L796.8 307.6 L809.9 312.9 L818.3 311.7 L828.7 314.6 L837.2 313.1 L856.5 327.5 L856.5 336.2 L862.0 345.1 L886.3 345.2 L890.8 347.3 L896.4 338.4 L895.3 333.8 L897.8 310.6 L899.7 298.1 L897.1 277.9 L900.0 257.3 L893.6 251.7 L891.6 238.8 L888.9 234.8 L885.1 228.8 L882.8 217.0 L886.2 200.0 L876.1 191.4 L870.2 169.0 L868.7 158.4 L868.8 150.8 L863.9 147.3 L861.1 131.4 L860.3 104.9 L846.7 109.1 L840.1 114.2 L831.5 107.3 L827.7 109.0 L820.1 119.9 L809.2 119.4 L802.3 112.8 L790.9 117.9 L775.8 116.7 L770.6 110.6 L760.7 105.5 L753.0 104.8 L737.0 102.6 L725.2 106.0 L721.4 104.2 L716.3 98.6 L708.9 97.5 L702.8 95.7 L692.9 100.9 L677.9 103.9 L676.4 104.1 L655.9 105.3 L639.2 106.3 L634.4 104.3 L625.4 103.6 L609.2 86.3 L604.8 89.6 L604.7 89.7 L601.6 91.7 L587.0 92.1 L575.2 92.8 L569.6 86.0 L560.5 84.1 L559.4 78.3 L563.3 66.2 L559.7 60.4 L548.6 62.8 L537.1 60.8 L528.5 76.6 L513.3 75.5 L512.3 82.0 L506.2 96.9 L506.9 103.1 L507.4 108.1 L517.5 112.6 L518.0 117.0 L526.4 122.6 L527.3 137.4 L510.1 129.4 L508.6 133.1 L500.0 155.3 L505.7 161.2 L512.2 165.8 L511.0 180.5 L503.4 186.0 L499.6 185.7 L497.9 193.4 L489.8 206.2 L478.2 205.6 L470.8 205.1 L465.8 216.3 L459.5 215.8 L452.9 207.4 L454.4 202.5 L461.1 184.7 L452.2 185.2 L451.5 173.4 L437.4 160.6 L420.3 166.5 L409.2 172.6 L405.0 158.5 L399.2 155.7 L392.0 161.3 L382.9 165.9 L371.0 168.5 L365.5 176.0 L356.3 182.3 L346.8 182.0 L342.2 178.9 L338.9 167.7 L340.2 160.9 L328.8 151.0 L322.3 153.8 L307.7 152.9 L290.1 155.8 L294.3 144.4 L291.1 131.9 L294.7 115.3 L304.5 115.5 L310.3 110.2 L313.6 93.5 L311.9 83.0 L317.6 67.3 L324.3 64.1 L328.6 57.2 L338.1 57.6 L338.7 51.2 L347.0 42.4 L354.3 40.7 L364.4 28.5 L360.3 26.2 L360.6 4.7 L347.4 0.0 L341.9 0.2 L314.1 13.1 L310.8 18.7 L299.0 19.3 L296.0 26.8 L281.7 28.4 L270.9 29.2 L260.3 33.9 L247.4 37.2 L239.3 34.1 L231.8 36.9 L224.0 49.8 L226.7 60.4 L216.0 60.5 L208.9 69.8 L205.4 79.2 L191.6 87.7 L186.5 90.5 L171.5 92.4 L167.3 102.1 L157.3 99.6 L146.1 113.0 L140.5 106.5 L129.9 107.5 L121.5 104.1 L115.3 104.0 L108.0 109.1 L95.5 98.0 L89.0 97.8 L82.4 87.2 L71.9 85.8 L63.9 82.6 L62.7 76.3 L69.5 69.1 L59.1 75.0 L52.7 71.7 L45.9 74.9 L39.1 80.1 L51.4 89.9 L44.1 101.1 L34.6 110.9 L35.1 115.2 L35.8 114.6 L27.7 126.6 L30.8 131.8 L26.3 137.0 L26.8 143.1 L21.0 154.9 L25.6 166.6 L34.3 172.3 L25.7 179.0 L21.2 187.1 L20.3 190.5 L0.0 201.7 L5.2 216.2 L0.0 220.6 L16.7 228.7 L20.7 232.6 L21.6 232.9 L24.7 243.1 L19.8 252.3 L18.9 264.8 L27.4 264.0 L32.9 272.3 L39.1 278.6 L47.8 279.6 L52.2 288.4 L48.9 298.5 L38.4 316.9 L36.7 326.5 L27.3 327.1 L25.4 348.2 L18.6 354.2 L13.9 354.7 L11.4 364.0 L17.8 367.0 L31.6 380.9 L38.9 394.3 L60.9 393.3 L69.8 386.0 L75.0 386.6 L80.6 388.8 L92.9 376.9 L99.4 380.4 L102.9 390.8 L106.4 399.0 L106.9 410.0 L111.0 412.5 L123.1 409.4 L136.2 400.1 L143.6 403.7 L146.2 409.0 L155.9 411.7 L157.6 398.4 L164.4 392.9 L173.2 399.9 L182.9 397.0 L195.3 381.4 L205.7 370.9 L216.5 369.0 L221.9 364.9 L226.1 372.1 L229.3 364.9 L231.0 361.2 L233.5 358.4 L251.4 341.5 L259.5 342.1 L270.4 333.7Z"/><g transform="translate(885 249)"><g class="bo" style="--k:0"><title>1ª GRE · João Pessoa: 2.030 cadastros</title><circle r="44.0"/><text x="16" y="7">1ª</text></g></g><g transform="translate(654 275)"><g class="bo" style="--k:2"><title>3ª GRE · Campina Grande: 1.861 cadastros</title><circle r="42.6"/><text y="-10">3ª</text></g></g><g transform="translate(858 247)"><g class="bo" style="--k:15"><title>16ª GRE · Santa Rita: 1.249 cadastros</title><circle r="36.7"/><text x="-12" y="7">16ª</text></g></g><g transform="translate(742 188)"><g class="bo" style="--k:1"><title>2ª GRE · Guarabira: 1.139 cadastros</title><circle r="35.5"/><text y="7">2ª</text></g></g><g transform="translate(337 227)"><g class="bo" style="--k:5"><title>6ª GRE · Patos: 800 cadastros</title><circle r="31.3"/><text y="7">6ª</text></g></g><g transform="translate(824 186)"><g class="bo" style="--k:13"><title>14ª GRE · Mamanguape: 647 cadastros</title><circle r="29.2"/><text y="7">14ª</text></g></g><g transform="translate(46 197)"><g class="bo" style="--k:8"><title>9ª GRE · Cajazeiras: 578 cadastros</title><circle r="28.1"/><text y="7">9ª</text></g></g><g transform="translate(121 167)"><g class="bo" style="--k:9"><title>10ª GRE · Sousa: 548 cadastros</title><circle r="27.7"/><text y="7">10ª</text></g></g><g transform="translate(778 297)"><g class="bo" style="--k:11"><title>12ª GRE · Itabaiana: 544 cadastros</title><circle r="27.6"/><text y="7">12ª</text></g></g><g transform="translate(139 291)"><g class="bo" style="--k:6"><title>7ª GRE · Itaporanga: 487 cadastros</title><circle r="26.7"/><text y="7">7ª</text></g></g><g transform="translate(373 425)"><g class="bo" style="--k:4"><title>5ª GRE · Monteiro: 446 cadastros</title><circle r="25.9"/><text y="7">5ª</text></g></g><g transform="translate(649 304)"><g class="bo" style="--k:14"><title>15ª GRE · Queimadas: 442 cadastros</title><circle r="25.9"/><text y="7">15ª</text></g></g><g transform="translate(593 103)"><g class="bo" style="--k:3"><title>4ª GRE · Cuité: 391 cadastros</title><circle r="24.9"/><text y="7">4ª</text></g></g><g transform="translate(230 71)"><g class="bo" style="--k:7"><title>8ª GRE · Catolé do Rocha: 312 cadastros</title><circle r="23.3"/><text y="7">8ª</text></g></g><g transform="translate(176 391)"><g class="bo" style="--k:10"><title>11ª GRE · Princesa Isabel: 296 cadastros</title><circle r="23.0"/><text y="7">11ª</text></g></g><g transform="translate(219 170)"><g class="bo" style="--k:12"><title>13ª GRE · Pombal: 283 cadastros</title><circle r="22.7"/><text y="7">13ª</text></g></g></svg>
+      <p class="e" style="--d:1.4"><i></i>Cadastros na plataforma por regional · <b>12.053</b> no total</p><ol class="rk"><li class="e" style="--d:1.50"><i>1ª</i>João Pessoa<b>2.030</b></li><li class="e" style="--d:1.58"><i>3ª</i>Campina Grande<b>1.861</b></li><li class="e" style="--d:1.66"><i>16ª</i>Santa Rita<b>1.249</b></li><li class="e" style="--d:1.74"><i>2ª</i>Guarabira<b>1.139</b></li><li class="e" style="--d:1.82"><i>6ª</i>Patos<b>800</b></li></ol>
+    </div>
+  </section>
+
+  <section class="sl d tf tf-est nclaro" data-bloco="transforma" aria-label="Estrutura organizacional">
+    <div class="est-t">
+      <div class="d-olho e" style="--d:.3">04 · Estrutura organizacional</div>
+      <h2 class="d-h2 e" style="--d:.4">Uma equipe para <span>cada etapa</span></h2>
+    </div>
+    <div class="est-c e" style="--d:.55">
+      <span class="tf-a" aria-hidden="true">a</span>
+      <small>no centro</small><b>Coordenação geral do programa</b><span class="sub">GEFDP · Secretaria de Estado da Educação</span>
+      <p><b>60</b> vagas de bolsistas no Edital SEE-PB/ParaíbaTEC nº 004/2026</p>
+    </div>
+    <svg class="est-f" viewBox="0 0 120 700" preserveAspectRatio="none" aria-hidden="true"><path d="M0 350H50M50 90V610M50 90H120M50 263H120M50 437H120M50 610H120"/></svg>
+    <ul class="est-g"><li class="e" style="--d:0.70"><b>Equipe pedagógica</b><span>desenho dos cursos e das trilhas</span><em>1 apoio pedagógico</em></li><li class="e" style="--d:0.78"><b>Produção de conteúdos</b><span>roteiros, videoaulas e materiais</span><em>24 professores · 5 supervisores · 2 revisores · 1 designer</em></li><li class="e" style="--d:0.86"><b>Formadores e tutores</b><span>acompanham as turmas no ambiente virtual</span><em>22 tutores · 1 supervisor de tutoria</em></li><li class="e" style="--d:0.94"><b>Equipe técnica e tecnológica</b><span>plataforma, acessos e integrações</span><em>2 de tecnologia da informação</em></li><li class="e" style="--d:1.02"><b>Suporte aos cursistas</b><span>dúvidas, acesso e orientação</span></li><li class="e" style="--d:1.10"><b>Monitoramento e dados</b><span>indicadores por curso, escola e regional</span><em>2 de análise de dados</em></li><li class="e" style="--d:1.18"><b>Gestão da certificação</b><span>emissão e validação dos certificados</span></li><li class="e lg" style="--d:1.3">Os números em destaque são as vagas de bolsistas previstas no Edital SEE-PB/ParaíbaTEC nº 004/2026.</li></ul>
+  </section>
+
+  <section class="sl d tf tf-pro" data-bloco="transforma" aria-label="Processo metodológico">
+    <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
+    <div class="pro-t">
+      <div class="d-olho e" style="--d:.3">05 · Processo metodológico</div>
+      <h2 class="d-h2 e" style="--d:.4">Do planejamento ao resultado, <span>um ciclo</span></h2>
+    </div>
+    <div class="pro-f">
+      <svg class="pro-l" viewBox="0 0 1700 120" aria-hidden="true"><path class="base" d="M40 60H1660"/><path class="vai" d="M40 60H1660"/></svg>
+      <ol><li style="--k:0"><i>1</i><b>Planejamento pedagógico e curricular</b><span>trilhas e cursos definidos com base na BNCC e nas prioridades da rede</span></li><li style="--k:1"><i>2</i><b>Editais e composição das equipes</b><span>seleção pública de professores, supervisores e apoio técnico</span></li><li style="--k:2"><i>3</i><b>Produção de conteúdos e materiais</b><span>roteiros, gravação das videoaulas, materiais e atividades</span></li><li style="--k:3"><i>4</i><b>Oferta dos cursos e enturmação</b><span>inscrições e organização das turmas no ambiente virtual</span></li><li style="--k:4"><i>5</i><b>Acompanhamento, tutoria e avaliação</b><span>tutores acompanham as turmas; atividades avaliativas</span></li><li style="--k:5"><i>6</i><b>Certificação dos profissionais</b><span>certificado para quem conclui o percurso</span></li><li style="--k:6"><i>7</i><b>Consolidação dos resultados e indicadores</b><span>dados por curso, escola e regional orientam o próximo ciclo</span></li></ol>
+      <svg class="pro-v" viewBox="0 0 1700 150" aria-hidden="true"><path d="M1660 20V80Q1660 120 1620 120H80Q40 120 40 80V30"/><path class="pt" d="M28 42L40 22 52 42"/></svg>
+      <p class="pro-n">os indicadores voltam para o planejamento do ciclo seguinte</p>
+    </div>
+  </section>
+
   <div class="navs" id="navs"><button type="button" id="auto" aria-label="Apresentação automática" aria-pressed="false" hidden><svg class="pl" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg><svg class="pa" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg><svg class="an" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/></svg></button><button type="button" id="ant" aria-label="Slide anterior"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span id="cont">02 / 05</span><button type="button" id="prox" aria-label="Próximo slide"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
 </div>
 
@@ -3011,7 +3291,7 @@
   // e zoom na logo e no lema; depois tudo congela num zoom leve e um toque (ou tecla) abre o painel.
   (function () {
     var stage = document.getElementById('stage'), intro = document.getElementById('intro');
-    if (location.hash === '#menu' || /^#(s\d+|(diretores|premios|talk|inicial|espanhol)(-\d+)?)$/.test(location.hash) || matchMedia('(prefers-reduced-motion: reduce)').matches) { intro.remove(); return; }
+    if (location.hash === '#menu' || /^#(s\d+|(diretores|premios|talk|inicial|espanhol|transforma)(-\d+)?)$/.test(location.hash) || matchMedia('(prefers-reduced-motion: reduce)').matches) { intro.remove(); return; }
     var ic = function (k, cor) { var f = F[k], m = Math.max(f[0], f[1]); return '<svg viewBox="' + (f[0] - m) / 2 + ' ' + (f[1] - m) / 2 + ' ' + m + ' ' + m + '"><path d="' + f[2] + '" fill="' + cor + '"/></svg>'; };
     var ger = 'GERÊNCIA EXECUTIVA DE<br>FORMAÇÃO E DESENVOLVIMENTO<br>DOS PROFISSIONAIS DE EDUCAÇÃO';
     var seq = [['#0F89FF', 'balao', '#5F00D0'], ['#9966F7', 'capelo', '#FCEAE2'], ['#5F00D0', 'livro', '#F78BDB'], ['#9966F7', 'txt'], ['#F78BDB', 'balao', '#5F00D0'], ['#0F89FF', null], ['#5F00D0', 'capelo', '#9966F7'], ['#9966F7', 'nome'], ['#0F89FF', 'faixas', '#FCEAE2'], ['#5F00D0', 'seta', '#F78BDB']];
@@ -3046,8 +3326,8 @@
   })();
 
   // Logos dos programas: os que já têm apresentação própria abrem o arquivo; os que já têm bloco nesta apresentação entram nele.
-  var PRONTOS = { transforma: 1, nota: 1, jornada: 1, antes: 1, ieg: 1 };
-  var BLOCO_DE = { diretores: 'diretores', nota: 'premios', talk: 'talk', inicial: 'inicial', espanhol: 'espanhol' }, NOME = { diretores: 'Diretores', premios: 'Prêmios', talk: 'Talk & Learn', inicial: 'Formação Inicial', espanhol: 'Español en Movimiento' };
+  var PRONTOS = { nota: 1, jornada: 1, antes: 1, ieg: 1 };
+  var BLOCO_DE = { diretores: 'diretores', nota: 'premios', talk: 'talk', inicial: 'inicial', espanhol: 'espanhol', transforma: 'transforma' }, NOME = { diretores: 'Diretores', premios: 'Prêmios', talk: 'Talk & Learn', inicial: 'Formação Inicial', espanhol: 'Español en Movimiento', transforma: 'Transforma Educação PB' };
   var stage = document.getElementById('stage'), iniciar = document.getElementById('iniciar');
   var progs = [].slice.call(document.querySelectorAll('.prog:not([tabindex="-1"])'));
   document.querySelectorAll('.prog, .tile').forEach(function (b) {
@@ -3068,7 +3348,7 @@
     if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
     if (atual.dataset.pano && atual.dataset.pano === el.dataset.pano) panorama(atual, el);
     atual.classList.remove('on'); el.classList.add('on'); atual = el;
-    navs.classList.toggle('vis', el !== TR.main[0]); navs.classList.toggle('claro', el.classList.contains('pano') || el.classList.contains('nclaro'));
+    navs.classList.toggle('vis', el !== TR.main[0]); navs.classList.toggle('claro', (el.classList.contains('pano') && !el.classList.contains('tf')) || el.classList.contains('nclaro'));
     document.getElementById('cont').textContent = (trilho !== 'main' ? NOME[trilho] + ' · ' : '') + ('0' + (cur + 1)).slice(-2) + ' / ' + ('0' + L.length).slice(-2);
     el.dispatchEvent(new Event('entra'));
     autoSlide();
@@ -3177,6 +3457,19 @@
     }
     sec.addEventListener('entra', function () { clearInterval(t); tr.classList.remove('anda'); i = 0; tr.style.setProperty('--i', 0); marca(); t = setInterval(function () { if (sec.classList.contains('on')) anda(); }, 3200); });
     marca();
+  });
+  // Transforma (parte 1): vídeo que toca ao entrar e para ao sair, com botão de som; janelas do AVA que se revezam.
+  [].forEach.call(document.querySelectorAll('.tf-vid'), function (sl) {
+    var v = sl.querySelector('video'), b = sl.querySelector('.tf-som');
+    b.addEventListener('click', function (e) { e.stopPropagation(); v.muted = !v.muted; b.classList.toggle('ligado', !v.muted); b.setAttribute('aria-label', v.muted ? 'Ligar o som do vídeo' : 'Desligar o som do vídeo'); });
+    sl.addEventListener('entra', function () { try { v.currentTime = 0; } catch (e) {} var p = v.play(); if (p && p.catch) p.catch(function () {}); });
+    SL.forEach(function (x) { if (x !== sl) x.addEventListener('entra', function () { v.pause(); v.muted = true; b.classList.remove('ligado'); }); });
+  });
+  [].forEach.call(document.querySelectorAll('.ava-w'), function (w) {
+    var sec = w.closest('.sl'), fs = [].slice.call(w.children), ls = [].slice.call(sec.querySelectorAll('.ava-l li')), cur = 0, t;
+    function pos() { fs.forEach(function (f, k) { f.dataset.p = (k - cur + fs.length) % fs.length; }); ls.forEach(function (l, k) { l.classList.toggle('on', k === cur); }); }
+    sec.addEventListener('entra', function () { cur = 0; pos(); clearInterval(t); t = setInterval(function () { if (sec.classList.contains('on')) { cur = (cur + 1) % fs.length; pos(); } }, 3800); });
+    pos();
   });
   // Slides com dois passos (.dois): voltando de um slide adiante, entram já no segundo passo.
   // Participação (Formação Inicial): no segundo passo o painel claro cobre o canto da navegação, que fica escura.

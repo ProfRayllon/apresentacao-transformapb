@@ -4,55 +4,50 @@
 |---|---|
 | **Frente** | Formação |
 | **Status** | Institucionalizado *(a confirmar)* · modelo: `../../_modelo/institucionalizado.md` |
-| **Logo** | `assets/programas/transforma.png` |
-| **Apresentação atual** | `Transforma Educacao PB 2026.dc.html` (7 slides) |
+| **Logo** | `assets/programas/transforma.png` (menu) · `assets/transforma-roxo-crop.png` (rosa com cápsulas claras, sobre o violeta) · `assets/transforma-rosa-crop.png` (ameixa, sobre fundo claro) · `assets/transforma-branco-crop.png` |
+| **Apresentação atual** | bloco `transforma` no index.html (`index.html#transforma`), em construção por partes; a apresentação antiga `Transforma Educacao PB 2026.dc.html` fica como referência |
 | **Responsável na GEFDP** | |
 | **Público** | Profissionais da educação da rede estadual |
 
 ## Em uma frase
-Programa de formação continuada dos profissionais da educação da rede estadual, conduzido pela GEFDP.
+Política estadual de formação continuada dos profissionais da educação da rede estadual, conduzida pela GEFDP, com cursos por áreas do conhecimento e formações de caráter geral, com base na BNCC, oferecidos em plataformas digitais (videoaulas, ambiente virtual e tutoria).
 
-## O que já temos (da apresentação atual)
+## Estrutura da apresentação (seis partes)
+1. **O Transforma Educação PB hoje:** identidade, relevância, abrangência e estrutura atual *(feita, ver abaixo)*
+2. **2025 · Implementação:** construção e execução do primeiro ciclo formativo
+3. **2026 · Expansão e consolidação:** ampliação curricular, tecnológica e operacional
+4. **Evolução comparativa 2025 × 2026:** produção, resultados, investimentos e capacidade de atendimento
+5. **Impacto e relevância político-institucional:** alcance territorial, valorização profissional e fortalecimento da política de formação continuada
+6. **2027 · Perspectivas e autonomia tecnológica:** continuidade, expansão, investimentos e ambiente virtual próprio
 
-**1. Planejamento**
+## Conteúdo · parte 1 (8 slides)
+
+Identidade do programa: violeta `#6A0AC4`, rosa `#EE2280`, lilás `#E8A6FF` e ameixa; as letras "cinéticas" da arte (Archivo em larguras e pesos diferentes) mudam devagar de largura e de peso. Nesta parte não entram o sistema nem os cursos.
+
+1. **Abertura** (estilo do portfólio): a logo voa do menu ao centro e se acomoda no alto, à esquerda, sobre "Formar quem educa, em toda a Paraíba"; card lilás com a logo ameixa, o texto do que é o programa (base: item 1.2 do edital) e a lateral "Eixo I — Formação que impacta"; letras cinéticas em volta
+2. **Roteiro:** as seis partes da apresentação, com a primeira acesa ("agora")
+3. **01 · Conceito e finalidade** (fundo claro): política estadual, democratização do acesso, tecnologias educacionais, larga escala, alinhamento às políticas da Secretaria, valorização dos profissionais; painel violeta com as letras e o trecho do edital (item 1.2)
+4. **02 · Formação em plataformas digitais** (empurra para o lado): os primeiros 15 s de uma videoaula (Legislação Educacional), sem som, com botão para ligar o som
+5. **02 · Ambiente virtual** (continua o anterior): três janelas do AVA da RIEH (meus cursos, a turma e a aula) que se revezam na frente, sem o cabeçalho com o nome do usuário
+6. **03 · Dimensão e abrangência** (fundo claro): 16 GREs, ~600 escolas, 8 cursos em 2026 e 240 h, subindo; mapa da Paraíba com um círculo por regional, do tamanho dos cadastros na plataforma (12.053 no total), e as cinco maiores
+7. **04 · Estrutura organizacional** (fundo claro): a coordenação geral ligada às sete equipes (pedagógica, produção de conteúdos, formadores e tutores, técnica e tecnológica, suporte aos cursistas, monitoramento e dados, certificação), com as vagas do Edital nº 004/2026 (60 bolsistas: 24 professores produtores de conteúdo, incluindo o intérprete de Libras; 8 supervisores, sendo 5 de produção, 2 de revisão linguística e 1 de tutoria; 22 tutores; 1 apoio pedagógico; 2 de TI; 2 de análise de dados; 1 designer)
+8. **05 · Processo metodológico:** sete passos numa linha que se acende (planejamento → editais e equipes → produção → oferta e enturmação → acompanhamento, tutoria e avaliação → certificação → resultados e indicadores) e a volta ao planejamento
+
+Fontes: `materiais/2ª RETIFICAÇÃO - Edital 004_2026 ...pdf` (conceito, item 1.2; vagas, Anexo I), o vídeo `Legislação Educacional _ Recomposição das Aprendizagens na Paraíba.mp4` (recorte em `assets/transforma/videoaula.mp4`), os prints do AVA da RIEH em PDF (recortes em `assets/transforma/ava-*.jpg`) e `uploads/mapa_gres_transforma_2026.json` (cadastros por GRE).
+
+## Dados da apresentação antiga (para as próximas partes)
+
 - 3 eixos formativos, 8 cursos, 30 h cada (240 h no total):
   - **Eixo 01 · Institucional:** Google for Education; Legislação Educacional; Análise de dados e gestão da aprendizagem
   - **Eixo 02 · BNCC:** Leitura e Produção Textual; Matemática e Ciências da Natureza; Territórios, cultura e identidade no ensino de Ciências Humanas
   - **Eixo 03 · Transversais BNCC:** Computação na prática docente; Educação inclusiva: fundamentos, estratégias e acessibilidade
-- Faltam: objetivo/meta formal, cronograma previsto
-
-**2. Execução**
-- Sistema Transforma Educação PB: inscrição no catálogo, *Meus cursos*, certificado em PDF com código e QR Code, materiais de orientação
-- Situação dos cursos:
-  - **2 finalizados:** Google for Education, Legislação Educacional
-  - **3 em andamento:** os 3 do eixo BNCC
-  - **Inscrições prorrogadas:** Análise de dados
-  - **Inscrições abertas:** os 2 Transversais
-- Faltam: datas reais de cada etapa, parcerias
-
-**3. Equipe**
-- Falta tudo
-
-**4. Dados consolidados** (fonte: MonitorFormação; BNCC parcial em 21/10/2026)
-- **Alcance:** +14.000 inscritos, 16 GREs, +600 escolas
-- **Cursos finalizados:** 67,5% de conclusão (17.324 concluíram, 8.336 não)
-  - Google for Education: 69% (9.124 concluíram, de 13.228 inscrições)
-  - Legislação Educacional: 66% (8.785 concluíram, de 13.234 inscrições)
-- **Eixo BNCC:** 11% de conclusão parcial (4.350 de 39.997)
-- **Conclusão por GRE:** de 91,4% (13ª, Pombal) a 43,0% (16ª)
-- **A atualizar:** números finais do BNCC, Análise de dados e Transversais
-
-**5. Orçamento**
-- Falta tudo
-
-## Ajustes para a nova versão
-- Deixar mais objetivo: 1 slide por seção, poucos números grandes
-- Encaixar na identidade do portfólio (cartão com lateral GEFDP)
-- O slide do Sistema vira um apoio dentro de "Execução"
+- Alcance (MonitorFormação; BNCC parcial em 21/10/2026): +14.000 inscritos, 16 GREs, +600 escolas; 67,5% de conclusão nos cursos finalizados (Google for Education 69%, Legislação Educacional 66%); conclusão por GRE de 91,4% (13ª, Pombal) a 43,0% (16ª)
 
 ## Pendências
 - [ ] Confirmar o status
-- [ ] Cronograma previsto × realizado
-- [ ] Equipe
-- [ ] Orçamento
-- [ ] Dados atualizados (data de corte)
+- [ ] Estrutura organizacional: o fluxo e as equipes são uma proposta; ajustar à divisão real das equipes (e confirmar se "suporte aos cursistas" e "gestão da certificação" têm equipe própria)
+- [ ] Processo metodológico: é uma proposta de representação; validar as etapas com a coordenação
+- [ ] Mapa: a planilha `mapa_gres_transforma_2026` traz "cadastros por GRE" (12.053), diferente dos "+14.000 inscritos" da apresentação antiga; confirmar o indicador e a data de corte
+- [ ] "~600 escolas" e "8 cursos / 240 h em 2026": confirmar
+- [ ] Equipe, orçamento e cronograma (próximas partes)
+- [ ] Responsável na GEFDP
