@@ -1428,40 +1428,42 @@
   .tf-pub .d-tagc.pv .simb{width:340px;margin-bottom:56px}
   .tf-pub .d-tagc.pv .d-h2{font-size:44px}
 
-  /* T3 · objetivo: fundo violeta granulado; texto e os cinco cards à esquerda; à direita, a foto troca junto com o card aceso */
-  .tf-obj{background:radial-gradient(900px 700px at 0% 100%,rgba(46,40,220,.7),transparent 70%),radial-gradient(800px 600px at 100% 0%,rgba(238,34,128,.3),transparent 70%),radial-gradient(700px 600px at 35% 15%,rgba(150,40,240,.55),transparent 70%),#5A08B4}
+  /* T3 · objetivo: fundo branco; texto e os cinco cards roxos à esquerda; à direita, a foto em arco troca junto com o card aceso, com os ícones em volta */
+  .tf.tf-obj{background:#fff}
   .ob-t{position:absolute;left:120px;top:0;bottom:60px;width:980px;display:flex;flex-direction:column;justify-content:center}
   .tf-obj .d-h2{font-size:84px;line-height:.98;margin:18px 0 34px}
-  .ob-p{margin:0;font:400 27px/1.55 'Archivo',sans-serif;color:rgba(246,239,255,.86)}
-  .ob-p b{font-weight:800;color:#fff;background:linear-gradient(transparent 62%,rgba(238,34,128,.55) 62%) no-repeat 0 0/0% 100%;transition:background-size .9s cubic-bezier(.65,0,.35,1)}
+  .ob-p{margin:0;font:400 27px/1.55 'Archivo',sans-serif;color:#3A1458}
+  .ob-p b{font-weight:800;color:var(--dn);background:linear-gradient(transparent 62%,rgba(238,34,128,.35) 62%) no-repeat 0 0/0% 100%;transition:background-size .9s cubic-bezier(.65,0,.35,1)}
   .sl.on .ob-p b{background-size:100% 100%;transition-delay:1.2s}
-  .ob-r{margin:52px 0 18px;font:800 15px 'Archivo',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--tl)}
+  .ob-r{margin:52px 0 18px;font:800 15px 'Archivo',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--tv)}
   .ob-c{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-  .ob-c li{position:relative;height:190px;padding:22px 20px 20px;border-radius:22px;background:#fff;box-shadow:0 14px 30px rgba(30,0,70,.28);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;overflow:hidden}
-  .ob-c svg{width:50px;height:50px;fill:none;stroke:var(--tv);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(138,43,226,.55));transition:stroke .5s,filter .5s}
-  .ob-c em{position:absolute;right:20px;top:22px;font:900 15px 'Archivo',sans-serif;font-style:normal;letter-spacing:.08em;color:#B79AD6;transition:color .5s}
-  .ob-c b{font:800 20px/1.18 'Archivo',sans-serif;color:var(--dn);transition:color .5s}
+  .ob-c li{position:relative;height:170px;padding:22px 20px 20px;border-radius:22px;background:var(--tv);box-shadow:0 14px 28px rgba(106,10,196,.22);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;overflow:hidden}
+  .ob-c em{font:900 16px 'Archivo',sans-serif;font-style:normal;letter-spacing:.08em;color:var(--tl);transition:color .5s}
+  .ob-c b{font:800 21px/1.18 'Archivo',sans-serif;color:#fff}
   .ob-c li::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:0;background:#fff}
-  .ob-c li.on{background:var(--tp);box-shadow:0 22px 40px rgba(30,0,70,.45)}
-  .ob-c li.on em,.ob-c li.on b{color:#fff}
-  .ob-c li.on svg{stroke:#fff;filter:drop-shadow(0 0 8px rgba(255,255,255,.7))}
+  .ob-c li.on{background:var(--tp);box-shadow:0 22px 40px rgba(238,34,128,.35)}
+  .ob-c li.on em{color:#fff}
   .sl.on .ob-c li{transition:opacity .9s ease calc(var(--d,0)*1s + .35s),transform .6s cubic-bezier(.22,1,.36,1),background .5s,box-shadow .5s}
   .sl.on .ob-c li.on{transform:translateY(-10px)}
   .ob-c li.on::after{animation:obb var(--ob,3.6s) linear forwards}
   @keyframes obb{to{width:100%}}
-  .ob-como{margin:34px 0 0;padding-top:24px;border-top:1.5px solid rgba(232,166,255,.28);font:400 21px/1.5 'Archivo',sans-serif;color:rgba(246,239,255,.8)}
+  .ob-como{margin:34px 0 0;padding-top:24px;border-top:1.5px solid rgba(106,10,196,.18);font:400 21px/1.5 'Archivo',sans-serif;color:#3A1458}
   .ob-como b{color:var(--tp);font-weight:900;margin-right:6px;text-transform:uppercase;letter-spacing:.14em;font-size:16px}
-  .ob-f{position:absolute;left:1200px;top:84px;width:600px;height:850px;border-radius:300px 300px 40px 40px;overflow:hidden;background:#7A2BC8;box-shadow:0 50px 100px rgba(30,0,70,.5);opacity:0;transform:translateY(40px) scale(.97);transition:opacity .6s,transform .6s}
+  .ob-f{position:absolute;left:1230px;top:84px;width:570px;height:850px;border-radius:285px 285px 40px 40px;overflow:hidden;background:#7A2BC8;box-shadow:0 40px 80px rgba(60,0,120,.28);opacity:0;transform:translateY(40px) scale(.97);transition:opacity .6s,transform .6s}
   .sl.on .ob-f{opacity:1;transform:none;transition:opacity 1s ease .5s,transform 1.4s cubic-bezier(.22,1,.36,1) .5s}
   .ob-f figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1s ease}
   .ob-f figure.on{opacity:1}
   .ob-f img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.08);transition:transform 4.5s ease-out}
   .ob-f figure.on img{transform:none}
-  .ob-tag{position:absolute;left:1160px;top:820px;padding:16px 26px;border-radius:40px;background:#fff;box-shadow:0 18px 40px rgba(30,0,70,.4);font:800 20px 'Archivo',sans-serif;color:var(--dn);white-space:nowrap;display:flex;align-items:center;gap:12px;opacity:0;transition:opacity .6s}
+  .ob-tag{position:absolute;left:1180px;top:820px;padding:16px 26px;border-radius:40px;background:#fff;box-shadow:0 18px 40px rgba(60,0,120,.3);font:800 20px 'Archivo',sans-serif;color:var(--dn);white-space:nowrap;display:flex;align-items:center;gap:12px;opacity:0;transition:opacity .6s}
   .sl.on .ob-tag{opacity:1;transition:opacity .8s ease 1.4s}
   .ob-tag i{width:12px;height:12px;border-radius:50%;background:var(--tp)}
   .ob-tag span{display:inline-block;transition:opacity .35s,transform .35s}
   .ob-tag span.sai{opacity:0;transform:translateY(8px)}
+  .ob-ic svg{position:absolute;fill:none;stroke:var(--tv);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .8s,stroke .5s,scale .5s cubic-bezier(.22,1,.36,1)}
+  .sl.on .ob-ic svg{opacity:.85;animation:obi 5s ease-in-out calc(var(--k) * -1s) infinite alternate;transition:opacity 1s ease calc(var(--k)*.12s + 1s),stroke .5s,scale .5s cubic-bezier(.22,1,.36,1)}
+  .sl.on .ob-ic svg.on{opacity:1;stroke:var(--tp);scale:1.18}
+  @keyframes obi{from{translate:0 -8px;rotate:-4deg}to{translate:0 8px;rotate:4deg}}
 
   /* T4 · política estadual: card branco, texto centralizado e o fluxo das seis ideias numa linha que se acende */
   .tf-con .cartao{background:#fff}
@@ -3576,8 +3578,8 @@
     </div>
   </section>
 
-  <section class="sl d tf tf-obj" data-bloco="transforma" aria-label="Objetivo">
-    <div class="tf-grao" aria-hidden="true"></div>
+  <section class="sl d tf tf-obj nclaro" data-bloco="transforma" aria-label="Objetivo">
+    <div class="ob-ic" aria-hidden="true"><svg viewBox="0 0 24 24" style="left:1105px;top:150px;width:100px;height:100px;--k:0"><path d="M2.4 9.6 12 5.4l9.6 4.2L12 13.8z"/><path d="M6 11.5v4.3c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6v-4.3"/><path d="M20.6 10.2v4.3"/><circle cx="20.6" cy="15.3" r=".8"/><path d="M20.6 16.1l-.7 3h1.4z"/></svg><svg viewBox="0 0 24 24" style="left:1822px;top:250px;width:80px;height:80px;--k:1"><path d="M8.8 16.4c-.2-2.3-3.4-3.6-3.4-7.3a6.6 6.6 0 0 1 13.2 0c0 3.7-3.2 5-3.4 7.3z"/><path d="M10.9 16.4v-5.6M13.1 16.4v-5.6"/><path d="M10.9 10.8a1.1 1.1 0 1 1 1.1-1.1v1.1M13.1 10.8a1.1 1.1 0 1 0-1.1-1.1"/><path d="M9.3 18.4h5.4M10 20.2h4"/></svg><svg viewBox="0 0 24 24" style="left:1818px;top:580px;width:86px;height:86px;--k:2"><path d="M12 7c-2-1.5-5.6-1.9-9-1v12.6c3.4-.9 7-.5 9 1.2 2-1.7 5.6-2.1 9-1.2V6c-3.4-.9-7-.5-9 1z"/><path d="M12 7v12.8"/></svg><svg viewBox="0 0 24 24" style="left:1095px;top:470px;width:92px;height:92px;--k:3"><rect x="4.6" y="6" width="14.8" height="10.4" rx="1.2"/><path d="M3.1 16.4h17.8c.5 0 .7.4.5.8l-.3.6c-.3.5-.8.8-1.4.8H4.3c-.6 0-1.1-.3-1.4-.8l-.3-.6c-.2-.4 0-.8.5-.8z"/></svg><svg viewBox="0 0 24 24" style="left:1816px;top:880px;width:88px;height:88px;--k:4"><path d="M3 13.6 12 7.4l9 6.2"/><path d="M4.6 12.5v7.2a.7.7 0 0 0 .7.7h13.4a.7.7 0 0 0 .7-.7v-7.2"/><path d="M12 7.4V3.6h3.3v1.9H12"/><path d="M10.2 20.4v-3.4a1.8 1.8 0 0 1 3.6 0v3.4"/><rect x="6.4" y="13.8" width="2.5" height="2.2" rx=".3"/><rect x="15.1" y="13.8" width="2.5" height="2.2" rx=".3"/></svg></div>
     <div class="ob-f" aria-hidden="true"><figure class="on"><img src="assets/transforma/retrato1.jpg" alt=""></figure><figure><img src="assets/transforma/retrato2.jpg" alt=""></figure><figure><img src="assets/transforma/retrato3.jpg" alt=""></figure><figure><img src="assets/transforma/retrato4.jpg" alt=""></figure><figure><img src="assets/transforma/retrato5.jpg" alt=""></figure></div>
     <div class="ob-tag" aria-hidden="true"><i></i><span>Competências docentes</span></div>
     <div class="ob-t">
@@ -3585,7 +3587,7 @@
       <h2 class="d-h2 e" style="--d:.4">Para que serve<br><span>a formação</span></h2>
       <p class="ob-p e" style="--d:.55">Desenvolver e aprimorar, de forma continuada e estratégica, as <b>competências pedagógicas, tecnológicas e socioemocionais</b> dos profissionais da educação, contribuindo diretamente para a qualificação do ensino e a melhoria da educação pública na Paraíba.</p>
       <div class="ob-r e" style="--d:.75">A formação promove o desenvolvimento contínuo de</div>
-      <ul class="ob-c"><li class="e" style="--d:0.90"><svg viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5-10 4.5z"/><path d="M6 11.3V16c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6v-4.7"/><path d="M21 10v5.5"/><path d="M20.2 18.6 21 15.5l.8 3.1z"/></svg><em>01</em><b>Competências docentes</b></li><li class="e" style="--d:1.02"><svg viewBox="0 0 24 24"><path d="M9 17.5h6M9.5 20h5"/><path d="M8.6 15c0-2-3.1-3.4-3.1-7.1a6.5 6.5 0 0 1 13 0c0 3.7-3.1 5.1-3.1 7.1z"/><path d="M10.5 15v-4.5M13.5 15v-4.5"/><circle cx="10.5" cy="9.8" r=".9"/><circle cx="13.5" cy="9.8" r=".9"/></svg><em>02</em><b>Práticas pedagógicas</b></li><li class="e" style="--d:1.14"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 6.5 4.6 3 5.2v13c3.5-.6 7 0 9 1.5 2-1.5 5.5-2.1 9-1.5v-13c-3.5-.6-7-.2-9 1.3z"/><path d="M12 6.5v13.2"/></svg><em>03</em><b>Integração entre teoria e prática</b></li><li class="e" style="--d:1.26"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.6"/><path d="M2 18h20l-1 1.6H3z"/></svg><em>04</em><b>Tecnologias educacionais</b></li><li class="e" style="--d:1.38"><svg viewBox="0 0 24 24"><path d="M2.5 12 12 5.5l9.5 6.5"/><path d="M4.5 10.8V20h15v-9.2"/><path d="M12 5.5V2.2h3l-.7.9.7.9h-3"/><path d="M10 20v-4.5h4V20"/><rect x="6.5" y="12.5" width="2.5" height="2.2"/><rect x="15" y="12.5" width="2.5" height="2.2"/></svg><em>05</em><b>Educação pública</b></li></ul>
+      <ul class="ob-c"><li class="e" style="--d:0.90"><em>01</em><b>Competências docentes</b></li><li class="e" style="--d:1.02"><em>02</em><b>Práticas pedagógicas</b></li><li class="e" style="--d:1.14"><em>03</em><b>Integração entre teoria e prática</b></li><li class="e" style="--d:1.26"><em>04</em><b>Tecnologias educacionais</b></li><li class="e" style="--d:1.38"><em>05</em><b>Educação pública</b></li></ul>
       <p class="ob-como e" style="--d:1.6"><b>Como</b>percursos organizados em trilhas formativas, integrados à BNCC e orientados para os desafios contemporâneos da educação.</p>
     </div>
   </section>
@@ -4008,11 +4010,12 @@
   // Transforma · objetivo: os cinco cards acendem em sequência e a foto ao lado troca junto; clicar num card vai direto a ele.
   (function () {
     var sl = document.querySelector('.tf-obj'); if (!sl) return;
-    var cs = sl.querySelectorAll('.ob-c li'), fs = sl.querySelectorAll('.ob-f figure'), tg = sl.querySelector('.ob-tag span'), i = -1, t, ms = 3600;
+    var cs = sl.querySelectorAll('.ob-c li'), fs = sl.querySelectorAll('.ob-f figure'), ics = sl.querySelectorAll('.ob-ic svg'), tg = sl.querySelector('.ob-tag span'), i = -1, t, ms = 3600;
     function ir(n) {
       if (n === i) return; i = (n + cs.length) % cs.length;
       [].forEach.call(cs, function (c, k) { c.classList.remove('on'); if (k === i) { c.offsetWidth; c.classList.add('on'); } });
       [].forEach.call(fs, function (f, k) { f.classList.toggle('on', k === i); });
+      [].forEach.call(ics, function (f, k) { f.classList.toggle('on', k === i); });
       tg.classList.add('sai'); setTimeout(function () { tg.textContent = cs[i].querySelector('b').textContent; tg.classList.remove('sai'); }, 350);
     }
     function roda() { clearInterval(t); t = setInterval(function () { if (sl.classList.contains('on')) ir(i + 1); }, ms); }
