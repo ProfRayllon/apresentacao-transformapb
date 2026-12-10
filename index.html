@@ -1437,13 +1437,15 @@
   .sl.on .ob-p b{background-size:100% 100%;transition-delay:1.2s}
   .ob-r{margin:52px 0 18px;font:800 15px 'Archivo',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--tl)}
   .ob-c{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-  .ob-c li{position:relative;height:178px;padding:22px 20px;border-radius:22px;background:rgba(255,255,255,.07);border:1.5px solid rgba(232,166,255,.28);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;overflow:hidden;transition:background .5s,border-color .5s,transform .5s cubic-bezier(.22,1,.36,1),box-shadow .5s}
-  .ob-c em{font:900 17px 'Archivo',sans-serif;font-style:normal;letter-spacing:.08em;color:var(--tl);transition:color .5s}
-  .ob-c b{font:800 21px/1.18 'Archivo',sans-serif;color:#fff}
+  .ob-c li{position:relative;height:190px;padding:22px 20px 20px;border-radius:22px;background:#fff;box-shadow:0 14px 30px rgba(30,0,70,.28);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;overflow:hidden}
+  .ob-c svg{width:50px;height:50px;fill:none;stroke:var(--tv);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(138,43,226,.55));transition:stroke .5s,filter .5s}
+  .ob-c em{position:absolute;right:20px;top:22px;font:900 15px 'Archivo',sans-serif;font-style:normal;letter-spacing:.08em;color:#B79AD6;transition:color .5s}
+  .ob-c b{font:800 20px/1.18 'Archivo',sans-serif;color:var(--dn);transition:color .5s}
   .ob-c li::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:0;background:#fff}
-  .ob-c li.on{background:var(--tp);border-color:var(--tp);transform:translateY(-10px);box-shadow:0 22px 40px rgba(30,0,70,.4)}
-  .ob-c li.on em{color:#fff}
-  .sl.on .ob-c li{transition:opacity .9s ease calc(var(--d,0)*1s + .35s),transform .6s cubic-bezier(.22,1,.36,1),background .5s,border-color .5s,box-shadow .5s}
+  .ob-c li.on{background:var(--tp);box-shadow:0 22px 40px rgba(30,0,70,.45)}
+  .ob-c li.on em,.ob-c li.on b{color:#fff}
+  .ob-c li.on svg{stroke:#fff;filter:drop-shadow(0 0 8px rgba(255,255,255,.7))}
+  .sl.on .ob-c li{transition:opacity .9s ease calc(var(--d,0)*1s + .35s),transform .6s cubic-bezier(.22,1,.36,1),background .5s,box-shadow .5s}
   .sl.on .ob-c li.on{transform:translateY(-10px)}
   .ob-c li.on::after{animation:obb var(--ob,3.6s) linear forwards}
   @keyframes obb{to{width:100%}}
@@ -1460,7 +1462,6 @@
   .ob-tag i{width:12px;height:12px;border-radius:50%;background:var(--tp)}
   .ob-tag span{display:inline-block;transition:opacity .35s,transform .35s}
   .ob-tag span.sai{opacity:0;transform:translateY(8px)}
-  .tf-obj .tf-a{left:1640px;top:-60px;font-size:380px;opacity:.9}
 
   /* T4 · política estadual: card branco, texto centralizado e o fluxo das seis ideias numa linha que se acende */
   .tf-con .cartao{background:#fff}
@@ -3576,7 +3577,6 @@
   </section>
 
   <section class="sl d tf tf-obj" data-bloco="transforma" aria-label="Objetivo">
-    <div class="tf-a" aria-hidden="true">a</div>
     <div class="tf-grao" aria-hidden="true"></div>
     <div class="ob-f" aria-hidden="true"><figure class="on"><img src="assets/transforma/retrato1.jpg" alt=""></figure><figure><img src="assets/transforma/retrato2.jpg" alt=""></figure><figure><img src="assets/transforma/retrato3.jpg" alt=""></figure><figure><img src="assets/transforma/retrato4.jpg" alt=""></figure><figure><img src="assets/transforma/retrato5.jpg" alt=""></figure></div>
     <div class="ob-tag" aria-hidden="true"><i></i><span>Competências docentes</span></div>
@@ -3585,7 +3585,7 @@
       <h2 class="d-h2 e" style="--d:.4">Para que serve<br><span>a formação</span></h2>
       <p class="ob-p e" style="--d:.55">Desenvolver e aprimorar, de forma continuada e estratégica, as <b>competências pedagógicas, tecnológicas e socioemocionais</b> dos profissionais da educação, contribuindo diretamente para a qualificação do ensino e a melhoria da educação pública na Paraíba.</p>
       <div class="ob-r e" style="--d:.75">A formação promove o desenvolvimento contínuo de</div>
-      <ul class="ob-c"><li class="e" style="--d:0.90"><em>01</em><b>Competências docentes</b></li><li class="e" style="--d:1.02"><em>02</em><b>Práticas pedagógicas</b></li><li class="e" style="--d:1.14"><em>03</em><b>Integração entre teoria e prática</b></li><li class="e" style="--d:1.26"><em>04</em><b>Tecnologias educacionais</b></li><li class="e" style="--d:1.38"><em>05</em><b>Educação pública</b></li></ul>
+      <ul class="ob-c"><li class="e" style="--d:0.90"><svg viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5-10 4.5z"/><path d="M6 11.3V16c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6v-4.7"/><path d="M21 10v5.5"/><path d="M20.2 18.6 21 15.5l.8 3.1z"/></svg><em>01</em><b>Competências docentes</b></li><li class="e" style="--d:1.02"><svg viewBox="0 0 24 24"><path d="M9 17.5h6M9.5 20h5"/><path d="M8.6 15c0-2-3.1-3.4-3.1-7.1a6.5 6.5 0 0 1 13 0c0 3.7-3.1 5.1-3.1 7.1z"/><path d="M10.5 15v-4.5M13.5 15v-4.5"/><circle cx="10.5" cy="9.8" r=".9"/><circle cx="13.5" cy="9.8" r=".9"/></svg><em>02</em><b>Práticas pedagógicas</b></li><li class="e" style="--d:1.14"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 6.5 4.6 3 5.2v13c3.5-.6 7 0 9 1.5 2-1.5 5.5-2.1 9-1.5v-13c-3.5-.6-7-.2-9 1.3z"/><path d="M12 6.5v13.2"/></svg><em>03</em><b>Integração entre teoria e prática</b></li><li class="e" style="--d:1.26"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.6"/><path d="M2 18h20l-1 1.6H3z"/></svg><em>04</em><b>Tecnologias educacionais</b></li><li class="e" style="--d:1.38"><svg viewBox="0 0 24 24"><path d="M2.5 12 12 5.5l9.5 6.5"/><path d="M4.5 10.8V20h15v-9.2"/><path d="M12 5.5V2.2h3l-.7.9.7.9h-3"/><path d="M10 20v-4.5h4V20"/><rect x="6.5" y="12.5" width="2.5" height="2.2"/><rect x="15" y="12.5" width="2.5" height="2.2"/></svg><em>05</em><b>Educação pública</b></li></ul>
       <p class="ob-como e" style="--d:1.6"><b>Como</b>percursos organizados em trilhas formativas, integrados à BNCC e orientados para os desafios contemporâneos da educação.</p>
     </div>
   </section>
