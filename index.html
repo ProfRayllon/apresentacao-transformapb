@@ -1465,6 +1465,29 @@
   .sl.on .ob-ic svg.on{opacity:1;stroke:var(--tp);scale:1.18}
   @keyframes obi{from{translate:0 -8px;rotate:-4deg}to{translate:0 8px;rotate:4deg}}
 
+  /* T3b · público: card branco; à esquerda, quem é atendido (cards roxos) e a ampliação de 2027; à direita, a arquitetura formativa */
+  .tf-pa .cartao{background:#fff}
+  .pa-e{position:absolute;left:96px;top:0;bottom:0;width:900px;display:flex;flex-direction:column;justify-content:center}
+  .tf-pa .d-h2{font-size:62px;margin:14px 0 34px}
+  .pa-r{margin:0 0 16px;font:800 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--tp)}
+  .pa-at,.pa-am,.pa-ar{list-style:none;margin:0;padding:0}
+  .pa-at{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px}
+  .pa-at li{height:150px;padding:20px 22px;border-radius:24px;background:var(--tv);box-shadow:0 14px 28px rgba(106,10,196,.22);display:flex;flex-direction:column;justify-content:space-between}
+  .pa-at em{font:900 15px 'Archivo',sans-serif;font-style:normal;letter-spacing:.08em;color:var(--tl)}
+  .pa-at b{font:800 22px/1.18 'Archivo',sans-serif;color:#fff}
+  .pa-am{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .pa-am li{padding:24px 24px 26px;border-radius:24px;background:var(--dc);border:1.5px solid rgba(106,10,196,.12)}
+  .pa-am b{display:block;margin-bottom:8px;font:800 21px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .pa-am span{display:block;font:400 18px/1.45 'Archivo',sans-serif;color:#4A2868}
+  .pa-d{position:absolute;left:1050px;right:96px;top:70px;bottom:70px;border-radius:40px;background:var(--dc);padding:0 44px;display:flex;flex-direction:column;justify-content:center}
+  .pa-lead{margin:0 0 34px;font:800 29px/1.3 'Archivo',sans-serif;color:var(--dn)}
+  .pa-lead b{color:var(--tv);font-weight:900}
+  .pa-ar{display:flex;flex-direction:column;gap:16px}
+  .pa-ar li{padding:20px 24px 22px;border-radius:20px;background:#fff;border-left:7px solid var(--tv);box-shadow:0 10px 24px rgba(106,10,196,.1)}
+  .pa-ar b{display:block;margin-bottom:6px;font:800 22px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .pa-ar em{font-style:normal;color:var(--tp);font-weight:900}
+  .pa-ar span{display:block;font:400 18px/1.45 'Archivo',sans-serif;color:#4A2868}
+
   /* T4 · política estadual: card branco, texto centralizado e o fluxo das seis ideias numa linha que se acende */
   .tf-con .cartao{background:#fff}
   .con-c{position:absolute;left:150px;right:196px;top:110px;text-align:center}
@@ -3592,10 +3615,28 @@
     </div>
   </section>
 
+  <section class="sl d tf tf-pa nclaro" data-bloco="transforma" aria-label="Público">
+    <div class="cartao">
+      <div class="pa-e">
+        <div class="d-olho e" style="--d:.3">03 · Público</div>
+        <h2 class="d-h2 e" style="--d:.4">Profissionais da<br><span>rede estadual</span></h2>
+        <div class="pa-r e" style="--d:.6">Público atendido</div>
+        <ul class="pa-at"><li class="e" style="--d:0.70"><em>01</em><b>Professores da BNCC</b></li><li class="e" style="--d:0.80"><em>02</em><b>Professores dos Anos Iniciais</b></li><li class="e" style="--d:0.90"><em>03</em><b>Professores da Base Técnica</b></li><li class="e" style="--d:1.00"><em>04</em><b>Coordenadores Pedagógicos</b></li></ul>
+        <div class="pa-r e" style="--d:1.1">Ampliação prevista no planejamento 2027</div>
+        <ul class="pa-am"><li class="e" style="--d:1.20"><b>Gestão escolar</b><span>Diretores e coordenadores: liderança e acompanhamento pedagógico.</span></li><li class="e" style="--d:1.30"><b>Gerências regionais</b><span>Gerentes regionais e equipes técnicas das GREs.</span></li><li class="e" style="--d:1.40"><b>Modalidades e contextos</b><span>Educação Indígena, do Campo, Quilombola, EJA, em Prisões e Profissional e Tecnológica.</span></li></ul>
+      </div>
+      <div class="pa-d">
+        <p class="pa-lead e" style="--d:.7">A arquitetura formativa é orientada por <b>trilhas de aprendizagem</b> e pelas <b>demandas reais da prática educacional</b></p>
+        <ul class="pa-ar"><li class="e" style="--d:1.00"><b><em>01</em> Arquitetura por trilhas</b><span>Percursos personalizados, alinhados às necessidades de cada professor.</span></li><li class="e" style="--d:1.15"><b><em>02</em> Articulada à BNCC</b><span>Integrada à Base Nacional Comum Curricular e às competências do século XXI.</span></li><li class="e" style="--d:1.30"><b><em>03</em> Conectada à prática</b><span>Teoria que faz sentido na sala de aula, na gestão e nas relações da escola.</span></li></ul>
+      </div>
+      <div class="lombada tf-lb" aria-hidden="true"><span>Eixo I — <b>Formação continuada</b></span></div>
+    </div>
+  </section>
+
   <section class="sl d tf tf-con nclaro" data-bloco="transforma" aria-label="Política estadual de formação continuada">
     <div class="cartao">
       <div class="con-c">
-        <div class="d-olho e" style="--d:.3">03 · Por que uma política estadual</div>
+        <div class="d-olho e" style="--d:.3">04 · Por que uma política estadual</div>
         <h2 class="d-h2 e" style="--d:.4">Formação continuada como <span>política pública</span></h2>
         <p class="e" style="--d:.55">Mais do que uma oferta de cursos, o Transforma é uma <b>política de Estado</b>: uma mesma proposta formativa, alinhada às prioridades da Secretaria, que chega a <b>todos os professores da rede</b> por meio da tecnologia e valoriza quem está na sala de aula.</p>
       </div>
@@ -3607,7 +3648,7 @@
   <section class="sl d tf tf-sim multifase" data-n="5" data-bloco="transforma" aria-label="Como chega ao professor: recursos pedagógicos e ferramentas do curso">
     <div class="tf-grao" aria-hidden="true"></div>
     <div class="vr-cab">
-      <div class="d-olho e" style="--d:.2">04 · Como chega ao professor</div>
+      <div class="d-olho e" style="--d:.2">05 · Como chega ao professor</div>
       <h2 class="d-h2 e" style="--d:.3">Um ambiente feito <span>para aprender</span></h2>
       <p class="vr-lead e" style="--d:.4">Cada curso combina recursos pedagógicos e ferramentas digitais, no ritmo de cada professor.</p>
     </div>
@@ -3684,7 +3725,7 @@
   <section class="sl d tf rp rp-capa" data-bloco="transforma" aria-label="Resultados parciais">
     <div class="tf-grao" aria-hidden="true"></div>
     <div class="rp-tab" aria-hidden="true"><div class="g at" style="flex:3"><span>Alcance</span><div><i class="on"></i><i class=""></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Progresso</span><div><i class=""></i><i class=""></i></div></div><div class="g" style="flex:2"><span>Avaliação</span><div><i class=""></i><i class=""></i></div></div></div>
-    <div class="rp-c-t"><div class="rp-pill e" style="--d:0.2">05 · Programa Transforma</div><h2 class="d-h2 e" style="--d:.35">Resultados <span>parciais</span></h2></div>
+    <div class="rp-c-t"><div class="rp-pill e" style="--d:0.2">06 · Programa Transforma</div><h2 class="d-h2 e" style="--d:.35">Resultados <span>parciais</span></h2></div>
     <div class="rp-c-f" aria-hidden="true"><i class="o1"></i><i class="o2"></i><div class="ft e" style="--d:.5"><img src="assets/resultados-capa.jpg" alt=""></div></div>
     <div class="rp-c-k k1 e" style="--d:.9"><span><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><b>16<small>Gerências Regionais</small></b></div>
     <div class="rp-c-k k2 e" style="--d:1.05"><span><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V11l7-5 7 5v10M12 6V2l4 1.5L12 5M9 21v-5h6v5"/></svg></span><b>+600<small>escolas</small></b></div>
@@ -3764,7 +3805,7 @@
   <section class="sl d tf tf-pro" data-bloco="transforma" aria-label="Processo metodológico">
     <div class="tf-k fundo" aria-hidden="true"><span class="l" style="left:-60px;top:-140px;font-size:360px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:9s;--k:0">F</span><span class="l o" style="left:1600px;top:-190px;font-size:330px;--w0:62%;--w1:75%;--g0:100;--g1:300;--t:11s;--k:1">o</span><span class="l" style="left:1720px;top:820px;font-size:330px;--w0:125%;--w1:100%;--g0:900;--g1:900;--t:11s;--k:2">m</span><span class="l" style="left:-30px;top:840px;font-size:300px;--w0:62%;--w1:62%;--g0:100;--g1:200;--t:12s;--k:3">t</span></div>
     <div class="pro-t">
-      <div class="d-olho e" style="--d:.3">06 · Processo metodológico</div>
+      <div class="d-olho e" style="--d:.3">07 · Processo metodológico</div>
       <h2 class="d-h2 e" style="--d:.4">Do planejamento ao resultado, <span>um ciclo</span></h2>
     </div>
     <div class="pro-f">
@@ -3777,7 +3818,7 @@
 
   <section class="sl d tf tf-cus nclaro conta" data-bloco="transforma" aria-label="Custo do programa em 2026">
     <div class="cus-t">
-      <div class="d-olho e" style="--d:.3">07 · Custo do programa</div>
+      <div class="d-olho e" style="--d:.3">08 · Custo do programa</div>
       <h2 class="d-h2 e" style="--d:.4">Quanto custa <span>em 2026</span></h2>
     </div>
     <div class="cus-c e" style="--d:.5">
