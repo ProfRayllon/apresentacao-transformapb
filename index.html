@@ -1465,28 +1465,26 @@
   .sl.on .ob-ic svg.on{opacity:1;stroke:var(--tp);scale:1.18}
   @keyframes obi{from{translate:0 -8px;rotate:-4deg}to{translate:0 8px;rotate:4deg}}
 
-  /* T3b · público: card branco; à esquerda, quem é atendido (cards roxos) e a ampliação de 2027; à direita, a arquitetura formativa */
+  /* T3b · público: card branco; à esquerda, a arquitetura formativa em linhas simples; à direita, a foto da equipe e quem é atendido */
   .tf-pa .cartao{background:#fff}
-  .pa-e{position:absolute;left:96px;top:0;bottom:0;width:900px;display:flex;flex-direction:column;justify-content:center}
-  .tf-pa .d-h2{font-size:62px;margin:14px 0 34px}
-  .pa-r{margin:0 0 16px;font:800 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--tp)}
-  .pa-at,.pa-am,.pa-ar{list-style:none;margin:0;padding:0}
-  .pa-at{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px}
-  .pa-at li{height:150px;padding:20px 22px;border-radius:24px;background:var(--tv);box-shadow:0 14px 28px rgba(106,10,196,.22);display:flex;flex-direction:column;justify-content:space-between}
+  .pa-e{position:absolute;left:96px;top:0;bottom:0;width:760px;display:flex;flex-direction:column;justify-content:center}
+  .tf-pa .d-h2{font-size:64px;margin:14px 0 30px}
+  .pa-lead{margin:0 0 30px;font:400 26px/1.45 'Archivo',sans-serif;color:#3A1458}
+  .pa-lead b{color:var(--tv);font-weight:800}
+  .pa-ar,.pa-at{list-style:none;margin:0;padding:0}
+  .pa-ar li{display:flex;gap:26px;align-items:baseline;padding:22px 0;border-top:1.5px solid rgba(106,10,196,.14)}
+  .pa-ar li:last-child{border-bottom:1.5px solid rgba(106,10,196,.14)}
+  .pa-ar em{flex:none;width:44px;font:900 24px 'Archivo',sans-serif;font-style:normal;color:var(--tp)}
+  .pa-ar b{display:block;margin-bottom:4px;font:800 23px/1.2 'Archivo',sans-serif;color:var(--dn)}
+  .pa-ar span{display:block;font:400 19px/1.45 'Archivo',sans-serif;color:#4A2868}
+  .pa-d{position:absolute;left:920px;right:96px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+  .pa-f{margin:0 0 34px;border-radius:32px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 26px 50px rgba(60,0,120,.22)}
+  .pa-f img{width:100%;height:100%;object-fit:cover;display:block}
+  .pa-r{margin:0 0 14px;font:800 15px 'Archivo',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--tp)}
+  .pa-at{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .pa-at li{display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:20px;background:var(--tv);box-shadow:0 12px 24px rgba(106,10,196,.2)}
   .pa-at em{font:900 15px 'Archivo',sans-serif;font-style:normal;letter-spacing:.08em;color:var(--tl)}
-  .pa-at b{font:800 22px/1.18 'Archivo',sans-serif;color:#fff}
-  .pa-am{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .pa-am li{padding:24px 24px 26px;border-radius:24px;background:var(--dc);border:1.5px solid rgba(106,10,196,.12)}
-  .pa-am b{display:block;margin-bottom:8px;font:800 21px/1.2 'Archivo',sans-serif;color:var(--dn)}
-  .pa-am span{display:block;font:400 18px/1.45 'Archivo',sans-serif;color:#4A2868}
-  .pa-d{position:absolute;left:1050px;right:96px;top:70px;bottom:70px;border-radius:40px;background:var(--dc);padding:0 44px;display:flex;flex-direction:column;justify-content:center}
-  .pa-lead{margin:0 0 34px;font:800 29px/1.3 'Archivo',sans-serif;color:var(--dn)}
-  .pa-lead b{color:var(--tv);font-weight:900}
-  .pa-ar{display:flex;flex-direction:column;gap:16px}
-  .pa-ar li{padding:20px 24px 22px;border-radius:20px;background:#fff;border-left:7px solid var(--tv);box-shadow:0 10px 24px rgba(106,10,196,.1)}
-  .pa-ar b{display:block;margin-bottom:6px;font:800 22px/1.2 'Archivo',sans-serif;color:var(--dn)}
-  .pa-ar em{font-style:normal;color:var(--tp);font-weight:900}
-  .pa-ar span{display:block;font:400 18px/1.45 'Archivo',sans-serif;color:#4A2868}
+  .pa-at b{font:800 20px/1.2 'Archivo',sans-serif;color:#fff}
 
   /* T4 · política estadual: card branco, texto centralizado e o fluxo das seis ideias numa linha que se acende */
   .tf-con .cartao{background:#fff}
@@ -3620,14 +3618,13 @@
       <div class="pa-e">
         <div class="d-olho e" style="--d:.3">03 · Público</div>
         <h2 class="d-h2 e" style="--d:.4">Profissionais da<br><span>rede estadual</span></h2>
-        <div class="pa-r e" style="--d:.6">Público atendido</div>
-        <ul class="pa-at"><li class="e" style="--d:0.70"><em>01</em><b>Professores da BNCC</b></li><li class="e" style="--d:0.80"><em>02</em><b>Professores dos Anos Iniciais</b></li><li class="e" style="--d:0.90"><em>03</em><b>Professores da Base Técnica</b></li><li class="e" style="--d:1.00"><em>04</em><b>Coordenadores Pedagógicos</b></li></ul>
-        <div class="pa-r e" style="--d:1.1">Ampliação prevista no planejamento 2027</div>
-        <ul class="pa-am"><li class="e" style="--d:1.20"><b>Gestão escolar</b><span>Diretores e coordenadores: liderança e acompanhamento pedagógico.</span></li><li class="e" style="--d:1.30"><b>Gerências regionais</b><span>Gerentes regionais e equipes técnicas das GREs.</span></li><li class="e" style="--d:1.40"><b>Modalidades e contextos</b><span>Educação Indígena, do Campo, Quilombola, EJA, em Prisões e Profissional e Tecnológica.</span></li></ul>
+        <p class="pa-lead e" style="--d:.55">A arquitetura formativa é orientada por <b>trilhas de aprendizagem</b> e pelas <b>demandas reais da prática educacional</b>.</p>
+        <ul class="pa-ar"><li class="e" style="--d:0.75"><em>01</em><div><b>Arquitetura por trilhas</b><span>Percursos personalizados, alinhados às necessidades de cada professor.</span></div></li><li class="e" style="--d:0.90"><em>02</em><div><b>Articulada à BNCC</b><span>Integrada à Base Nacional Comum Curricular e às competências do século XXI.</span></div></li><li class="e" style="--d:1.05"><em>03</em><div><b>Conectada à prática</b><span>Teoria que faz sentido na sala de aula, na gestão e nas relações da escola.</span></div></li></ul>
       </div>
       <div class="pa-d">
-        <p class="pa-lead e" style="--d:.7">A arquitetura formativa é orientada por <b>trilhas de aprendizagem</b> e pelas <b>demandas reais da prática educacional</b></p>
-        <ul class="pa-ar"><li class="e" style="--d:1.00"><b><em>01</em> Arquitetura por trilhas</b><span>Percursos personalizados, alinhados às necessidades de cada professor.</span></li><li class="e" style="--d:1.15"><b><em>02</em> Articulada à BNCC</b><span>Integrada à Base Nacional Comum Curricular e às competências do século XXI.</span></li><li class="e" style="--d:1.30"><b><em>03</em> Conectada à prática</b><span>Teoria que faz sentido na sala de aula, na gestão e nas relações da escola.</span></li></ul>
+        <figure class="pa-f e" style="--d:.5"><img src="assets/transforma/equipe-2026.jpg" alt="Equipe do Transforma Educação PB, com as camisetas do programa, reunida num evento"></figure>
+        <div class="pa-r e" style="--d:.9">Público atendido</div>
+        <ul class="pa-at"><li class="e" style="--d:1.00"><em>01</em><b>Professores da BNCC</b></li><li class="e" style="--d:1.10"><em>02</em><b>Professores dos Anos Iniciais</b></li><li class="e" style="--d:1.20"><em>03</em><b>Professores da Base Técnica</b></li><li class="e" style="--d:1.30"><em>04</em><b>Coordenadores Pedagógicos</b></li></ul>
       </div>
       <div class="lombada tf-lb" aria-hidden="true"><span>Eixo I — <b>Formação continuada</b></span></div>
     </div>
